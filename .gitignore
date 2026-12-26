@@ -10,6 +10,7 @@ dist/
 # saved search outputs are kept.
 results/*
 !results/j0437_search/
+!results/j2145_search/
 # Side files a search run writes beside its outputs.
 results/j0437_search/result.json.*
 !results/j0437_search/result.json.environment.txt

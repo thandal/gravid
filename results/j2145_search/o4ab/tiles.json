@@ -1,0 +1,287 @@
+[
+  {
+    "tile": 0,
+    "f_low": 50.0,
+    "f_high": 80.72,
+    "f_ref": 65.36,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 560.4469604492188,
+    "logz_mad_sigma": 19.26049786376953,
+    "n_nodes": 15,
+    "grid_hash": "4f3fcf1fe45143df",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "647497e16d4c337415e39ce95c345dca46ca25897aa480b521c18e1041ba6dbe",
+    "shard_sha256": "f72b01807b79b6ea634a18ddc396caaa0f84ed69fe8a805d50addebbcaca6a03"
+  },
+  {
+    "tile": 1,
+    "f_low": 80.72,
+    "f_high": 111.44,
+    "f_ref": 96.08,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 601.4369506835938,
+    "logz_mad_sigma": 12.28185333251953,
+    "n_nodes": 21,
+    "grid_hash": "1089a46413098302",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "a6e453ff59f2a3182fafa679706c44a36c999d531ae01745bff9e1e8fbfc6855",
+    "shard_sha256": "cc23c5c5955d8ad4cabcd5a5ef5df097996efac205e145620ee79e01fa360845"
+  },
+  {
+    "tile": 2,
+    "f_low": 111.44,
+    "f_high": 142.16,
+    "f_ref": 126.8,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 619.49560546875,
+    "logz_mad_sigma": 8.14606534423828,
+    "n_nodes": 36,
+    "grid_hash": "9dcf10bc0fb9b22b",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "8b61ee0e55a3c4647818057805de90a03798b05e894cc61ba86f43bd400ffcd9",
+    "shard_sha256": "b34bbf53167a5e68a7cc97364c80082925bc9b0a6f9efa1639839a5396c7b486"
+  },
+  {
+    "tile": 3,
+    "f_low": 142.16,
+    "f_high": 172.88,
+    "f_ref": 157.52,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 626.6358642578125,
+    "logz_mad_sigma": 7.3623251953125,
+    "n_nodes": 100,
+    "grid_hash": "b606ac18dc94f067",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "9c5b0d7dd3d9aeed5c6ccd7bf445bf25d1ac85951775e041670f10797396c873",
+    "shard_sha256": "7ef9d70ef6faeac66c79fc507811327e41792e65262a8bf706c552d268dca89e"
+  },
+  {
+    "tile": 4,
+    "f_low": 172.88,
+    "f_high": 203.6,
+    "f_ref": 188.24,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 626.5883178710938,
+    "logz_mad_sigma": 7.175642834472656,
+    "n_nodes": 144,
+    "grid_hash": "9b7d58d37e57cc52",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "bd1cde66f67feef89c097dc767924d46180246cf71ce500e66b35e043e21cd55",
+    "shard_sha256": "332c931defe5af6f626ea9c07cfd943fabf1849aaa63d2c875492d0348ccb525"
+  },
+  {
+    "tile": 5,
+    "f_low": 203.6,
+    "f_high": 234.32,
+    "f_ref": 218.96,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 623.4345703125,
+    "logz_mad_sigma": 6.8555771484375,
+    "n_nodes": 156,
+    "grid_hash": "5048e11b4722f876",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "45fd394ac4d6af80f3e5c8e7114385b9c1721ff3966d84a9843e59ca2711964a",
+    "shard_sha256": "ff3eb8937dd05691dbe0400502a05048d88b30d4107a4852801a0d00a1f9a14a"
+  },
+  {
+    "tile": 6,
+    "f_low": 234.32,
+    "f_high": 265.04,
+    "f_ref": 249.68,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 622.5103149414062,
+    "logz_mad_sigma": 6.709525122070312,
+    "n_nodes": 210,
+    "grid_hash": "cfcd2625865783c7",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "ccdbb07a6b4c922bc5158c33045f74ca83e6c67b43f13b92bc39c558be8d1ceb",
+    "shard_sha256": "c0998a1de57f6efaf6fbe5a9f49f43331e0e7b782451d683b269e90db239f796"
+  },
+  {
+    "tile": 7,
+    "f_low": 265.04,
+    "f_high": 295.76,
+    "f_ref": 280.4,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 621.2877197265625,
+    "logz_mad_sigma": 6.631522119140625,
+    "n_nodes": 256,
+    "grid_hash": "1a1c09b45f4854f3",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "205dcb08301afa8b6877f45dad356530876d17b8fd643ff43ead67095687bdd7",
+    "shard_sha256": "f5ccbbdeae852428154e569ee82642b413c2358a271aa39f02a8f027bdd0d1de"
+  },
+  {
+    "tile": 8,
+    "f_low": 295.76,
+    "f_high": 326.48,
+    "f_ref": 311.12,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 624.8722393980358,
+    "logz_mad_sigma": 6.75686125565402,
+    "n_nodes": 432,
+    "grid_hash": "9f113941c432e262",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "6c817b5c78db1eb20bb8b8aae749072c63515f16f0cec9069e6eb0ec5f4664c0",
+    "shard_sha256": "1ad03d7e81772ac8236057b0f88052805634814fd6027462612950d9e429a05c"
+  },
+  {
+    "tile": 9,
+    "f_low": 326.48,
+    "f_high": 357.2,
+    "f_ref": 341.84,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 627.0882838108755,
+    "logz_mad_sigma": 6.1592649770512145,
+    "n_nodes": 513,
+    "grid_hash": "067dacb64e6a54fb",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "b0413a3fe8df9eea3c845df652d1f71c342260da5728f9f9f279823ca6b08689",
+    "shard_sha256": "be37e44d1d924559f2739fdd6d35b7686df55bba57a088c0467d86ce921a605b"
+  },
+  {
+    "tile": 10,
+    "f_low": 357.2,
+    "f_high": 387.92,
+    "f_ref": 372.56,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 629.8570155105206,
+    "logz_mad_sigma": 6.112410383502352,
+    "n_nodes": 630,
+    "grid_hash": "f36a85a2d468e8e1",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "4777e1477339df997d74c7ab13b159b42a4aee1897c328c27cebe4b6d69adc17",
+    "shard_sha256": "19e48679a35a8140d841c4fd72f09b2d836911047dff290a3d00ef670c00b4b8"
+  },
+  {
+    "tile": 11,
+    "f_low": 387.92,
+    "f_high": 418.64,
+    "f_ref": 403.28,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 633.892918351397,
+    "logz_mad_sigma": 6.169076641062191,
+    "n_nodes": 759,
+    "grid_hash": "c3a416873bf18ac3",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "1763ddb0f810c9639c0191783aba92b1af37950c7c626079b0fd54340872972a",
+    "shard_sha256": "4ace9447f601f1d447f334ae805e46b966333a60f044d0b8f018704a2d93749a"
+  },
+  {
+    "tile": 12,
+    "f_low": 418.64,
+    "f_high": 449.36,
+    "f_ref": 434.0,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 637.8226434004229,
+    "logz_mad_sigma": 6.1311285366745025,
+    "n_nodes": 792,
+    "grid_hash": "f6547154f613c745",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "e0207a1c3326d786024486560729d315d6ec4fcd1e2e3b43d47fde28f17ab6dc",
+    "shard_sha256": "ae8c38b5cea46972f5d8121e4092b068c5c590236c6940e024308676e367e93a"
+  },
+  {
+    "tile": 13,
+    "f_low": 449.36,
+    "f_high": 480.08,
+    "f_ref": 464.72,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 642.9223860889076,
+    "logz_mad_sigma": 6.1045515989913355,
+    "n_nodes": 1248,
+    "grid_hash": "5653c05a56f844c0",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "255afef7e0a454fac213337e004d9fc0004eca7186e4a5df0bb1ace0facac657",
+    "shard_sha256": "db0c1319a1e2d29392ad99e27b631dd51c1b9e833d044d0452097a7f8823074e"
+  },
+  {
+    "tile": 14,
+    "f_low": 480.08,
+    "f_high": 510.8,
+    "f_ref": 495.44,
+    "frequency_epoch": 1421359857.859375,
+    "logz_median": 630.3535762497171,
+    "logz_mad_sigma": 10.339135225042705,
+    "n_nodes": 1404,
+    "grid_hash": "f51cf0279dbad1b0",
+    "window_gps": [
+      1368975562.5390625,
+      1421625297.5703125
+    ],
+    "segments": 387,
+    "duty": 0.6804642628032587,
+    "map_sha256": "3a9b9501f6d6fcaef63fbd6fd1b5a7468f42ad942c3104160f0d3ea869b28fa2",
+    "shard_sha256": "09c59174e0e92fe81d91c450497639802d583857cdd87a7307948312d79925e1"
+  }
+]

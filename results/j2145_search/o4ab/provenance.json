@@ -1,0 +1,54 @@
+[
+  {
+    "capsule_sha256": null,
+    "manifest_count": 15,
+    "phase": "first-generation clean search"
+  },
+  {
+    "capsule_sha256": "40400f5ef3125a181179635c2476a94931ff2b2f8832fe9ef056ee6122264be1",
+    "manifest_count": 13,
+    "phase": "candidate follow-up",
+    "standalone_capsule_transport_sha256": "278ac67a565fd669ddc673ed601f2c25d464761e7975c8d6b85263b9e52dc363"
+  },
+  {
+    "capsule_sha256": "5e61377cac23a6b47ca14f4914c3d37a5cec39c2a84abdd4cc57896a92a3c334",
+    "injection_plan_sha256": "71744fc0c0b6bfbe6ccce049e855f678745c9c6281f442b1251fa99c286afa28",
+    "injections_per_tile": [
+      80
+    ],
+    "manifest_count": 13,
+    "merged_maps_sha256": {
+      "126.800000": "aa9e6bd20bd2f317688dc47ef2e75e19edfc7f269d54290f8d7c19e2a30be101",
+      "157.520000": "fcf73dd78699063d5f06caf231e777be733c29f9ee248ea534f0cd16b204a349",
+      "188.240000": "bb16b8cfd45317d93950942c28754cd63a0429fdca95b918151c566f8d765b76",
+      "218.960000": "9c81ac1d2789b6042706f3c65ef0befd92b2834f73b28581006d4c37f8fe6096",
+      "249.680000": "8fa072c1f166b748717915d9bd867f99f60bf6452962757156ee3fa000e81863",
+      "280.400000": "f2c64543d781a5c17034d4de0a3ac36b37d8c664b387a060dc0e67549596db99",
+      "311.120000": "da11a347a101bdf6f4db7cfa6f732fa0a88d12b5b11e6c3d169d5c2717123379",
+      "341.840000": "fbc905dda9f24ff127d51eda8c5fc3322c9f520675c9a443e68463195a52f5d6",
+      "372.560000": "c378b8fe0659988d82de626a4fa10ddde859416efbecbfc57ae759fc015ae6e9",
+      "403.280000": "93909d4bb31574d61c4e1fdf4836d09a7f1e1c3f6839e67874fa7af0b958d8ef",
+      "434.000000": "e0548b48b2dff1d956a88c07100713e5b6b5cd15bdbb7f9c6b13df6d9ee9c1d0",
+      "65.360000": "db3bc64abfa324c1da46278ec4013c038d16a154305bb4cf202e34a56c2d6aec",
+      "96.080000": "0366cd3ce88b7121707cdfc8c4c3563ac0c87809f1042b7e5c8c8b2bbaa6e4b4"
+    },
+    "phase": "adaptive sensitivity injections",
+    "sensitivity_product_transport_sha256": "b3b530760e0d8b1fa8147ad3a10e74e39c76428fc43a62b7f966f97737e9ab6a"
+  },
+  {
+    "capsule_sha256": "f1d2a72aa67b7cc79386ab04e76e1b6bd7a14bf66b89f935c9cc749f6b3272a9",
+    "injection_plan_sha256": "98ba4a42b3254403b408f5110e13fa782b7f921a559c645da8df7f5a5ecd6c22",
+    "injections_per_tile": [
+      160
+    ],
+    "manifest_count": 13,
+    "phase": "first injection round (superseded)",
+    "sensitivity_product_transport_sha256": "6951176fccbdcd405ef6f3353cae4929f77cdb525573eba627e992317f704ec0"
+  },
+  {
+    "capsule_sha256": "84bc7974bfe00d2c92a69740349ab27d24f654e0d7030e7c382ca32c9bdc2f8b",
+    "evidence_transport_sha256": "adef5436ddd0e8788df834cfb278528ed2f083ed997cf91499a4e4d6b929be07",
+    "manifest_count": null,
+    "phase": "split-arm operating-characteristic calibration"
+  }
+]

@@ -1,0 +1,422 @@
+{
+  "ssb": {
+    "H1": {
+      "barycentric_hz_per_detector_hz_max": 1.0000789497202256,
+      "barycentric_hz_per_detector_hz_min": 0.9999231837031032,
+      "catalog_file": "O4abH1lines_v2.csv",
+      "catalog_sha256": "2789e8ce6627b0ce51028ce37fedbfd1f9286357a8b9efddd54c906509c676e1",
+      "expanded_interval_count": 2115,
+      "interval_count_50_500_hz": 1184,
+      "max_abs_fractional_line_sweep": 7.894972022559621e-05,
+      "ssb_knot_count": 762442,
+      "time_limited_interval_count_50_500_hz": 799
+    },
+    "L1": {
+      "barycentric_hz_per_detector_hz_max": 1.0000791823595219,
+      "barycentric_hz_per_detector_hz_min": 0.999922950430563,
+      "catalog_file": "O4abL1lines_v2.csv",
+      "catalog_sha256": "c78dd729ce934625a298a3921aac0e86f68ee9dc0abe127554762774d4f7da30",
+      "expanded_interval_count": 441,
+      "interval_count_50_500_hz": 163,
+      "max_abs_fractional_line_sweep": 7.91823595218677e-05,
+      "ssb_knot_count": 762442,
+      "time_limited_interval_count_50_500_hz": 113
+    }
+  },
+  "intervals": [
+    {
+      "chunks": 48,
+      "expected_products": 1440,
+      "gps_end": 1389456018,
+      "gps_start": 1368921600,
+      "run": "O4a"
+    },
+    {
+      "chunks": 59,
+      "expected_products": 1770,
+      "gps_end": 1421625600,
+      "gps_start": 1396417050,
+      "run": "O4b"
+    }
+  ],
+  "injections": [
+    {
+      "id": 0,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 265.5807802650554,
+          "detector_frequency_low_hz": 265.56792091119496,
+          "source_to_detector_factor_max": 1.00002348433602,
+          "source_to_detector_factor_min": 0.9999758735112477,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 265.5808196666506,
+          "detector_frequency_low_hz": 265.5678814957825,
+          "source_to_detector_factor_max": 1.0000236326996195,
+          "source_to_detector_factor_min": 0.9999757250955003,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 1,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 848.9611614948949,
+          "detector_frequency_low_hz": 848.817451494775,
+          "source_to_detector_factor_max": 1.000074277437818,
+          "source_to_detector_factor_min": 0.9999233062061392,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 848.9613592116832,
+          "detector_frequency_low_hz": 848.8172547667067,
+          "source_to_detector_factor_max": 1.0000745103477355,
+          "source_to_detector_factor_min": 0.9999230744566857,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 2,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 575.2197568642105,
+          "detector_frequency_low_hz": 575.1089487169636,
+          "source_to_detector_factor_max": 1.0000978303297066,
+          "source_to_detector_factor_min": 0.9999051876323362,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 575.2199095730422,
+          "detector_frequency_low_hz": 575.1087953645883,
+          "source_to_detector_factor_max": 1.000098095834793,
+          "source_to_detector_factor_min": 0.9999049210083585,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 3,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 108.86668555565784,
+          "detector_frequency_low_hz": 108.84793939040199,
+          "source_to_detector_factor_max": 1.0000875106857798,
+          "source_to_detector_factor_min": 0.9999153018517084,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 108.86670965289161,
+          "detector_frequency_low_hz": 108.84791524335334,
+          "source_to_detector_factor_max": 1.0000877320514108,
+          "source_to_detector_factor_min": 0.9999150800284606,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 4,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 1387.6211629593465,
+          "detector_frequency_low_hz": 1386.030588907629,
+          "source_to_detector_factor_max": 1.0000988410130203,
+          "source_to_detector_factor_min": 0.999901384395167,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 1387.621522395547,
+          "detector_frequency_low_hz": 1386.030227386988,
+          "source_to_detector_factor_max": 1.0000991000691208,
+          "source_to_detector_factor_min": 0.9999011235892422,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 5,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 52.81086470783381,
+          "detector_frequency_low_hz": 52.805794520524024,
+          "source_to_detector_factor_max": 1.0000481051113137,
+          "source_to_detector_factor_min": 0.9999520939774146,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 52.81086622533159,
+          "detector_frequency_low_hz": 52.805792976877264,
+          "source_to_detector_factor_max": 1.0000481338472715,
+          "source_to_detector_factor_min": 0.999952064746289,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 6,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 144.57262083879496,
+          "detector_frequency_low_hz": 144.20762639434437,
+          "source_to_detector_factor_max": 1.0000553009449875,
+          "source_to_detector_factor_min": 0.9999437184607424,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 144.57263687393026,
+          "detector_frequency_low_hz": 144.20761035273716,
+          "source_to_detector_factor_max": 1.0000554118651739,
+          "source_to_detector_factor_min": 0.9999436072273438,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 7,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 1220.4121868712073,
+          "detector_frequency_low_hz": 1220.1095802654593,
+          "source_to_detector_factor_max": 1.0001015964489366,
+          "source_to_detector_factor_min": 0.9999011917079517,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 1220.4124925091753,
+          "detector_frequency_low_hz": 1220.1092758030836,
+          "source_to_detector_factor_max": 1.000101846912692,
+          "source_to_detector_factor_min": 0.999900942195697,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 8,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 188.98537757361515,
+          "detector_frequency_low_hz": 188.50322575624878,
+          "source_to_detector_factor_max": 1.0000881947954843,
+          "source_to_detector_factor_min": 0.9999094539903279,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 188.98541953134614,
+          "detector_frequency_low_hz": 188.5031836969473,
+          "source_to_detector_factor_max": 1.0000884168308184,
+          "source_to_detector_factor_min": 0.9999092308880811,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 9,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 763.8773330292051,
+          "detector_frequency_low_hz": 763.8177188106785,
+          "source_to_detector_factor_max": 1.0000392965158191,
+          "source_to_detector_factor_min": 0.9999612518379261,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 763.8773839405957,
+          "detector_frequency_low_hz": 763.817667917988,
+          "source_to_detector_factor_max": 1.000039363167085,
+          "source_to_detector_factor_min": 0.9999611852111417,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 10,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 26.323202011803613,
+          "detector_frequency_low_hz": 26.31574122187202,
+          "source_to_detector_factor_max": 1.0000589842255738,
+          "source_to_detector_factor_min": 0.9999429336948348,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 26.323207171459963,
+          "detector_frequency_low_hz": 26.315736085024195,
+          "source_to_detector_factor_max": 1.0000591802488648,
+          "source_to_detector_factor_min": 0.9999427385053989,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 11,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 31.427206132544683,
+          "detector_frequency_low_hz": 31.422048979343234,
+          "source_to_detector_factor_max": 1.000081738351416,
+          "source_to_detector_factor_min": 0.9999184628813697,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 31.427210527227988,
+          "detector_frequency_low_hz": 31.422044601698754,
+          "source_to_detector_factor_max": 1.0000818781997531,
+          "source_to_detector_factor_min": 0.9999183235751282,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 12,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 36.99130773627399,
+          "detector_frequency_low_hz": 36.65994289742417,
+          "source_to_detector_factor_max": 1.0000988875344132,
+          "source_to_detector_factor_min": 0.9998988856452149,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 36.99131715792585,
+          "detector_frequency_low_hz": 36.65993356629961,
+          "source_to_detector_factor_max": 1.0000991422586747,
+          "source_to_detector_factor_min": 0.9998986311390614,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 13,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 12.426833422160417,
+          "detector_frequency_low_hz": 12.42384035942229,
+          "source_to_detector_factor_max": 1.0000979716002878,
+          "source_to_detector_factor_min": 0.9998988092261611,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 12.426836617208892,
+          "detector_frequency_low_hz": 12.423837144797908,
+          "source_to_detector_factor_max": 1.000098228734297,
+          "source_to_detector_factor_min": 0.9998985505059106,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 14,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 1991.2901361114887,
+          "detector_frequency_low_hz": 1990.8924330014331,
+          "source_to_detector_factor_max": 1.0000994301061694,
+          "source_to_detector_factor_min": 0.9998997149533894,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 1991.2906486460581,
+          "detector_frequency_low_hz": 1990.8919200755358,
+          "source_to_detector_factor_max": 1.0000996875199544,
+          "source_to_detector_factor_min": 0.9998994573430585,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 15,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 2991.3895662176583,
+          "detector_frequency_low_hz": 2990.792147954822,
+          "source_to_detector_factor_max": 1.0000994301061694,
+          "source_to_detector_factor_min": 0.9998997149533894,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0,
+          "detector_frequency_high_hz": 2991.3903361660127,
+          "detector_frequency_low_hz": 2990.791377418594,
+          "source_to_detector_factor_max": 1.0000996875199544,
+          "source_to_detector_factor_min": 0.9998994573430585,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 16,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0001759027208554563,
+          "detector_frequency_high_hz": 234.6297431877631,
+          "detector_frequency_low_hz": 234.50356611501257,
+          "source_to_detector_factor_max": 1.0002674851439592,
+          "source_to_detector_factor_min": 0.9997295702934026,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0001759027208554563,
+          "detector_frequency_high_hz": 234.62980350708736,
+          "detector_frequency_low_hz": 234.50350602184818,
+          "source_to_detector_factor_max": 1.0002677422957507,
+          "source_to_detector_factor_min": 0.99972931410577,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    },
+    {
+      "id": 17,
+      "detectors": {
+        "H1": {
+          "binary_orbital_speed_bound": 0.0001759027208554563,
+          "detector_frequency_high_hz": 890.3510129401291,
+          "detector_frequency_low_hz": 889.8954464740285,
+          "source_to_detector_factor_max": 1.0002561589130143,
+          "source_to_detector_factor_min": 0.9997443572113387,
+          "ssb_slope_sample_count": 172809
+        },
+        "L1": {
+          "binary_orbital_speed_bound": 0.0001759027208554563,
+          "detector_frequency_high_hz": 890.3512412526776,
+          "detector_frequency_low_hz": 889.8952178396272,
+          "source_to_detector_factor_max": 1.0002564154085194,
+          "source_to_detector_factor_min": 0.9997441003542512,
+          "ssb_slope_sample_count": 172809
+        }
+      }
+    }
+  ]
+}

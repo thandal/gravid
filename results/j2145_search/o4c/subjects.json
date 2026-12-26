@@ -1,0 +1,757 @@
+[
+  {
+    "id": "S1",
+    "kind": "subject",
+    "tile": 1,
+    "frequency_at_o4ab_epoch_hz": 104.2264699074074,
+    "o4ab_disposition": "followup_outlier",
+    "o4ab_first_stage_robust_z": 5.0577836941803,
+    "joint": {
+      "robust_z": 1.668072635623878,
+      "logz": 285.059326171875,
+      "recovered_frequency_hz": 104.22620833333333,
+      "window_hz": [
+        104.22616052970287,
+        104.22651990740741
+      ],
+      "p_unannotated": 0.45263157894736844,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.4312977099236641,
+      "p_unannotated_cell_centres": 0.4545112781954887
+    },
+    "H1": {
+      "robust_z": 1.4804046487014235,
+      "logz": 170.1949462890625,
+      "recovered_frequency_hz": 104.22621527777778,
+      "window_hz": [
+        104.22616052970287,
+        104.22651990740741
+      ],
+      "p_unannotated": 0.5451127819548872,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.5229007633587787,
+      "p_unannotated_cell_centres": 0.562781954887218
+    },
+    "L1": {
+      "robust_z": 1.103847634490725,
+      "logz": 162.0504913330078,
+      "recovered_frequency_hz": 104.22631018518518,
+      "window_hz": [
+        104.22616057053115,
+        104.22651990740741
+      ],
+      "p_unannotated": 0.6390977443609023,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.6793893129770993,
+      "p_unannotated_cell_centres": 0.6266917293233083
+    },
+    "power": {
+      "informative": false,
+      "smallest_lower_bound": 0.016686282214939493,
+      "deciding_population": "2024 orbit errors (the campaign's own orbits)",
+      "by_population": {
+        "2024": {
+          "recovered": 2,
+          "injections": 40,
+          "fraction": 0.05,
+          "wilson_lower_95": 0.016686282214939493
+        },
+        "2026": {
+          "recovered": 5,
+          "injections": 40,
+          "fraction": 0.125,
+          "wilson_lower_95": 0.06219135869811123
+        },
+        "dr4": {
+          "recovered": 4,
+          "injections": 40,
+          "fraction": 0.1,
+          "wilson_lower_95": 0.04569217424598505
+        }
+      },
+      "square_law": "not checkable: no signal reached z >= 20 in both runs"
+    },
+    "outcome": "unresolved for lack of power",
+    "whole_o4_catalogue_T2600154": {
+      "always_present_line": true,
+      "time_limited_line": true
+    }
+  },
+  {
+    "id": "S2",
+    "kind": "subject",
+    "tile": 1,
+    "frequency_at_o4ab_epoch_hz": 109.74430555555556,
+    "o4ab_disposition": "followup_outlier",
+    "o4ab_first_stage_robust_z": 6.086851102679956,
+    "joint": {
+      "robust_z": 1.1061991790170596,
+      "logz": 281.1438293457031,
+      "recovered_frequency_hz": 109.74415277777777,
+      "window_hz": [
+        109.74399617785102,
+        109.74435555555556
+      ],
+      "p_unannotated": 0.6763157894736842,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.6755725190839694,
+      "p_unannotated_cell_centres": 0.6842105263157895
+    },
+    "H1": {
+      "robust_z": 0.8455642559842029,
+      "logz": 166.89556884765625,
+      "recovered_frequency_hz": 109.74428703703704,
+      "window_hz": [
+        109.74399617785102,
+        109.74435555555556
+      ],
+      "p_unannotated": 0.8048872180451128,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.8358778625954199,
+      "p_unannotated_cell_centres": 0.8142857142857143
+    },
+    "L1": {
+      "robust_z": 2.574642722650705,
+      "logz": 170.24258422851562,
+      "recovered_frequency_hz": 109.74409953703703,
+      "window_hz": [
+        109.7439962186793,
+        109.74435555555556
+      ],
+      "p_unannotated": 0.12330827067669173,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.13740458015267176,
+      "p_unannotated_cell_centres": 0.13007518796992482
+    },
+    "power": {
+      "informative": false,
+      "smallest_lower_bound": 0.11654735446233844,
+      "deciding_population": "2024 orbit errors (the campaign's own orbits)",
+      "by_population": {
+        "2024": {
+          "recovered": 8,
+          "injections": 40,
+          "fraction": 0.2,
+          "wilson_lower_95": 0.11654735446233844
+        },
+        "2026": {
+          "recovered": 11,
+          "injections": 40,
+          "fraction": 0.275,
+          "wilson_lower_95": 0.17596602108435797
+        },
+        "dr4": {
+          "recovered": 11,
+          "injections": 40,
+          "fraction": 0.275,
+          "wilson_lower_95": 0.17596602108435797
+        }
+      },
+      "square_law": "not checkable: no signal reached z >= 20 in both runs"
+    },
+    "outcome": "unresolved for lack of power",
+    "whole_o4_catalogue_T2600154": {
+      "always_present_line": false,
+      "time_limited_line": true
+    }
+  },
+  {
+    "id": "S3",
+    "kind": "subject",
+    "tile": 4,
+    "frequency_at_o4ab_epoch_hz": 172.9501527777778,
+    "o4ab_disposition": "followup_outlier",
+    "o4ab_first_stage_robust_z": 8.55740853370877,
+    "joint": {
+      "robust_z": 1.1121851309259252,
+      "logz": 293.9852294921875,
+      "recovered_frequency_hz": 172.94997453703704,
+      "window_hz": [
+        172.94984340007326,
+        172.95020277777778
+      ],
+      "p_unannotated": 0.7710892710892711,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.8031746031746032,
+      "p_unannotated_cell_centres": 0.7612612612612613
+    },
+    "H1": {
+      "robust_z": 2.4187018083341862,
+      "logz": 179.4542694091797,
+      "recovered_frequency_hz": 172.94988425925928,
+      "window_hz": [
+        172.94984340007326,
+        172.95020277777778
+      ],
+      "p_unannotated": 0.24651924651924653,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.23174603174603176,
+      "p_unannotated_cell_centres": 0.23177723177723178
+    },
+    "L1": {
+      "robust_z": 1.3526268681431004,
+      "logz": 175.08412170410156,
+      "recovered_frequency_hz": 172.94987037037038,
+      "window_hz": [
+        172.94984344090156,
+        172.95020277777778
+      ],
+      "p_unannotated": 0.6244881244881245,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.7015873015873015,
+      "p_unannotated_cell_centres": 0.6621621621621622
+    },
+    "power": {
+      "informative": false,
+      "smallest_lower_bound": 0.03306782089201595,
+      "deciding_population": "2024 orbit errors (the campaign's own orbits)",
+      "by_population": {
+        "2024": {
+          "recovered": 4,
+          "injections": 55,
+          "fraction": 0.07272727272727272,
+          "wilson_lower_95": 0.03306782089201595
+        },
+        "2026": {
+          "recovered": 6,
+          "injections": 55,
+          "fraction": 0.10909090909090909,
+          "wilson_lower_95": 0.05747096535051275
+        },
+        "dr4": {
+          "recovered": 5,
+          "injections": 55,
+          "fraction": 0.09090909090909091,
+          "wilson_lower_95": 0.04495338818644008
+        }
+      },
+      "square_law": "not checkable: no signal reached z >= 20 in both runs"
+    },
+    "outcome": "unresolved for lack of power",
+    "whole_o4_catalogue_T2600154": {
+      "always_present_line": false,
+      "time_limited_line": true
+    }
+  },
+  {
+    "id": "S4",
+    "kind": "subject",
+    "tile": 9,
+    "frequency_at_o4ab_epoch_hz": 345.8415162037037,
+    "o4ab_disposition": "followup_outlier",
+    "o4ab_first_stage_robust_z": 9.39327762829677,
+    "joint": {
+      "robust_z": 2.781003406201899,
+      "logz": 301.92645263671875,
+      "recovered_frequency_hz": 345.8413356481481,
+      "window_hz": [
+        345.84120682599917,
+        345.8415662037037
+      ],
+      "p_unannotated": 0.20321081537811575,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.17196261682242991,
+      "p_unannotated_cell_centres": 0.20532319391634982
+    },
+    "H1": {
+      "robust_z": 1.2768370098139545,
+      "logz": 176.2611846923828,
+      "recovered_frequency_hz": 345.8414259259259,
+      "window_hz": [
+        345.84120682599917,
+        345.8415662037037
+      ],
+      "p_unannotated": 0.6717363751584284,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.6841121495327103,
+      "p_unannotated_cell_centres": 0.6679340937896071
+    },
+    "L1": {
+      "robust_z": 2.10552766221929,
+      "logz": 176.3025360107422,
+      "recovered_frequency_hz": 345.8412384259259,
+      "window_hz": [
+        345.84120686682746,
+        345.8415662037037
+      ],
+      "p_unannotated": 0.4017743979721166,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.39626168224299063,
+      "p_unannotated_cell_centres": 0.3996620194338826
+    },
+    "power": {
+      "informative": false,
+      "smallest_lower_bound": 0.03980547294073011,
+      "deciding_population": "2024 orbit errors (the campaign's own orbits)",
+      "by_population": {
+        "2024": {
+          "recovered": 5,
+          "injections": 62,
+          "fraction": 0.08064516129032258,
+          "wilson_lower_95": 0.03980547294073011
+        },
+        "2026": {
+          "recovered": 8,
+          "injections": 62,
+          "fraction": 0.12903225806451613,
+          "wilson_lower_95": 0.07426068242789266
+        },
+        "dr4": {
+          "recovered": 8,
+          "injections": 62,
+          "fraction": 0.12903225806451613,
+          "wilson_lower_95": 0.07426068242789266
+        }
+      },
+      "square_law": "not checkable: no signal reached z >= 20 in both runs"
+    },
+    "outcome": "unresolved for lack of power",
+    "whole_o4_catalogue_T2600154": {
+      "always_present_line": false,
+      "time_limited_line": true
+    }
+  },
+  {
+    "id": "I1",
+    "kind": "subject",
+    "tile": 2,
+    "frequency_at_o4ab_epoch_hz": 118.72641203703704,
+    "o4ab_disposition": "inconclusive",
+    "o4ab_first_stage_robust_z": 7.6099050365772465,
+    "joint": {
+      "robust_z": 2.710157857632827,
+      "logz": 298.3657531738281,
+      "recovered_frequency_hz": 118.7264236111111,
+      "window_hz": [
+        118.7261026593325,
+        118.72646203703704
+      ],
+      "p_unannotated": 0.19191506737443856,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.19191506737443856,
+      "p_unannotated_cell_centres": 0.17721518987341772
+    },
+    "H1": {
+      "robust_z": 3.110394276228153,
+      "logz": 180.85812377929688,
+      "recovered_frequency_hz": 118.7264212962963,
+      "window_hz": [
+        118.7261026593325,
+        118.72646203703704
+      ],
+      "p_unannotated": 0.10534912209064924,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.10534912209064924,
+      "p_unannotated_cell_centres": 0.09187423438138015
+    },
+    "L1": {
+      "robust_z": 1.4777674757670134,
+      "logz": 171.18206787109375,
+      "recovered_frequency_hz": 118.72628240740741,
+      "window_hz": [
+        118.72610270016078,
+        118.72646203703704
+      ],
+      "p_unannotated": 0.6129032258064516,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.6129032258064516,
+      "p_unannotated_cell_centres": 0.6067782768476929
+    },
+    "power": {
+      "informative": false,
+      "smallest_lower_bound": 0.057760915403510416,
+      "deciding_population": "2024 orbit errors (the campaign's own orbits)",
+      "by_population": {
+        "2024": {
+          "recovered": 5,
+          "injections": 43,
+          "fraction": 0.11627906976744186,
+          "wilson_lower_95": 0.057760915403510416
+        },
+        "2026": {
+          "recovered": 5,
+          "injections": 43,
+          "fraction": 0.11627906976744186,
+          "wilson_lower_95": 0.057760915403510416
+        },
+        "dr4": {
+          "recovered": 6,
+          "injections": 43,
+          "fraction": 0.13953488372093023,
+          "wilson_lower_95": 0.07390971242527944
+        }
+      },
+      "square_law": "not checkable: no signal reached z >= 20 in both runs"
+    },
+    "outcome": "unresolved for lack of power",
+    "whole_o4_catalogue_T2600154": {
+      "always_present_line": false,
+      "time_limited_line": false
+    }
+  },
+  {
+    "id": "I2",
+    "kind": "subject",
+    "tile": 9,
+    "frequency_at_o4ab_epoch_hz": 339.29861805555555,
+    "o4ab_disposition": "inconclusive",
+    "o4ab_first_stage_robust_z": 8.921467133018115,
+    "joint": {
+      "robust_z": 2.124969648432284,
+      "logz": 298.82525634765625,
+      "recovered_frequency_hz": 339.2984814814815,
+      "window_hz": [
+        339.298308677851,
+        339.29866805555554
+      ],
+      "p_unannotated": 0.4144486692015209,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.3925233644859813,
+      "p_unannotated_cell_centres": 0.3988170680185889
+    },
+    "H1": {
+      "robust_z": 4.28918613377227,
+      "logz": 187.86634826660156,
+      "recovered_frequency_hz": 339.2984050925926,
+      "window_hz": [
+        339.298308677851,
+        339.29866805555554
+      ],
+      "p_unannotated": 0.019856358259400086,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.022429906542056073,
+      "p_unannotated_cell_centres": 0.02323616392057457
+    },
+    "L1": {
+      "robust_z": 2.044804014349498,
+      "logz": 176.07992553710938,
+      "recovered_frequency_hz": 339.29844444444444,
+      "window_hz": [
+        339.2983087186793,
+        339.29866805555554
+      ],
+      "p_unannotated": 0.4216307562315167,
+      "own_annotation_class": "time_limited",
+      "p_own_class": 0.42429906542056073,
+      "p_unannotated_cell_centres": 0.41951837769328265
+    },
+    "power": {
+      "informative": false,
+      "smallest_lower_bound": 0.019501209305694215,
+      "deciding_population": "Gaia DR4 astrometric orbit",
+      "by_population": {
+        "2024": {
+          "recovered": 4,
+          "injections": 62,
+          "fraction": 0.06451612903225806,
+          "wilson_lower_95": 0.029291489426756176
+        },
+        "2026": {
+          "recovered": 4,
+          "injections": 62,
+          "fraction": 0.06451612903225806,
+          "wilson_lower_95": 0.029291489426756176
+        },
+        "dr4": {
+          "recovered": 3,
+          "injections": 62,
+          "fraction": 0.04838709677419355,
+          "wilson_lower_95": 0.019501209305694215
+        }
+      },
+      "square_law": "not checkable: no signal reached z >= 20 in both runs"
+    },
+    "outcome": "unresolved for lack of power",
+    "whole_o4_catalogue_T2600154": {
+      "always_present_line": false,
+      "time_limited_line": true
+    }
+  },
+  {
+    "id": "I3",
+    "kind": "subject",
+    "tile": 10,
+    "frequency_at_o4ab_epoch_hz": 372.48152546296296,
+    "o4ab_disposition": "inconclusive",
+    "o4ab_first_stage_robust_z": 8.662642360760438,
+    "joint": {
+      "robust_z": 1.6627322486059368,
+      "logz": 297.45404052734375,
+      "recovered_frequency_hz": 372.4812314814815,
+      "window_hz": [
+        372.48121608525844,
+        372.48157546296295
+      ],
+      "p_unannotated": 0.6410144293834718,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.6410144293834718,
+      "p_unannotated_cell_centres": 0.6217752514210756
+    },
+    "H1": {
+      "robust_z": 4.049532362444907,
+      "logz": 187.55764770507812,
+      "recovered_frequency_hz": 372.4814768518519,
+      "window_hz": [
+        372.48121608525844,
+        372.48157546296295
+      ],
+      "p_unannotated": 0.03323130738959335,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.03323130738959335,
+      "p_unannotated_cell_centres": 0.03935286401399213
+    },
+    "L1": {
+      "robust_z": 3.2793097162080382,
+      "logz": 181.047607421875,
+      "recovered_frequency_hz": 372.4814861111111,
+      "window_hz": [
+        372.48121612608674,
+        372.48157546296295
+      ],
+      "p_unannotated": 0.11718408395277656,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.11718408395277656,
+      "p_unannotated_cell_centres": 0.12767818102317446
+    },
+    "power": {
+      "informative": false,
+      "smallest_lower_bound": 0.004301992430414864,
+      "deciding_population": "2024 orbit errors (the campaign's own orbits)",
+      "by_population": {
+        "2024": {
+          "recovered": 1,
+          "injections": 52,
+          "fraction": 0.019230769230769232,
+          "wilson_lower_95": 0.004301992430414864
+        },
+        "2026": {
+          "recovered": 2,
+          "injections": 52,
+          "fraction": 0.038461538461538464,
+          "wilson_lower_95": 0.012810383035096693
+        },
+        "dr4": {
+          "recovered": 3,
+          "injections": 52,
+          "fraction": 0.057692307692307696,
+          "wilson_lower_95": 0.023289743592634055
+        }
+      },
+      "square_law": "not checkable: no signal reached z >= 20 in both runs"
+    },
+    "outcome": "unresolved for lack of power",
+    "whole_o4_catalogue_T2600154": {
+      "always_present_line": false,
+      "time_limited_line": false
+    }
+  },
+  {
+    "id": "I4",
+    "kind": "subject",
+    "tile": 11,
+    "frequency_at_o4ab_epoch_hz": 409.02682175925924,
+    "o4ab_disposition": "inconclusive",
+    "o4ab_first_stage_robust_z": 9.647950632808152,
+    "joint": {
+      "robust_z": 2.233491793904087,
+      "logz": 302.37042236328125,
+      "recovered_frequency_hz": 409.0268171296296,
+      "window_hz": [
+        409.0265123815547,
+        409.0268717592592
+      ],
+      "p_unannotated": 0.37982080249318273,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.37982080249318273,
+      "p_unannotated_cell_centres": 0.3852746396571874
+    },
+    "H1": {
+      "robust_z": 3.1740240663753414,
+      "logz": 185.2666778564453,
+      "recovered_frequency_hz": 409.02670138888885,
+      "window_hz": [
+        409.0265123815547,
+        409.0268717592592
+      ],
+      "p_unannotated": 0.10518114530580444,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.10518114530580444,
+      "p_unannotated_cell_centres": 0.12738605375925205
+    },
+    "L1": {
+      "robust_z": 3.4479199521087556,
+      "logz": 183.66384887695312,
+      "recovered_frequency_hz": 409.02678009259256,
+      "window_hz": [
+        409.026512422383,
+        409.0268717592592
+      ],
+      "p_unannotated": 0.09894818854694196,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.09894818854694196,
+      "p_unannotated_cell_centres": 0.10440202571094663
+    },
+    "power": {
+      "informative": false,
+      "smallest_lower_bound": 0.0047610436949120614,
+      "deciding_population": "Gaia DR4 astrometric orbit",
+      "by_population": {
+        "2024": {
+          "recovered": 3,
+          "injections": 47,
+          "fraction": 0.06382978723404255,
+          "wilson_lower_95": 0.025795495580029037
+        },
+        "2026": {
+          "recovered": 5,
+          "injections": 47,
+          "fraction": 0.10638297872340426,
+          "wilson_lower_95": 0.052750838653734526
+        },
+        "dr4": {
+          "recovered": 1,
+          "injections": 47,
+          "fraction": 0.02127659574468085,
+          "wilson_lower_95": 0.0047610436949120614
+        }
+      },
+      "square_law": "not checkable: no signal reached z >= 20 in both runs"
+    },
+    "outcome": "unresolved for lack of power",
+    "whole_o4_catalogue_T2600154": {
+      "always_present_line": false,
+      "time_limited_line": false
+    }
+  },
+  {
+    "id": "I5",
+    "kind": "subject",
+    "tile": 12,
+    "frequency_at_o4ab_epoch_hz": 433.42064814814813,
+    "o4ab_disposition": "inconclusive",
+    "o4ab_first_stage_robust_z": 9.084349604237929,
+    "joint": {
+      "robust_z": 1.4154169290616374,
+      "logz": 300.2810363769531,
+      "recovered_frequency_hz": 433.42065046296295,
+      "window_hz": [
+        433.4203387704436,
+        433.4206981481481
+      ],
+      "p_unannotated": 0.7135900841080124,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.7135900841080124,
+      "p_unannotated_cell_centres": 0.7056219566179726
+    },
+    "H1": {
+      "robust_z": 2.4649660409962295,
+      "logz": 183.35598754882812,
+      "recovered_frequency_hz": 433.4206967592593,
+      "window_hz": [
+        433.4203387704436,
+        433.4206981481481
+      ],
+      "p_unannotated": 0.2682602921646746,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.2682602921646746,
+      "p_unannotated_cell_centres": 0.2793271359008411
+    },
+    "L1": {
+      "robust_z": 2.4830455254100015,
+      "logz": 181.648681640625,
+      "recovered_frequency_hz": 433.4206412037037,
+      "window_hz": [
+        433.4203388112719,
+        433.4206981481481
+      ],
+      "p_unannotated": 0.28818061088977426,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.28818061088977426,
+      "p_unannotated_cell_centres": 0.30677290836653387
+    },
+    "power": {
+      "informative": false,
+      "smallest_lower_bound": 3.2978603284139724e-18,
+      "deciding_population": "2026 reconstruction",
+      "by_population": {
+        "2024": {
+          "recovered": 1,
+          "injections": 52,
+          "fraction": 0.019230769230769232,
+          "wilson_lower_95": 0.004301992430414864
+        },
+        "2026": {
+          "recovered": 0,
+          "injections": 52,
+          "fraction": 0.0,
+          "wilson_lower_95": 3.2978603284139724e-18
+        },
+        "dr4": {
+          "recovered": 3,
+          "injections": 52,
+          "fraction": 0.057692307692307696,
+          "wilson_lower_95": 0.023289743592634055
+        }
+      },
+      "square_law": "not checkable: no signal reached z >= 20 in both runs"
+    },
+    "outcome": "unresolved for lack of power",
+    "whole_o4_catalogue_T2600154": {
+      "always_present_line": false,
+      "time_limited_line": false
+    }
+  },
+  {
+    "id": "272-Hz feature",
+    "kind": "check",
+    "tile": 7,
+    "frequency_at_o4ab_epoch_hz": 272.0130717592592,
+    "o4ab_disposition": null,
+    "o4ab_first_stage_robust_z": 67.28587429181323,
+    "joint": {
+      "robust_z": 1.433437501486983,
+      "logz": 293.49102783203125,
+      "recovered_frequency_hz": 272.0128171296296,
+      "window_hz": [
+        272.0127623815547,
+        272.0131217592592
+      ],
+      "p_unannotated": 0.6774060305658819,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.6774060305658819,
+      "p_unannotated_cell_centres": 0.6728624535315985
+    },
+    "H1": {
+      "robust_z": 1.7088208562639933,
+      "logz": 176.61373901367188,
+      "recovered_frequency_hz": 272.0128310185185,
+      "window_hz": [
+        272.0127623815547,
+        272.0131217592592
+      ],
+      "p_unannotated": 0.5051631557207765,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.5051631557207765,
+      "p_unannotated_cell_centres": 0.49607600165220983
+    },
+    "L1": {
+      "robust_z": 4.027092323380776,
+      "logz": 182.33177185058594,
+      "recovered_frequency_hz": 272.01310185185184,
+      "window_hz": [
+        272.012762422383,
+        272.0131217592592
+      ],
+      "p_unannotated": 0.0429574555968608,
+      "own_annotation_class": "unannotated",
+      "p_own_class": 0.0429574555968608,
+      "p_unannotated_cell_centres": 0.04502271788517142
+    },
+    "power": null,
+    "outcome": "no power measured",
+    "whole_o4_catalogue_T2600154": {
+      "always_present_line": false,
+      "time_limited_line": false
+    }
+  }
+]

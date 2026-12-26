@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the article for the analysis you use."
-title: "gravid: orbital-template analysis and coherent continuous-wave search code for binary pulsars"
+title: "gravid: orbital templates and continuous-wave searches for binary pulsars and neutron-star candidates"
 authors:
   - family-names: Fairfield
     given-names: Nathaniel
@@ -14,6 +14,12 @@ references:
     year: 2026
   - type: article
     title: "Reassessing binary pulsars for the O4ab narrowband search"
+    authors:
+      - family-names: Fairfield
+        given-names: Nathaniel
+    year: 2026
+  - type: article
+    title: "A search for continuous gravitational waves from the unseen companion of J2145+2837"
     authors:
       - family-names: Fairfield
         given-names: Nathaniel

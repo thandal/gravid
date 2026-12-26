@@ -1,0 +1,284 @@
+{
+  "anchors": [
+    {
+      "absolute_delta_in_published_half_width": [
+        0.12765519426915906,
+        0.0780376141402605,
+        0.046482271941095596
+      ],
+      "published_p16_p50_p84": [
+        889.5600989,
+        889.7314213,
+        889.8988156
+      ],
+      "quantity": "period_days",
+      "reconstructed_p16_p50_p84": [
+        889.5817183730703,
+        889.7446376215687,
+        889.9066877608802
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.013483238424869797,
+        0.04621130209059883,
+        0.08038514035280872
+      ],
+      "published_p16_p50_p84": [
+        2456995.672,
+        2456996.368,
+        2456997.082
+      ],
+      "quantity": "t_periastron_bjd",
+      "reconstructed_p16_p50_p84": [
+        2456995.6624943167,
+        2456996.335421032,
+        2456997.025328476
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.07771931547854533,
+        0.1099567980598861,
+        0.16344842990824995
+      ],
+      "published_p16_p50_p84": [
+        0.5835285382,
+        0.5851798572,
+        0.5868693909
+      ],
+      "quantity": "eccentricity",
+      "reconstructed_p16_p50_p84": [
+        0.5833987138075206,
+        0.5849961824671591,
+        0.5865963623358151
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.15330905357699795,
+        0.13244650837724709,
+        0.06113984119536222
+      ],
+      "published_p16_p50_p84": [
+        62.80362104,
+        62.96200267,
+        63.12336275
+      ],
+      "quantity": "omega_deg",
+      "reconstructed_p16_p50_p84": [
+        62.8281306894746,
+        62.98317700653603,
+        63.133137228686465
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.10672612460071212,
+        0.05217848627684833,
+        0.006683732321574039
+      ],
+      "published_p16_p50_p84": [
+        347.3170183,
+        347.6282491,
+        347.9441003
+      ],
+      "quantity": "node_deg",
+      "reconstructed_p16_p50_p84": [
+        347.3504813158334,
+        347.64460919476574,
+        347.94200467588416
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.08797094195200482,
+        0.09614660486179766,
+        0.10261811600123925
+      ],
+      "published_p16_p50_p84": [
+        54.58230836,
+        54.81895521,
+        55.04795447
+      ],
+      "quantity": "inclination_deg",
+      "reconstructed_p16_p50_p84": [
+        54.60279002345649,
+        54.8413403562718,
+        55.07184633326575
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.07879927466238416,
+        0.11228606414543364,
+        0.04425908870794929
+      ],
+      "published_p16_p50_p84": [
+        4.132509686,
+        4.145032639,
+        4.15812483
+      ],
+      "quantity": "parallax_mas",
+      "reconstructed_p16_p50_p84": [
+        4.133518913383786,
+        4.146470750851139,
+        4.158691681465282
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.07772136143318437,
+        0.023988817130046552,
+        0.07198767969984862
+      ],
+      "published_p16_p50_p84": [
+        -43.11430217,
+        -43.09746474,
+        -43.08047278
+      ],
+      "quantity": "gamma_kms",
+      "reconstructed_p16_p50_p84": [
+        -43.112987536876375,
+        -43.097058976474834,
+        -43.07925513035412
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.05372101001277656,
+        0.04565849045131501,
+        0.021008005292860073
+      ],
+      "published_p16_p50_p84": [
+        0.9718627238,
+        1.023891945,
+        1.074093287
+      ],
+      "quantity": "m1_Msun",
+      "reconstructed_p16_p50_p84": [
+        0.9746086883546395,
+        1.0262257915968498,
+        1.0751671171063988
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.028585167085772627,
+        0.04038592176584329,
+        0.01267085407698993
+      ],
+      "published_p16_p50_p84": [
+        1.410622884,
+        1.444539293,
+        1.477252262
+      ],
+      "quantity": "m2_Msun",
+      "reconstructed_p16_p50_p84": [
+        1.4115751899514755,
+        1.4458847374236075,
+        1.4776743875629392
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.21651775212627922,
+        0.08742123422838416,
+        0.04919588446957708
+      ],
+      "published_p16_p50_p84": [
+        0.02858978368,
+        0.04542899563,
+        0.06716555477
+      ],
+      "quantity": "jitter_kms",
+      "reconstructed_p16_p50_p84": [
+        0.024413614058527648,
+        0.043742824870000294,
+        0.06621667018106575
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.05223082003592663,
+        0.04031306282797711,
+        0.031417009232825824
+      ],
+      "published_p16_p50_p84": [
+        17.61179226,
+        17.64920585,
+        17.68408204
+      ],
+      "quantity": "k1_kms",
+      "reconstructed_p16_p50_p84": [
+        17.609904382755193,
+        17.64774873877852,
+        17.68294647565715
+      ]
+    },
+    {
+      "absolute_delta_in_published_half_width": [
+        0.03635858122423194,
+        0.03862681257739937,
+        0.028128763963786725
+      ],
+      "published_p16_p50_p84": [
+        5.920673415,
+        5.935732964,
+        5.951143553
+      ],
+      "quantity": "a0_mas",
+      "reconstructed_p16_p50_p84": [
+        5.921227340493694,
+        5.936321446154866,
+        5.951572096659873
+      ]
+    }
+  ],
+  "mcmc": {
+    "acceptance_fraction": 0.3341197916666667,
+    "autocorrelation_time_steps": [
+      129.59013799097178,
+      117.40821532019385,
+      131.33389630910114,
+      127.10201997381131,
+      122.01717085538509,
+      122.91484001704781,
+      124.5912717135289,
+      125.17132848378854,
+      136.5936362216461,
+      117.88192208029793,
+      130.80049833044,
+      139.22413356235097,
+      144.3214760260359,
+      144.54795656959402,
+      148.384359559953
+    ],
+    "maximum_autocorrelation_time_steps": 148.384359559953,
+    "maximum_log_probability": 15.93913903500584,
+    "minimum_effective_samples": 1293.9369120127826,
+    "samples": 192000
+  },
+  "method": {
+    "burn": 1500,
+    "gaia": "15-dimensional AstroSpectroSB1 Gaussian with Lindegren Z=-0.019575 mas applied to the parallax mean",
+    "mass_prior_Msun": [
+      1.026965852,
+      0.05
+    ],
+    "production_steps": 3000,
+    "rv": "14 released TRES velocities; formal variance plus fitted jitter",
+    "sampler": "emcee affine-invariant ensemble",
+    "sampling_coordinates": "log P, Tp/P, sqrt(e)cos(omega), sqrt(e)sin(omega), log M2, log jitter; broad finite bounds; Gaussian M1 prior",
+    "seed": 20260827,
+    "walkers": 64
+  },
+  "checks": {
+    "acceptance_fraction_reasonable": true,
+    "production_length_at_least_15_autocorrelation_times": true,
+    "published_quantiles_reproduced": true,
+    "sample_count_matches_paper": true
+  },
+  "source_sha256": "958587cfc470e940cf84c4ec4fcb0db765638db906084c4454d8352f0dceb61d",
+  "maximum_anchor_delta_in_published_half_width": 0.21651775212627922
+}

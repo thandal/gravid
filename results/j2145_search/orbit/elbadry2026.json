@@ -1,0 +1,75 @@
+{
+  "schema": "gravfold.elbadry2026_j2145_source_extract.v1",
+  "source_id": "1801110822095134848",
+  "paper": {
+    "title": "Spectroscopic follow-up of compact object binary candidates from Gaia DR3: White dwarfs, neutron stars, black holes, and the parallax zeropoint",
+    "arxiv": "2608.06453v1",
+    "submitted": "2026-08-06",
+    "url": "https://arxiv.org/abs/2608.06453"
+  },
+  "official_data_release": {
+    "url": "https://caltech.box.com/s/ydf1lpvmlhd24alu54ju1d2ygitlyija",
+    "README.md_sha256": "c0a6bcdbb66bc7ff96d1dc8600ec2728ac38d0094baf44b0af34aed18de2db63",
+    "table1.csv_sha256": "9cafbd6e63a4f0f4f7f537436a38a1c0ce814606d39431bb6313878231c8c524",
+    "table3.csv_sha256": "53d343f8c0c1e9c2ae049e5776cca194a2e2b4afb5bf7b5d1ec2b43875d6a453",
+    "table5.csv_sha256": "b154e2595ba72fd9c133a5b42eac4a4ac64cefab9971c58ab434b853507af1e6",
+    "release_scope": "complete tables and spectra; no posterior chains or equal-weight posterior samples"
+  },
+  "gaia_zeropoint_input": {
+    "archive_query_utc": "2026-08-27",
+    "archive": "gaiadr3.gaia_source",
+    "phot_g_mean_mag": 12.1887665,
+    "nu_eff_used_in_astrometry": 1.5467229,
+    "pseudocolour": null,
+    "ecl_lat_deg": 39.27078626448886,
+    "astrometric_params_solved": 31,
+    "gaiadr3_zeropoint_version": "0.1.0",
+    "lindegren_z_mas": -0.019575,
+    "correction": "parallax_corrected = parallax_catalogue - Z"
+  },
+  "m1_prior_Msun": [1.026965852, 0.05],
+  "rv_rows": [
+    [2459891.74026400, -32.45212951, 0.05937557, "TRES"],
+    [2460103.87422000, -39.53990225, 0.03156858, "TRES"],
+    [2460120.94207200, -40.10446240, 0.03799432, "TRES"],
+    [2460162.81405100, -41.62768544, 0.04358119, "TRES"],
+    [2460196.82190600, -43.10524200, 0.02701721, "TRES"],
+    [2460206.77771500, -43.45410355, 0.02807979, "TRES"],
+    [2460239.64575200, -44.91707964, 0.03623516, "TRES"],
+    [2460247.78155100, -45.23368884, 0.02819156, "TRES"],
+    [2460287.62776700, -47.25172287, 0.04126653, "TRES"],
+    [2460307.60602700, -48.35608954, 0.02533270, "TRES"],
+    [2460493.86054800, -64.03978904, 0.03569293, "TRES"],
+    [2460558.86881300, -53.91484271, 0.04101169, "TRES"],
+    [2460605.76926100, -34.46020587, 0.02859641, "TRES"],
+    [2460661.64037200, -30.24091844, 0.03059751, "TRES"]
+  ],
+  "table5_posterior_summary": {
+    "period_days": [889.5600989, 889.7314213, 889.8988156, 889.6238445],
+    "t_periastron_bjd": [2456995.672, 2456996.368, 2456997.082, 2456996.79],
+    "eccentricity": [0.5835285382, 0.5851798572, 0.5868693909, 0.5846490348],
+    "omega_deg": [62.80362104, 62.96200267, 63.12336275, 62.98718728],
+    "node_deg": [347.3170183, 347.6282491, 347.9441003, 347.4078381],
+    "inclination_deg": [54.58230836, 54.81895521, 55.04795447, 54.8498136],
+    "parallax_mas": [4.132509686, 4.145032639, 4.15812483, 4.139261696],
+    "gamma_kms": [-43.11430217, -43.09746474, -43.08047278, -43.09693188],
+    "m1_Msun": [0.9718627238, 1.023891945, 1.074093287, 1.053226827],
+    "m2_Msun": [1.410622884, 1.444539293, 1.477252262, 1.463050168],
+    "jitter_kms": [0.02858978368, 0.04542899563, 0.06716555477, 0.0401037623],
+    "k1_kms": [17.61179226, 17.64920585, 17.68408204, 17.64441218],
+    "a0_mas": [5.920673415, 5.935732964, 5.951143553, 5.92589472]
+  },
+  "table5_metadata": {
+    "n_rv": 14,
+    "n_tres": 14,
+    "n_feros": 0,
+    "n_posterior_samples": 192000,
+    "flux_ratio": 0,
+    "parallax_zeropoint_prescription": "Lindegren et al. (2021)"
+  },
+  "conventions": {
+    "summary_array": "[posterior p16, p50, p84, maximum-posterior value]",
+    "table_angles": "published Table 5 branch; reconstruction maps internally to the Gaia AstroSpectroSB1 Thiele-Innes branch and returns omega for the unseen companion",
+    "time": "BJD in the official release"
+  }
+}

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "gravid"
 version = "0.1.0"
-description = "Orbital-template analysis and coherent continuous-wave search code for binary pulsars"
+description = "Orbital templates and continuous-wave searches for binary pulsars and neutron-star candidates"
 requires-python = ">=3.10"
 license = "BSD-3-Clause"
 license-files = ["LICENSE"]

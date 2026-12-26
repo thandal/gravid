@@ -1,7 +1,7 @@
 # gravid
 
-Code and results for coherent continuous gravitational-wave searches of
-binary pulsars, published article by article.
+Code and results for continuous gravitational-wave searches of binary
+pulsars and neutron-star candidates, published article by article.
 
 ## Articles
 
@@ -9,10 +9,12 @@ binary pulsars, published article by article.
 |---|---|
 | Radio timing supports one orbital template for PSR J0437−4715 in LIGO O4a | [`articles/j0437-one-orbital-template/`](articles/j0437-one-orbital-template/) |
 | Reassessing binary pulsars for the O4ab narrowband search | [`articles/o4ab-binary-targets/`](articles/o4ab-binary-targets/) |
+| A search for continuous gravitational waves from the unseen companion of J2145+2837 | [`articles/j2145-o4/`](articles/j2145-o4/) |
 
-Each article folder holds the text, the PDF and a README that
-maps every number in the article to the script that computes it and the
-saved file that holds it.
+Each article folder holds the text, the PDF, a bibliography and a README
+that maps the results to the analysis code and saved measurements.
+The [J2145 reproduction guide](articles/j2145-o4/README.md) explains
+which steps can be rerun from the surviving data.
 
 ## Layout
 
@@ -26,7 +28,7 @@ saved file that holds it.
 
 Bulk outputs (`results/timing/`), downloaded radio data and the reduced
 strain are not in the repository. Each article's README says where they come
-from.
+from and how much of the analysis can be repeated.
 
 ## Install
 

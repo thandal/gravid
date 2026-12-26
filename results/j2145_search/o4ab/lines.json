@@ -1,0 +1,162 @@
+{
+  "near_272": {
+    "df_hz": 1.899499459098534e-08,
+    "tooth": {
+      "background_mad_scale": 3.476093787889528e-55,
+      "background_median": 3.382467386478884e-55,
+      "band_bins": 2632273,
+      "log10_peak_over_median": 1.2236791294854943,
+      "peak_offset_from_tooth_hz": 0.00032821451153763567,
+      "peak_power": 5.661255392094178e-54,
+      "robust_z": 15.313190547364647,
+      "tooth_window_hz": 0.0005
+    }
+  },
+  "survivors": [
+    {
+      "evidence": {
+        "d1_nominated_tooth": {
+          "cataloged_segment_gps": [
+            1379289618,
+            1380499218
+          ],
+          "f0_hz": 104.212539,
+          "name": "H1 OM2 heater driver comb h94"
+        },
+        "rubric_path": "identified_instrumental D2 clause fails (time-limited tooth); likely_residual_line D3 clause passes: cataloged 53.2 >> controls",
+        "scan_H1_extra_feature": {
+          "coherent_z": 92.5,
+          "note": "strong H1, O4a-only barycentric-stationary feature near the candidate; not present in L1 (L1 scan peak z=20.9, in-control-range); a plausible driver of the post-cut recovery since the catalog cut removes only the 14-d interval, not the rest of O4a",
+          "offset_from_candidate_mhz": 24.32,
+          "welch_O4a_z": 220.7,
+          "welch_O4b_z": 7.3
+        },
+        "tooth_H1": {
+          "coherent_z": 10.9,
+          "d3_max_excess_cataloged": 102.2,
+          "d3_mean_excess": {
+            "after": 8.5,
+            "before": 7.8,
+            "cataloged": 53.2,
+            "o4a_ctrl_a": 9.5,
+            "o4a_ctrl_b": 10.2,
+            "o4b": 8.5
+          },
+          "welch_O4a_z": 3.7,
+          "welch_O4b_z": 3.3
+        },
+        "tooth_L1": {
+          "d3_mean_excess_cataloged": 8.1,
+          "note": "flat - H1-only feature"
+        },
+        "track_H1": {
+          "coherent_z": 11.3,
+          "d3_flat": true
+        }
+      },
+      "exploratory_label": "likely_residual_line",
+      "frequency_hz": 104.226469907,
+      "frozen_disposition": "followup_outlier",
+      "id": "S1"
+    },
+    {
+      "evidence": {
+        "rubric_path": "no tooth confirmation; no interval-localized excess",
+        "scan_H1_peak": {
+          "coherent_z": 20.2,
+          "note": "within the 24-control coherent range (8.5-23.8)",
+          "offset_mhz": -32.04
+        },
+        "tooth_H1_OM2_h99": {
+          "coherent_z": 14.3,
+          "d3_cataloged_vs_controls": [
+            9.1,
+            8.0,
+            9.7
+          ],
+          "welch_z": [
+            3.6,
+            4.0
+          ]
+        },
+        "track_flat": true
+      },
+      "exploratory_label": "unresolved_exploratory",
+      "frequency_hz": 109.744305556,
+      "frozen_disposition": "followup_outlier",
+      "id": "S2"
+    },
+    {
+      "evidence": {
+        "rubric_path": "no tooth confirmation; no interval-localized excess",
+        "tooth_H1_OM2_h156": {
+          "coherent_z": 14.1,
+          "d3_cataloged_vs_controls": [
+            9.4,
+            7.9,
+            9.2
+          ],
+          "welch_z": [
+            4.2,
+            5.0
+          ]
+        },
+        "track_H1": {
+          "coherent_z": 19.8,
+          "note": "within control scatter",
+          "vs_track_control": 16.4
+        },
+        "track_L1_d3_cataloged": {
+          "controls": [
+            8.0,
+            9.4
+          ],
+          "note": "mild, within D3 scatter",
+          "value": 11.2
+        }
+      },
+      "exploratory_label": "unresolved_exploratory",
+      "frequency_hz": 172.950152778,
+      "frozen_disposition": "followup_outlier",
+      "id": "S3"
+    },
+    {
+      "evidence": {
+        "rubric_path": "no tooth confirmation; no interval-localized excess",
+        "scan_H1_peak": {
+          "coherent_z": 19.6,
+          "note": "within control range",
+          "offset_mhz": 39.07
+        },
+        "tooth_H1_OM2_h312": {
+          "coherent_z": 13.6,
+          "d3_cataloged_vs_controls": [
+            8.7,
+            8.5,
+            9.7
+          ],
+          "note": "D1 tooth offset +55.8 mHz was already outside the SSB sweep; no stationary feature found",
+          "welch_z": [
+            4.5,
+            3.5
+          ]
+        },
+        "track_flat": true
+      },
+      "exploratory_label": "unresolved_exploratory",
+      "frequency_hz": 345.841516204,
+      "frozen_disposition": "followup_outlier",
+      "id": "S4"
+    }
+  ],
+  "control_baseline": {
+    "coherent_robust_z_range_all_24_offsource_controls": [
+      8.5,
+      23.8
+    ],
+    "d3_mean_excess_typical": [
+      7.0,
+      11.6
+    ]
+  }
+}

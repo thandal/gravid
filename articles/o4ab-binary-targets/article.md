@@ -47,6 +47,7 @@ uncertainty fell from 8.6 ms in the catalogue used for the 2001 estimate
 to 7 μs in a later fit to 24 years of Parkes observations
 ([Reardon et al. 2021, Table A3](#ref-reardon)). We revisit the
 filter count with MeerKAT timing and apply the 3% tolerance to each pulsar.
+In a recent O4a search for PSR J0435+3233, [McGloughlin et al. (2026, §IV.4.3)](#ref-mcgloughlin) likewise moved to ELL1 coordinates to remove the correlation between periastron epoch and longitude before checking each orbital error against its diagonal phase-metric spacing; here we propagate the full nine-parameter timing covariance to bound total coherent power loss directly.
 
 Extending the [companion study of J0437](https://github.com/thandal/gravid/tree/main/articles/j0437-one-orbital-template)
 across O4ab gives a largest fractional loss of $4.5\times10^{-8}$ among
@@ -229,7 +230,13 @@ TOA errors by 1.50 and gives negligible correlated noise. Twelve templates
 cover the nine-parameter orbital region for this noise covariance at 3% loss
 with uniform O4ab time weights. We bound the phase
 variance across the linearized region and check full TEMPO2 delays for
-4,151 trial orbits. The largest measured loss is 2.958%.
+4,151 trial orbits. The largest measured loss is 2.958%. Most of that count
+comes from the period change: the LOFAR error of 1.19 ms/yr is about 38
+times the 0.03 ms/yr expected from the pulsar's motion across the sky, given
+the Nançay proper motion and the parallax of
+[Swiggum et al. (2017, Table 2)](#ref-swiggum), and constraining the period
+change to that expectation in the LOFAR covariance, without refitting, leaves
+two templates at 3% loss or one at 5%.
 
 Three independent 49.8-MHz measurements from the Long Wavelength Array
 ([Kumar et al. 2025](#ref-kumar)) give O4a and O4b timing
@@ -318,6 +325,8 @@ corrections can differ from the packaged MeerKAT timing release.
 
 <a id="ref-pint"></a>Luo, J., Ransom, S., Demorest, P., et al. (2021). *PINT: A Modern Software Package for Pulsar Timing*. [ApJ 911, 45](https://doi.org/10.3847/1538-4357/abe62f).
 
+<a id="ref-mcgloughlin"></a>McGloughlin, B., Ming, J., Papa, M. A., et al. (2026). *Search for continuous gravitational waves from the pulsar J0435+3233*. [arXiv:2607.18219](https://arxiv.org/abs/2607.18219).
+
 <a id="ref-miles"></a>Miles, M. T., Shannon, R. M., Reardon, D. J., et al. (2025). *The MeerKAT Pulsar Timing Array: the 4.5-yr data release and the noise and stochastic signals of the millisecond pulsar population*. [MNRAS 536, 1467–1488](https://doi.org/10.1093/mnras/stae2572).
 
 <a id="ref-mirasola"></a>Mirasola, L., Leaci, P., Astone, P., et al. (2024). *New semicoherent targeted search for continuous gravitational waves from pulsars in binary systems*. [Physical Review D 110, 123043](https://doi.org/10.1103/PhysRevD.110.123043).
@@ -327,3 +336,5 @@ corrections can differ from the packaged MeerKAT timing release.
 <a id="ref-reardon"></a>Reardon, D. J., et al. (2021). *The Parkes pulsar timing array second data release: timing analysis*. [MNRAS 507, 2137–2153](https://doi.org/10.1093/mnras/stab1990).
 
 <a id="ref-susarla"></a>Susarla, S. C., et al. (2024). *Exploring the time variability of the solar wind using LOFAR pulsar data*. [A&A 692, A18](https://doi.org/10.1051/0004-6361/202450680).
+
+<a id="ref-swiggum"></a>Swiggum, J. K., et al. (2017). *A Multiwavelength Study of Nearby Millisecond Pulsar PSR J1400−1431: Improved Astrometry and an Optical Detection of Its Cool White Dwarf Companion*. [ApJ 847, 25](https://doi.org/10.3847/1538-4357/aa8994).

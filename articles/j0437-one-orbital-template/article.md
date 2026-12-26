@@ -49,6 +49,18 @@ them to search 6 to 49 trial times across the band
 LIGO–Virgo–KAGRA (LVK) O4a targeted search held the radio timing
 parameters fixed. The subsequent O4ab narrowband search excluded J0437 because of
 orbital uncertainty ([LVK 2025](#ref-lvk2025), [LVK 2026a](#ref-lvk2026a)).
+
+The closest recent precedent is the O4a search for PSR J0435+3233 by
+[McGloughlin et al. (2026, §IV.4.3)](#ref-mcgloughlin2026). There the
+quoted errors on the time and longitude of periastron exceeded the
+diagonal phase-metric spacings because of their low-eccentricity
+correlation; switching to the ascending-node epoch and two eccentricity
+components of the ELL1 model brought each parameter's error well below
+its diagonal spacing and justified a single orbital template. That timing
+model has no periastron-advance term, and the check compares one
+parameter at a time without propagating a joint covariance or testing
+against later radio arrival times.
+
 We test whether one orbit suffices at twice the rotation frequency
 (347.376 Hz) over 246.1 days, allowing up to 20% loss of coherent power.
 
@@ -104,7 +116,13 @@ $\omega_0$ in earlier J0437 data. Pitkin et al. assigned a correlation
 of 0.9999 to each of these two pairs in a simulation. Our fit to J0437
 gives 0.99999936 for $P_b$ and $\dot\omega$
 ([Hobbs et al. 2006, Table 9](#ref-hobbs2006),
-[Pitkin et al. 2017, §4.1.1](#ref-pitkin2017)). For the power calculation
+[Pitkin et al. 2017, §4.1.1](#ref-pitkin2017)).
+[McGloughlin et al. (2026, §IV.4.3)](#ref-mcgloughlin2026) used the ELL1
+form of the second relation to justify one orbital template for
+J0435+3233. For J0437's published T2 solution, switching
+$(T_0, e, \omega)$ to $(T_{\rm asc}, \epsilon_1, \epsilon_2)$ leaves the
+16-ms uncertainty on $P_b$ intact; recovering one template also requires
+the first relation between $P_b$ and $\dot\omega$. For the power calculation
 we retain the finite eccentricity and all ten binary parameters, including
 the longitude of the ascending node.
 
@@ -511,6 +529,10 @@ Luo, J.; Ransom, S.; Demorest, P.; et al. (2021). [PINT: A Modern Software Packa
 <a id="ref-mackinnon1985"></a>
 
 MacKinnon, J. G.; White, H. (1985). [Some heteroskedasticity-consistent covariance matrix estimators with improved finite sample properties](https://doi.org/10.1016/0304-4076(85)90158-7). *Journal of Econometrics*, **29**, 305–325.
+
+<a id="ref-mcgloughlin2026"></a>
+
+McGloughlin, B.; Ming, J.; Papa, M. A.; et al. (2026). [Search for continuous gravitational waves from the pulsar J0435+3233](https://arxiv.org/abs/2607.18219). arXiv:2607.18219.
 
 <a id="ref-mirasola2024"></a>
 

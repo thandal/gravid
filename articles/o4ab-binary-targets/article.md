@@ -8,12 +8,13 @@ The O4ab narrowband search for continuous gravitational waves omitted PSRs
 J1045−4509 and J1737−0811 because of orbital uncertainty, and J1231−1411
 because the ephemeris used in the search lacked required orbital parameters.
 We fit the three orbits to MeerKAT pulse arrival times and test the
-predictions against later observations made during O4b. With one orbital
-template per pulsar, the bound on coherent power loss stays below 2% for
-all three across the timing and noise models tested. The bound allows any
-nonnegative weights on the O4ab time grid. At the later radio epochs, the measured
-phase residuals imply less than 0.10% loss for each pulsar. All three could therefore have been included with one orbit
-per target at a 3% loss tolerance. For J1400−1431, one template covers the
+predictions against later observations made during O4b. For our timing
+fits and retained grid of power-law noise profiles, one orbit per pulsar
+bounds the coherent power loss below 2% across the simulation-calibrated
+95% joint orbital regions. The linear phase calculation allows any
+nonnegative weights on the O4ab grid. At the later radio epochs, the
+measured phase residuals imply less than 0.10% loss for each pulsar.
+These fits support including all three at a 3% tolerance. For J1400−1431, one template covers the
 five published orbital errors, but the longer timing solution gives no
 uncertainty for orbital drift. For J1745−0952, the historical errors also
 fit within one template. The MeerKAT observations we could test end in 2021.
@@ -47,7 +48,10 @@ uncertainty fell from 8.6 ms in the catalogue used for the 2001 estimate
 to 7 μs in a later fit to 24 years of Parkes observations
 ([Reardon et al. 2021, Table A3](#ref-reardon)). We revisit the
 filter count with MeerKAT timing and apply the 3% tolerance to each pulsar.
-In a recent O4a search for PSR J0435+3233, [McGloughlin et al. (2026, §IV.4.3)](#ref-mcgloughlin) likewise moved to ELL1 coordinates to remove the correlation between periastron epoch and longitude before checking each orbital error against its diagonal phase-metric spacing; here we propagate the full nine-parameter timing covariance to bound total coherent power loss directly.
+In an O4a search for PSR J0435+3233, [McGloughlin et al. (2026, §4.4.3)](#ref-mcgloughlin)
+used ELL1 coordinates to reduce the correlation between periastron epoch
+and longitude before comparing each error with its diagonal phase-metric
+spacing. Here we propagate the full nine-parameter orbital covariance.
 
 Extending the [companion study of J0437](https://github.com/thandal/gravid/tree/main/articles/j0437-one-orbital-template)
 across O4ab gives a largest fractional loss of $4.5\times10^{-8}$ among
@@ -106,6 +110,8 @@ descriptions of the timing noise. The first rescales the TOA errors. The
 second also allows noise shared by channels in the same observation.
 The other two add correlations between observations, with a power-law
 spectrum or an exponential decay ([Coles et al. 2011](#ref-coles)).
+We use all four for diagnostics. The orbital loss bounds use the retained
+profiles on the power-law grid.
 
 We simulate 200 datasets per pulsar under its fitted power-law noise model
 and refit the noise in each trial. The nominal 95% joint orbital regions
@@ -135,10 +141,11 @@ pulsar, we repeat the calculation on up to 131,072 times.
 
 <div style="break-inside: avoid">
 
-*Table 1. Coherent power lost with one orbit per pulsar. Column 2 gives the
-largest bound for the noise models tested, rounded up. It applies to any
-nonnegative weights on the O4ab time grid. Column 4 uses the measured phase
-residuals at the later radio epochs, with equal weight per epoch.*
+*Table 1. Coherent power lost with one orbit per pulsar. Column 2 rounds
+up the largest linear phase bound over the simulation-calibrated 95%
+joint regions for the adopted fits and retained power-law profiles. It
+allows any nonnegative weights on the O4ab grid. Column 4 uses the
+measured phase residuals with equal weight per radio epoch.*
 
 | Pulsar | O4ab loss bound | O4b epochs (TOAs) | Loss at O4b epochs |
 |---|---:|---:|---:|
@@ -181,26 +188,29 @@ each O4b epoch. We fit the channel residuals to a constant plus a term
 proportional to the inverse square of the radio frequency. The constant
 estimates the residual at infinite frequency. We propagate its uncertainty,
 the uncertainty in the earlier timing fit and the noise correlations between
-epochs. We then fit a quadratic trend in spin phase and test for a remaining
-sine and cosine at the orbital period.
+epochs. Using generalized least squares with that covariance, we first
+fit a single phase offset across epochs. We then allow a constant, linear
+and quadratic term together and test the remaining residuals for a sine
+and cosine at the orbital period.
 
 <div style="break-inside: avoid">
 
 *Table 2. O4b residuals after removing dispersion, using each reference
-orbit. The two $\chi^2$ columns use the power-law noise model, with degrees
-of freedom in parentheses. The last column gives the nominal orbital-test
-$p$-values across all four noise models.*
+orbit. Columns 2–4 give $\chi^2$ under the power-law noise model, with
+degrees of freedom in parentheses. The last column gives the nominal
+orbital-test $p$-values across all four noise models.*
 
-| Pulsar | Prediction $\chi^2$ (dof) | After spin trend $\chi^2$ (dof) | Orbital $p$ |
-|---|---:|---:|---:|
-| J1045−4509 | 49.67 (17) | 10.89 (14) | 0.684–0.811 |
-| J1737−0811 | 18.24 (16) | 10.65 (13) | 0.069–0.125 |
-| J1231−1411 | 79.83 (17) | 9.42 (14) | 0.952–0.988 |
+| Pulsar | Prediction | After offset | After quadratic | Orbital $p$ |
+|---|---:|---:|---:|---:|
+| J1045−4509 | 49.67 (17) | 13.26 (16) | 10.89 (14) | 0.684–0.811 |
+| J1737−0811 | 18.24 (16) | 11.71 (15) | 10.65 (13) | 0.069–0.125 |
+| J1231−1411 | 79.83 (17) | 9.65 (16) | 9.42 (14) | 0.952–0.988 |
 
 </div>
 
-The J1045 and J1231 predictions fit poorly in absolute phase. A quadratic
-trend accounts for most of the discrepancy in both. J1737 leaves room for
+The J1045 and J1231 predictions fit poorly in absolute phase. A single
+constant offset accounts for most of the discrepancy in both and costs
+no coherent power. J1737 leaves room for
 an orbital residual of a few microseconds. These observations check the
 predictions at the radio epochs. The bound over O4ab comes from the timing fits.
 
@@ -226,17 +236,22 @@ LOFAR study followed J1400 through August 2022 to measure dispersion from
 the solar wind ([Susarla et al. 2024, Table 4](#ref-susarla)).
 
 With dispersion free at each epoch, the Donner fit multiplies the quoted
-TOA errors by 1.50 and gives negligible correlated noise. Twelve templates
-cover the nine-parameter orbital region for this noise covariance at 3% loss
-with uniform O4ab time weights. We bound the phase
-variance across the linearized region and check full TEMPO2 delays for
-4,151 trial orbits. The largest measured loss is 2.958%. Most of that count
-comes from the period change: the LOFAR error of 1.19 ms/yr is about 38
-times the 0.03 ms/yr expected from the pulsar's motion across the sky, given
-the Nançay proper motion and the parallax of
-[Swiggum et al. (2017, Table 2)](#ref-swiggum), and constraining the period
-change to that expectation in the LOFAR covariance, without refitting, leaves
-two templates at 3% loss or one at 5%.
+TOA errors by 1.50 and gives negligible correlated noise. With all nine
+orbital parameters free and uniform O4ab weights, 12 templates suffice
+at 3% across the simulation-calibrated 95% region. The linear phase
+bound is 2.9995% including a $10^{-4}$ rad allowance for nonlinearity.
+Full TEMPO2 delays give a largest loss of 2.958% among 4,151 trial orbits.
+
+The LOFAR error of 1.19 ms/yr is about 38 times the apparent period
+change expected from the pulsar's motion across the sky. We use the
+Nançay proper motion of 42.5 milliarcseconds per year and the parallax of
+3.6 milliarcseconds from [Swiggum et al. (2017, Table 2)](#ref-swiggum).
+We apply a Gaussian constraint on the period derivative, centred at
+$1.005\times10^{-12}$ with width $10^{-12}$, and update the mean and
+covariance without refitting. Keeping the same radius and weights, the
+bound including the reserve is 3.73% for one template at the updated
+centre and 2.552% for two placed symmetrically along the leading
+direction. Thus two suffice at 3% or one at 5% under this constraint.
 
 Three independent 49.8-MHz measurements from the Long Wavelength Array
 ([Kumar et al. 2025](#ref-kumar)) give O4a and O4b timing
@@ -261,10 +276,12 @@ check of the J1745 prediction.
 
 ## 4. Conclusion
 
-For every timing noise model tested, one orbital template per pulsar keeps
-the bound on coherent power loss below 3% for J1045, J1737 and J1231 over
-the full O4ab time grid.
-The separate O4b radio observations support that choice for all three.
+For our MeerKAT fits and retained power-law noise grid, one template per
+pulsar keeps the linear loss bound below 3% across the simulation-calibrated
+95% joint regions for J1045, J1737 and J1231 over O4ab. The separate
+O4b radio observations support that choice. This establishes feasibility
+with these orbits. We could not recover every timing solution available to
+the original search.
 A strain search over the frequency and spin-down bands of these targets
 would test for signals that the published O4ab narrowband search did not
 cover.

@@ -15,8 +15,8 @@ the pulsar's orbital longitude and brings the loss below 0.008% in both
 datasets. Across the orbits tested from the joint timing covariance, the
 largest fractional power loss at the sampled detector times was
 $3.73\times10^{-8}$, well below our 20% tolerance. The strain search
-used the best-fit orbit throughout and found no significant excess. The strain amplitude for 95% recovery
-of simulated signals above the loudest control was $3.46\times10^{-26}$
+used the best-fit orbit throughout and found no significant excess. The strain amplitude
+for 95% recovery above each filter's loudest control was $3.46\times10^{-26}$
 for a filter with one assumed linear polarization and $1.60\times10^{-26}$
 when fitting both polarizations.
 
@@ -51,7 +51,7 @@ parameters fixed. The subsequent O4ab narrowband search excluded J0437 because o
 orbital uncertainty ([LVK 2025](#ref-lvk2025), [LVK 2026a](#ref-lvk2026a)).
 
 The closest recent precedent is the O4a search for PSR J0435+3233 by
-[McGloughlin et al. (2026, §IV.4.3)](#ref-mcgloughlin2026). There the
+[McGloughlin et al. (2026, §4.4.3)](#ref-mcgloughlin2026). There the
 quoted errors on the time and longitude of periastron exceeded the
 diagonal phase-metric spacings because of their low-eccentricity
 correlation; switching to the ascending-node epoch and two eccentricity
@@ -117,7 +117,7 @@ of 0.9999 to each of these two pairs in a simulation. Our fit to J0437
 gives 0.99999936 for $P_b$ and $\dot\omega$
 ([Hobbs et al. 2006, Table 9](#ref-hobbs2006),
 [Pitkin et al. 2017, §4.1.1](#ref-pitkin2017)).
-[McGloughlin et al. (2026, §IV.4.3)](#ref-mcgloughlin2026) used the ELL1
+[McGloughlin et al. (2026, §4.4.3)](#ref-mcgloughlin2026) used the ELL1
 form of the second relation to justify one orbital template for
 J0435+3233. For J0437's published T2 solution, switching
 $(T_0, e, \omega)$ to $(T_{\rm asc}, \epsilon_1, \epsilon_2)$ leaves the
@@ -369,8 +369,14 @@ the $\mathcal F$-statistic, falling to 16% at the fifth percentile. Using
 the best-fit orbit for every injection costs the $\mathcal F$-statistic at
 most $3.7\times10^{-9}$ of the injected power.
 
-The amplitudes in Table 2 measure sensitivity at the loudest-control
-threshold. The loudest $2\mathcal G$ control was 15.58. Under independent Gaussian
+Table 2 uses a separate recovery threshold for each filter. To compare
+polarization choices at a common nominal false-alarm probability, we also
+set each threshold for a 1% single-trial Gaussian tail. With the same
+injections and data, 95% recovery then takes $2.55\times10^{-26}$ for
+the reference filter and $1.40\times10^{-26}$ when fitting both
+polarizations.
+
+The loudest $2\mathcal G$ control was 15.58. Under independent Gaussian
 noise, the probability that at least one of 40 controls reaches that value
 is 1.6%. For $2\mathcal F$, using the observed target statistic as the
 recovery threshold lowers the 95%-recovery amplitude from

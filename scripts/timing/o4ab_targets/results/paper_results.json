@@ -545,5 +545,37 @@
     "max_centered_native_linearization_error_rad": 1.6477544578161196e-05,
     "seed": 2026101804,
     "scope": "Native boundary, interior, axis and selected cell-extremum checks; complete region coverage comes from the separate linear certificate, with sampled support for the nonlinear reserve."
+  },
+  "O4b_trends": {
+    "J1045-4509": {
+      "global_chi2": 49.6708341995189,
+      "after_constant_chi2": 13.255970013225118,
+      "after_constant_and_spin_chi2": 10.893204609261177
+    },
+    "J1737-0811": {
+      "global_chi2": 18.243364605301153,
+      "after_constant_chi2": 11.707589606734482,
+      "after_constant_and_spin_chi2": 10.649952591944956
+    },
+    "J1231-1411": {
+      "global_chi2": 79.82812883867494,
+      "after_constant_chi2": 9.650510625363117,
+      "after_constant_and_spin_chi2": 9.421474907143486
+    }
+  },
+  "LOFAR_constraint": {
+    "one_template_bound": 0.03728170786457938,
+    "two_template_bound": 0.025515812706043632,
+    "template_offset_rms_rad": 0.03334801875070542,
+    "proper_motion_mas_per_year": 42.49802495451351,
+    "parallax_mas": 3.6,
+    "expected_pbdot": 1.005329842869117e-12,
+    "constraint_sigma": 1e-12,
+    "fitted_sigma": 3.7700762792173143e-11,
+    "leading_variances_rad2": [
+      0.0372431009212179,
+      0.02437178501183491
+    ],
+    "uniform_times": 8192
   }
 }

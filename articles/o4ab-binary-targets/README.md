@@ -7,9 +7,9 @@ TOAs determine how far the orbit can move within the timing errors. The O4b
 TOAs test the predicted pulse phases at later dates. Both loss columns in
 Table 1 report percentages. No detector strain enters this calculation.
 
-## Reproduce Table 1 from this repository
+## Reproduce Table 1, the Table 2 trends and the constrained LOFAR bounds
 
-Run from the repository root on Linux with a C++ compiler, Python, NumPy and
+Run from the repository root on Linux with a C++ compiler, Python, NumPy, SciPy and
 TEMPO2. The native programs use the TEMPO2 library and headers in `.conda/`
 by default. Set `O4AB_TEMPO2_PREFIX` to use another installation of the same
 version. This run used conda-forge TEMPO2 2024.12.1 (build `hddb8a8a_4`).
@@ -32,6 +32,24 @@ places, are **0.1919, 0.9917 and 1.9228**. The table rounds these upwards.
 [Orbital regions](../../scripts/timing/o4ab_targets/results/limiting_orbits.json) ·
 [O4b epoch measurements](../../scripts/timing/o4ab_targets/results/epoch_predictions.json) ·
 [Table and supporting results](../../scripts/timing/o4ab_targets/results/paper_results.json).
+
+The same commands recompute the three $\chi^2$ columns of Table 2 from
+[O4b residuals, epochs and covariances](../../scripts/timing/o4ab_targets/results/o4b_residuals.json)
+saved from each reference fit's `red_prediction.npz`. We whiten with the
+Cholesky factor of the covariance and fit a constant, then a quadratic
+including the constant. The offset alone gives 13.26, 11.71 and 9.65.
+
+For J1400 the replay uses the [nine-parameter shift and covariance](../../scripts/timing/o4ab_targets/results/lofar_region.json)
+from `lofar_fit/red_fit.npz`, the saved native LOFAR model, the Nançay
+proper motion in `models/J1400-1431.par` and a 3.6 mas parallax. It applies
+the Gaussian constraint of §3 without refitting, keeps $R^2=17.967$ and
+recomputes the phase derivatives at the updated centre on 8,192 uniform
+O4ab times. For the two longest phase semi-axes $a\ge b$, place templates
+at $\pm d$ along the first axis, where $d=(a^2-b^2)/(2a)$. For
+$0\le x\le a$ the squared distance to the nearer template is bounded by
+$(x-d)^2+b^2(1-x^2/a^2)$. This convex function has equal maxima at the
+two endpoints. Adding $10^{-4}$ rad before squaring gives bounds of
+3.728% for the centre alone and 2.552% for the pair.
 
 ## Refit from the arrival times
 
@@ -127,7 +145,9 @@ Power losses in JSON are fractions. Multiply by 100 for percent.
 | Additional fitted parameters | `fixed_parameter_sensitivity.py` refits parallax and the second spin-frequency derivative | `extra_parameters` |
 | O4b epochs, sampled losses and 0.3-ms controls | `radio_predictions.py` evaluates the full earlier timing models at the later TOAs. Each complex number is an inverse-variance mean over the channels at one epoch | `table_1`, [epoch predictions and controls](../../scripts/timing/o4ab_targets/results/epoch_predictions.json) |
 | Table 2, O4b spin trends and orbital tests | `external_predictive.py` fits a constant and a dispersion term across the channels at each epoch for all three reference fits. It uses the infinite-frequency residual and propagates training-fit uncertainty and noise correlations between epochs. | `radio_prediction_statistics` |
+| Table 2, prediction, offset and quadratic fits | `paper_results.py` checks the generalized least-squares fits against the saved reference predictions | `O4b_trends` |
 | Five published errors for J1400 and J1745, LOFAR drift, LWA and historical J1745 predictions | `historical.py` and the three LOFAR fits in `fit_orbits.py` | `historical` |
+| LOFAR period-derivative constraint | `lofar_constraint.py` updates the nine-parameter fit and bounds the distances for one and two templates | `LOFAR_constraint` |
 | LOFAR bank | `lofar_covariance.py`, `bootstrap_lofar.py`, `lofar_metric.py`, `bank_uniform_slabs.py`, `validate_efficient_bank.py` | `LOFAR_noise`, `LOFAR_placement`, `LOFAR_native_checks` |
 
 The MeerKAT error regions use the 196th ordered joint-error statistic from

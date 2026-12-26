@@ -12,7 +12,7 @@
 | Effect of discarding block ends and changing noise weights | `scripts/search/noise_weights/compare_weight_choices.py` | `scripts/search/noise_weights/results/weight_choices.json`; the calculation and baseline are described in the noise-weights README |
 | Table 2, column 2𝒢 | `scripts/j0437_upper_limit.py` | `results/j0437_search/result.json` |
 | Table 2, column 2ℱ | `scripts/j0437_f_statistic.py` | `results/j0437_search/f_statistic.json` |
-| Table 2 as printed, and the power captured by each filter, the loudest-control probability and recovery above the target | `scripts/search/noise_weights/summarize.py` | `scripts/search/noise_weights/results/summary.json` |
+| Table 2 as printed, and the power captured by each filter, the loudest-control probability, recovery above the target and at a common nominal 1% false-alarm probability (`h0_95/at_1pct_false_alarm`) | `scripts/search/noise_weights/summarize.py` | `scripts/search/noise_weights/results/summary.json` |
 | Scan of 7.2 million frequency bins | `combine_scan.py` in the same folder | `scripts/search/noise_weights/results/frequency_scan.json` |
 | Figure 1 | `plot_results.py` in the same folder | `figures/j0437_search_results.png` here |
 
@@ -41,10 +41,12 @@ article's numbers were first computed. The two runs agree to at least twelve
 significant figures in every statistic, saved sum and recovery amplitude.
 
 `result.json` carries a record of the run under `run_capsule`. It can be
-checked from the repository root:
+checked from the repository root with Git history including `88bc8ee`
+and a `tar` executable. The code check extracts the recorded sources in
+a temporary directory so the current checkout retains the saved results.
 
 ```python
-import hashlib, json
+import hashlib, json, subprocess, tempfile
 from pathlib import Path
 from gravid.run_capsule import (capsule_digest, chunk_manifest_digest,
                                 source_bundle_sha256)
@@ -59,8 +61,13 @@ assert chunk_manifest_digest(record["input_hashes"]) == record["chunk_manifest_s
 # the timing model and its covariance
 assert file_sha("gravid/resources/j0437_de440_search.par") == result["search_par_sha256"]
 assert file_sha("gravid/resources/j0437_de440_binary_covariance.json") == result["covariance_sha256"]
-# the code: every .py and .C file under gravid/ and scripts/, and pyproject.toml
-assert source_bundle_sha256(".")[0] == record["source_bundle_sha256"]
+# Hash the code that produced the result, including pyproject.toml.
+with tempfile.TemporaryDirectory() as source:
+    archive = subprocess.check_output([
+        "git", "archive", record["git_commit"], "gravid", "scripts", "pyproject.toml"
+    ])
+    subprocess.run(["tar", "-xf", "-", "-C", source], input=archive, check=True)
+    assert source_bundle_sha256(source)[0] == record["source_bundle_sha256"]
 assert record["dirty_patch_sha256"] == sha(b"")    # nothing was uncommitted
 # the installed packages
 packages = Path("results/j0437_search/result.json.environment.txt").read_text()
@@ -68,8 +75,7 @@ assert sha(packages.rstrip("\n").encode()) == record["builder_environment_lock_s
 ```
 
 `record["input_hashes"]` holds the SHA-256 of each of the 102 reduced strain
-files. The check of the code holds at the commit the record names and at any
-later commit that leaves those code files unchanged. `phase_plan_sha256` is
+files. `phase_plan_sha256` is
 the digest of a plan file the run writes beside its output, which is not
 kept; what it holds (the template, the control frequencies and the injected
 sources) is also in `result.json`.

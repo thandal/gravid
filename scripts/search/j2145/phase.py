@@ -162,11 +162,17 @@ def five_days():
     summary = {}
     for key, names in (("original", ("S1", "S2", "I1")), ("survey", ("43333", "28358", "37348"))):
         results = []
-        for i in range(4):
+        amplitudes = (0., 2e-26, 4e-26, 1.2e-25)
+        for name in names:
+            if tuple(row["h0"] for row in data[name]["results"]) != amplitudes:
+                raise ValueError(f"Unexpected five-day amplitude order for {name}")
+        for i, h0 in enumerate(amplitudes):
             scores = np.array([data[n]["results"][i]["maxima"] for n in names])
             z = (scores - scores.mean(axis=1, keepdims=True)) / scores.std(axis=1, keepdims=True)
             peak = np.max(z, axis=0)
-            results.append(dict(family=empirical(peak[0], peak[1:]),
-                                individual=[empirical(r[0], r[1:]) for r in z]))
+            results.append(dict(h0=h0, kind="data" if h0 == 0 else "injection",
+                                family=empirical(peak[0], peak[1:]),
+                                individual=[dict(subject=name, **empirical(r[0], r[1:]))
+                                            for name, r in zip(names, z, strict=True)]))
         summary[key] = results
     return summary

@@ -140,7 +140,9 @@ def survey():
     changed = np.array([r["time_cut"] == "True" for r in data])
     assert np.all(clear[original]) and np.all(changed[clear != original])
     leaders = []
-    for column, field, number in (("score", "rank", 2), ("2026", "mean_rank", 1)):
+    isolated = []
+    for column, field, number in (("score", "rank", 2), ("2026", "mean_rank", 1),
+                                  ("isolated", None, 2)):
         peaks = np.array([r[column+"_max"] for r in data],
                          dtype="f4" if field == "rank" else "f8")
         for group in np.unique(sites):
@@ -153,14 +155,22 @@ def survey():
             ranks = rankdata(-z[use], method="min")
             np.testing.assert_allclose(z[use], [float(data[j][column+"_detrended"]) for j in index],
                                        atol=1e-5)
-            np.testing.assert_array_equal(ranks, [int(data[j][field]) for j in index])
+            if field:
+                np.testing.assert_array_equal(ranks, [int(data[j][field]) for j in index])
             if group == "H1+L1":
                 for j in index[np.argsort(ranks)[:number]]:
-                    leaders.append(dict(cell=int(j), z=float(z[j]), method=column,
-                                        hz=float(data[j][column+"_hz"])))
+                    entry = dict(cell=int(j), z=float(z[j]), method=column,
+                                 hz=float(data[j][column+"_hz"]))
+                    if column == "score":
+                        entry["fixed_2026_z"] = float(data[j]["2026_detrended"])
+                    if column == "isolated":
+                        isolated.append(entry)
+                    else:
+                        leaders.append(entry)
     for leader, c in zip(leaders, read(O4 / "phase.json")["candidates"], strict=True):
         assert c["cell"] == leader["cell"] and leader["hz"] == c["frequency"]
         np.testing.assert_allclose(c["detrended"], leader["z"])
     return dict(original=int(original.sum()), eligible=dict(Counter(sites[clear])),
                 excluded=int((~clear).sum()), upper=int(clear[tiles>=13].sum()),
-                leaders=leaders, paired=paired(), inputs=verify_inputs(data))
+                leaders=leaders, isolated_leaders=isolated,
+                paired=paired(), inputs=verify_inputs(data))

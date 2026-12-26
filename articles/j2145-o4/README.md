@@ -28,6 +28,10 @@ calculations with the saved results. It stops on disagreement. Omit
 the BLAS thread count to one speeds up the small matrix calculations.
 The numerical report includes the alternative bin counts, bootstrap
 crossings, control counts, individual ranks and joint phase tests.
+For O4c, `recovered` counts reduced injections clearing the joint
+threshold alone. The extra site cuts apply to the observed subjects.
+In `survey`, `isolated_leaders` gives the no-orbit controls and
+`fixed_2026_z` gives the fixed-mean score in each grid leader's cell.
 
 To update the three article figures, set `--figures articles/j2145-o4/figures`.
 Build the PDF using the repository's [renderer](../../scripts/build_article_pdf.cjs)
@@ -122,8 +126,11 @@ epoch in seconds from MJD 44244, in that order.
   For the smooth fit it checks the refined likelihood and ranks the
   original grid maximum against the stored 1,999 trial maxima in
   `independent`. The five-day comparison uses 128 maxima per band,
-  including the unrotated case first. Repeating the waveform searches
-  themselves would require the filtered strain.
+  including the unrotated case first. Each row under `five_days` records
+  `h0`, `kind` (data or injection), the three-band rank in `family` and
+  individual ranks by `subject`. Only the zero-amplitude row reports the
+  data alone. The survey subjects are cell IDs, including 28358 at
+  333.58 Hz. Repeating the waveform searches would require filtered strain.
 
 ### Optional independent orbit fit
 

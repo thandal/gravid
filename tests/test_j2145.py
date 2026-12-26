@@ -61,6 +61,22 @@ def test_phase_inputs():
             _, stats = check_path(c, source, [r for r in table if int(r["cell"]) == c["cell"]])
         if c["cell"] == 28358:
             assert stats["within_bin"] == 2
+
+
+def test_five_day_controls(monkeypatch):
     draws = five_days()
     assert draws["survey"][0]["family"]["p"] == 54/128
     assert draws["original"][0]["family"]["p"] == 72/128
+    data, low, middle, high = draws["survey"]
+    assert data["kind"] == "data" and data["h0"] == 0
+    assert data["individual"][1]["subject"] == "28358"
+    assert data["individual"][1]["p"] == 109/128
+    assert [r["h0"] for r in (low, middle, high)] == [2e-26, 4e-26, 1.2e-25]
+    assert all(r["kind"] == "injection" for r in (low, middle, high))
+    assert middle["family"]["p"] == high["family"]["p"] == 1/128
+
+    record = read(O4 / "five_days.json")
+    record["28358"]["results"].reverse()
+    monkeypatch.setattr("scripts.search.j2145.phase.read", lambda _: record)
+    with pytest.raises(ValueError, match="28358"):
+        five_days()

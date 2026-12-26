@@ -9,16 +9,17 @@ The spin of its unseen companion is unknown. We searched for a continuous
 gravitational wave from the companion between 50 and 500 Hz in public LIGO
 data. In the first two parts of the fourth observing run (O4a and O4b),
 four of 74 candidate clusters passed tests in both detectors and both
-observing periods. All four overlap a family of instrumental lines at
-Hanford. Five more clusters were inconclusive. None of the nine stood out
-in the independent O4c data, where injections show that the test had little
-power at the strengths considered. Across 13 frequency bands below
+observing periods. All four overlap the projected frequency windows of
+a Hanford comb. Line diagnostics suggest contamination for one and leave
+three unexplained. Five more clusters were inconclusive. Across 13
+frequency bands below
 449.36 Hz, the median strain at which 95% of simulated signals beat the
 loudest unmarked peak in their band was $1.0\times10^{-25}$. This measures
 first-stage sensitivity. The selection rule could not advance even the
-loudest unmarked peak in one of those bands. An exploratory search using
-all three observing periods found its strongest phase agreement near
-333.58 Hz. The evidence falls short of a detection.
+loudest unmarked peak in one of those bands. None of the nine peaks met
+the O4c recurrence criteria. The injection trials had insufficient power
+to exclude persistence. An exploratory search across all three periods
+selected three tracks. Their phase tests were consistent with noise.
 
 ## 1. What the orbit tells us
 
@@ -253,8 +254,9 @@ Only one unmarked peak per tile could qualify, and in the 295.76–326.48 Hz
 tile even the best rank, $2/1970$, exceeds the threshold.
 
 After removing hardware injections, 249 cells passed. We set aside 152
-marked solely by persistent lines. Of the 97 left, 12 were unmarked
-and 85 overlapped time-limited lines. We linked peaks at most 0.01 Hz
+marked solely by persistent lines. Of the 97 left, 12 were the loudest
+unmarked peaks in the 12 tiles where an unmarked peak could qualify.
+The other 85 overlapped time-limited lines. We linked peaks at most 0.01 Hz
 apart within a tile and followed the loudest member of each of 74 clusters.
 
 <div style="break-inside: avoid">
@@ -291,16 +293,18 @@ examined the strongest unmarked peak in the tile where the rank threshold
 was unreachable. At 307.694863 Hz the two periods scored 1.02 and 7.37.
 It fails the period comparison. We keep it outside the 74 clusters.
 
-All four survivors overlap teeth of the Hanford OM2 heater-driver comb,
-a regularly spaced family of spectral lines. All four have stronger
-Hanford scores. At 104.226470 Hz a nearby stationary Hanford feature
+All four survivors overlap projected frequency windows of the Hanford
+OM2 heater-driver comb, a regularly spaced family of spectral lines.
+All four have stronger Hanford scores. At 104.226470 Hz a nearby stationary Hanford feature
 makes residual contamination likely. The other three remain unexplained.
 
 The splits reuse the data that selected the peaks. At 121 control cell
 centres away from injections, none passed all four score thresholds.
 At the actual maxima of 1,218 unselected, unmarked cells with $z\ge6$
 away from the nine candidates, 30 passed. Selecting a loud bin before
-testing it matters.
+testing it matters. The 74 clusters went through a different selection
+and include peaks marked by lines. Applying the control rate to all 74
+would mix those populations.
 
 The choice of catalogue matters too. Applying the later whole-O4 list to
 the same peaks leaves 31,935 unmarked. In the first tile the loudest
@@ -331,6 +335,7 @@ injections the fractional change in excess score was below 2%.
 We counted a recovery when the largest $L$ within 50 µHz of the true
 endpoint reached the loudest unmarked value in that tile before injection.
 **This test ends before rank selection, clustering and split checks.**
+The 13 estimates measure first-stage recovery and give no strain upper limit.
 The low strain estimate near 311 Hz is compatible with the selection
 gap in §3. A signal there can beat the original loudest peak even though
 an unmarked peak cannot pass the rank cut.
@@ -412,7 +417,9 @@ frequencies within 0.03 Hz of the ten cases and within 0.2 Hz of a tile
 edge. We used the same add-one rank formula. Recurrence in both detectors
 required a joint rank fraction at most 0.005 and each single-detector
 fraction at most 0.05. The smallest joint fraction was 0.192, at
-118.726412 Hz. No single detector reached 0.005 either.
+118.726412 Hz. No single detector reached 0.005 either. In the separate
+272.013 Hz check the fractions were 0.677 jointly, 0.505 in H1 and 0.043
+in L1.
 
 <div style="break-inside: avoid">
 
@@ -458,7 +465,9 @@ a mixture of the three DR4 mass assumptions. For a changed orbit we
 scaled the denominator by $(1-m_{\rm new})/(1-m_{\rm old})$ using the
 estimated nearest-template mismatches, omitting new mismatches over 0.5.
 
-Only 123 of 1,359 reduced-amplitude trials passed. The best group recovered
+Only 123 of 1,359 reduced-amplitude trials cleared the joint threshold
+alone. The additional single-detector cuts apply to the observed peaks.
+The best group recovered
 11 of 40. Some groups reuse injection frequencies. The assumed square-law
 scaling is uncertain at low scores, and we lack O4a+b measurements at
 those reduced strengths. There is no basis here for excluding a persistent
@@ -467,9 +476,11 @@ signal at any of the nine frequencies.
 ## 6. An exploratory search across O4
 
 A signal could be too weak to stand out in O4c alone. We therefore searched
-all four intervals together. This reuses the independent test data. We
-also changed the orbit bank, the detector response model and the way we
-handled lines. We have no calibrated strain sensitivity for this search.
+all four intervals together, reusing the independent test data. We
+changed the orbit bank and fitted the daily detector response. We had
+already inspected earlier rankings when we revised the statistic and
+the treatment of lines. We have no calibrated strain sensitivity for
+this exploratory search.
 
 <div style="break-inside: avoid">
 
@@ -537,6 +548,12 @@ four seconds and trimming 40 s at the edges of uninterrupted stretches.
 | 333.580345 | Grid | 6.49 | 0.282 | 0.044 | 0.039 |
 | 423.485917 | Fixed mean | 6.67 | 0.711 | 0.836 | 0.249 |
 
+As a control we also ranked the same 35,273 cells without an orbital
+correction. The top scores were 6.93 and 6.49, comparable to 6.84 and
+6.49 on the orbit grid. In the 333.58 Hz cell the fixed 2026 mean
+orbit scored −0.015. These comparisons give context for the rankings.
+They do not calibrate the survey's false-alarm probability.
+
 The last three columns give individual conditional ranks. We measured
 three different aspects of the phase.
 
@@ -580,17 +597,23 @@ A continuous refinement of the smooth fit at 333.58 Hz gave twice the
 log likelihood ratio $2\mathcal F=48.77$. We used the grid maximum for
 the rank comparison. The smooth fit lies a median 180.5 µHz from the
 power track. The two small individual ranks therefore describe different
-frequency histories. In a separate five-day fit we allowed the orbit,
-endpoint and path to change again. Rotating the second half of each
-five-day interval gave a score at least as large at 333.58 Hz in 108
-of 127 trials. Taking the maximum standardized score across the three
-bands gave $p=0.422$.
+frequency histories.
+
+In a separate five-day fit we allowed the orbit, endpoint and path to
+change again. We rotated the second half of each five-day interval. In
+the data, 108 of 127 rotations matched or exceeded the 333.58 Hz score,
+giving an add-one rank of 109/128. Taking the maximum standardized score
+across the three bands gave 54/128 ($p=0.422$). Injections at
+$h_0=4\times10^{-26}$ and $1.2\times10^{-25}$ each gave a three-band
+rank of 1/128.
 
 The smallest three-frequency rank, corrected for three tests by the
 Bonferroni method, is 0.1995. These comparisons assume the rotated
 phases are exchangeable under noise. Persistent lines can violate that
-assumption. The correction covers only these tests on these selected
-frequencies. It supplies no survey-wide false-alarm probability.
+assumption. The correction covers site agreement, growth and smooth
+spin-down at the three selected frequencies. It excludes the separate
+five-day check and earlier exploratory choices and supplies no
+survey-wide false-alarm probability.
 
 <div style="break-inside: avoid">
 
@@ -598,10 +621,10 @@ frequencies. It supplies no survey-wide false-alarm probability.
 
 The measured orbit makes a search over hundreds of hertz feasible even
 without a spin ephemeris. The strong excess near 272 Hz failed the detector
-comparison. The nine weaker cases did not recur strongly in independent
-data, and the injection results leave them unresolved. The all-O4 phase
-tests provide insufficient evidence for a continuous wave. The nature
-of the companion remains open.
+comparison. None of the nine weaker peaks met the O4c recurrence
+criteria. The injection results leave persistence unresolved. The
+all-O4 phase tests were consistent with noise. The nature of the
+companion remains open.
 
 </div>
 
@@ -611,7 +634,8 @@ every usable tile and carry isolated injections through the same selection,
 line cuts and follow-up as the data. This would also test the effect of using the measured peak frequency
 in place of the true endpoint.
 
-The accompanying code rebuilds the template grids, peak selections,
+The [public reproduction guide](https://github.com/thandal/gravid/blob/main/articles/j2145-o4/README.md)
+shows how to rebuild the template grids, peak selections,
 sensitivity fits and phase comparisons from the released measurements.
 The original reduced O4a+b data survive only in part. Of 3,030 inputs
 listed in the later processing record, 30 could be verified against saved

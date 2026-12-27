@@ -1,0 +1,137 @@
+{
+  "seed": 2026122401,
+  "draws": 8192,
+  "times_per_orbit": 8192,
+  "time_span_mjd": [
+    60088.625,
+    60703.708333333336
+  ],
+  "squared_radius_of_95_percent_region": 17.966987022954473,
+  "fraction_of_draws_inside_95_percent_region": 0.96435546875,
+  "fraction_expected_for_nine_gaussian_coordinates": 0.9644415140974212,
+  "central_template_alone": {
+    "all_draws": {
+      "draws": 8192,
+      "median": 0.01850313422514277,
+      "mean": 0.03455449695135855,
+      "percentile_90": 0.08670849963648487,
+      "percentile_95": 0.12039916370780838,
+      "percentile_99": 0.19345042477787094,
+      "maximum": 0.3709077603405194,
+      "fraction_losing_more_than_3_percent": 0.365234375,
+      "fraction_losing_more_than_10_percent": 0.078369140625,
+      "fraction_losing_more_than_20_percent": 0.008544921875
+    },
+    "inside_95_percent_region": {
+      "draws": 7900,
+      "median": 0.01798472389307998,
+      "mean": 0.033081864692710926,
+      "percentile_90": 0.08301138970328913,
+      "percentile_95": 0.11503640921636268,
+      "percentile_99": 0.18545037132861358,
+      "maximum": 0.3177565011706288,
+      "fraction_losing_more_than_3_percent": 0.3551898734177215,
+      "fraction_losing_more_than_10_percent": 0.07113924050632911,
+      "fraction_losing_more_than_20_percent": 0.0064556962025316455
+    },
+    "outside_95_percent_region": {
+      "draws": 292,
+      "median": 0.04893933192159844,
+      "mean": 0.0743962601134002,
+      "percentile_90": 0.1608729510310735,
+      "percentile_95": 0.22979819525635148,
+      "percentile_99": 0.33935724940315565,
+      "maximum": 0.3709077603405194,
+      "fraction_losing_more_than_3_percent": 0.636986301369863,
+      "fraction_losing_more_than_10_percent": 0.273972602739726,
+      "fraction_losing_more_than_20_percent": 0.06506849315068493
+    }
+  },
+  "bank_of_12_templates": {
+    "all_draws": {
+      "draws": 8192,
+      "median": 0.004913335725565682,
+      "mean": 0.0054676689276724755,
+      "percentile_90": 0.009976990962409506,
+      "percentile_95": 0.011624352476169218,
+      "percentile_99": 0.01552582164098124,
+      "maximum": 0.029138139606179836,
+      "fraction_losing_more_than_3_percent": 0.0,
+      "fraction_losing_more_than_10_percent": 0.0,
+      "fraction_losing_more_than_20_percent": 0.0
+    },
+    "inside_95_percent_region": {
+      "draws": 7900,
+      "median": 0.00482949249107778,
+      "mean": 0.005295876886211729,
+      "percentile_90": 0.009646869984786024,
+      "percentile_95": 0.011094354608867157,
+      "percentile_99": 0.014263797168780484,
+      "maximum": 0.021267411584650397,
+      "fraction_losing_more_than_3_percent": 0.0,
+      "fraction_losing_more_than_10_percent": 0.0,
+      "fraction_losing_more_than_20_percent": 0.0
+    },
+    "outside_95_percent_region": {
+      "draws": 292,
+      "median": 0.009836166888110842,
+      "mean": 0.010115467309658408,
+      "percentile_90": 0.017713583488016355,
+      "percentile_95": 0.019683221770673335,
+      "percentile_99": 0.026040984660226172,
+      "maximum": 0.029138139606179836,
+      "fraction_losing_more_than_3_percent": 0.0,
+      "fraction_losing_more_than_10_percent": 0.0,
+      "fraction_losing_more_than_20_percent": 0.0
+    }
+  },
+  "draws_where_central_template_beats_bank": 0.149169921875,
+  "times_each_bank_template_is_best": [
+    6,
+    146,
+    509,
+    514,
+    1350,
+    1355,
+    1399,
+    1385,
+    612,
+    644,
+    253,
+    19
+  ],
+  "linear_phase_map_check": {
+    "largest_loss_difference_central_template": 3.056776522347704e-06,
+    "largest_loss_difference_best_bank_template": 5.193412752069193e-07,
+    "largest_loss_difference_any_template": 6.3396968545959e-06,
+    "largest_phase_error_rad_central_template": 2.752232340677563e-05,
+    "largest_phase_error_rad_best_bank_template": 1.3935242268933723e-05,
+    "largest_phase_error_rad_central_template_inside_region": 2.114494179872306e-05,
+    "largest_phase_error_rad_any_template": 2.752232340677563e-05
+  },
+  "phase_metric_on_these_times": {
+    "diagonal": [
+      0.03263702126351158,
+      0.0019591222766447945,
+      0.0011998982953229584,
+      0.0009890139088616899,
+      6.403760128386323e-06,
+      1.8390480013152195e-07,
+      1.4162199791697432e-07,
+      1.1614375378465734e-07,
+      4.2894822595349203e-10
+    ],
+    "saved_eigenvalues": [
+      0.03263952853223116,
+      0.0019591562227626097,
+      0.0011998616030937863,
+      0.0009889526349583348,
+      6.403304617105378e-06,
+      1.8382486165422677e-07,
+      1.4163049419805983e-07,
+      1.1608697173108102e-07,
+      4.2880661559413355e-10
+    ]
+  },
+  "scope": "Orbits drawn from the Gaussian timing errors under the fitted LOFAR noise model, not truncated to the 95% region. Uniform time weights across O4ab including gaps. Full TEMPO2 ELL1 delays; the linear map is used only for the comparison."
+}

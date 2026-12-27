@@ -1,0 +1,77 @@
+{
+ "times": 8192,
+ "time_span_mjd": [
+  60088.625,
+  60703.708333333336
+ ],
+ "directions": [
+  {
+   "direction": 1,
+   "rms_phase_per_standard_deviation_rad": 0.18065719267029362,
+   "parameter_change_in_own_standard_deviations": {
+    "PB": 0.9296,
+    "A1": 0.0471,
+    "PBDOT": -0.9831,
+    "XDOT": -0.1071,
+    "TASC": -0.8344,
+    "EPS1": 0.1053,
+    "EPS2": -0.0751,
+    "EPS1DOT": -0.1312,
+    "EPS2DOT": 0.0799
+   },
+   "phase_variance_from_constant_longitude_shift": 0.976346266966065,
+   "phase_variance_from_longitude_shift_with_linear_drift": 0.9981816850139542
+  },
+  {
+   "direction": 2,
+   "rms_phase_per_standard_deviation_rad": 0.0442619732574678,
+   "parameter_change_in_own_standard_deviations": {
+    "PB": 0.084,
+    "A1": -0.5794,
+    "PBDOT": -0.041,
+    "XDOT": 0.7016,
+    "TASC": -0.1069,
+    "EPS1": 0.6357,
+    "EPS2": -0.3906,
+    "EPS1DOT": -0.7563,
+    "EPS2DOT": 0.4785
+   },
+   "phase_variance_from_constant_longitude_shift": 0.00016798491781522262,
+   "phase_variance_from_longitude_shift_with_linear_drift": 0.0003612791373470703
+  },
+  {
+   "direction": 3,
+   "rms_phase_per_standard_deviation_rad": 0.03463954813970526,
+   "parameter_change_in_own_standard_deviations": {
+    "PB": -0.0739,
+    "A1": 0.3757,
+    "PBDOT": 0.0412,
+    "XDOT": -0.4169,
+    "TASC": 0.0805,
+    "EPS1": 0.5573,
+    "EPS2": 0.4992,
+    "EPS1DOT": -0.6136,
+    "EPS2DOT": -0.5496
+   },
+   "phase_variance_from_constant_longitude_shift": 0.000468758854948903,
+   "phase_variance_from_longitude_shift_with_linear_drift": 0.0008971749197301815
+  },
+  {
+   "direction": 4,
+   "rms_phase_per_standard_deviation_rad": 0.03144859152429071,
+   "parameter_change_in_own_standard_deviations": {
+    "PB": 0.0032,
+    "A1": -0.4765,
+    "PBDOT": -0.0046,
+    "XDOT": 0.5463,
+    "TASC": -0.0008,
+    "EPS1": -0.1156,
+    "EPS2": 0.5659,
+    "EPS1DOT": 0.1251,
+    "EPS2DOT": -0.6617
+   },
+   "phase_variance_from_constant_longitude_shift": 0.0010302786267447628,
+   "phase_variance_from_longitude_shift_with_linear_drift": 0.0010786879781959913
+  }
+ ]
+}

@@ -10,11 +10,14 @@ pulsars and neutron-star candidates, published article by article.
 | Radio timing supports one orbital template for PSR J0437−4715 in LIGO O4a | [`articles/j0437-one-orbital-template/`](articles/j0437-one-orbital-template/) |
 | Reassessing binary pulsars for the O4ab narrowband search | [`articles/o4ab-binary-targets/`](articles/o4ab-binary-targets/) |
 | A search for continuous gravitational waves from the unseen companion of J2145+2837 | [`articles/j2145-o4/`](articles/j2145-o4/) |
+| When does an orbital template bank improve continuous-wave sensitivity? | [`articles/orbital-bank-sensitivity/`](articles/orbital-bank-sensitivity/) |
 
 Each article folder holds the text, the PDF, a bibliography and a README
 that maps the results to the analysis code and saved measurements.
 The [J2145 reproduction guide](articles/j2145-o4/README.md) explains
-which steps can be rerun from the surviving data.
+which steps can be rerun from the surviving data. The [orbital bank
+guide](articles/orbital-bank-sensitivity/README.md) includes an offline
+check of the four tables using the saved simulations.
 
 ## Layout
 
@@ -44,8 +47,8 @@ The `cwinpy` extra builds one of its dependencies (`lintegrate`) from source.
 That needs the GSL library and its `gsl-config` tool on the `PATH`, for example
 from the conda-forge package `gsl`.
 
-The timing scripts also need TEMPO2. They expect it in a conda environment
-at `.conda/` in the repository root.
+Recomputing timing delays also requires TEMPO2. The scripts expect it
+in a conda environment at `.conda/` in the repository root.
 
 ## Licence
 

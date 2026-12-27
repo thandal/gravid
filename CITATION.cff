@@ -24,3 +24,9 @@ references:
       - family-names: Fairfield
         given-names: Nathaniel
     year: 2026
+  - type: article
+    title: "When does an orbital template bank improve continuous-wave sensitivity?"
+    authors:
+      - family-names: Fairfield
+        given-names: Nathaniel
+    year: 2026

@@ -1,0 +1,11 @@
+{
+  "replicates": 200,
+  "seed": 2026101801,
+  "noise_refitted": true,
+  "joint95_nominal_coverage": 0.94,
+  "joint_q95": 16.968936585159096,
+  "critical_q": 17.966987022954473,
+  "upper_quantile_order": 196,
+  "white_only_exact_f_radius": 16.98452125445312,
+  "scope": "Conditional on the fitted generating noise and the retained author-filtered dataset; does not simulate the original RFI/outlier-selection process."
+}

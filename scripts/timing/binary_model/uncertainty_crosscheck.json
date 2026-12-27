@@ -2,7 +2,7 @@
   "scope": "Independent binary uncertainty propagation at shared barycentric epochs and Earth positions; no fitting and no independent barycentering.",
   "search_par_sha256": "80f0e96b22482e09f38664cdd176cc4f3af9a41bf7a1be4bf09ee5769f8a4421",
   "covariance_sha256": "667eeba8c587c4a0248994984082770c398dd13062975859bfa759c3e4d8e55e",
-  "python_source_sha256": "fe5db4f694a26547937241cb94c4cee1002561e28e1b1c010e6834ff6675cfdc",
+  "python_source_sha256": "47684ddc819a0aee1e92bd6d26a1ccf1bb904bf48cba996091ceca7ae2e5baf1",
   "tempo2_driver_sha256": "580c20ab9e5e6549e54b32b0a7767674eeaf38e740feb91d7b8d50aa77b1a7f6",
   "tempo2_library_sha256": "5e00d44f1c6f75e17c012a165a3bc981e401c7b4b57aa961f3b906e8e442f52e",
   "samples": 1632,
@@ -38047,8 +38047,8 @@
     "central_delays_agree_within_100ns": true,
     "perturbed_delay_changes_agree_within_0p5ns": true,
     "correlated_cases_loss_below_1e_minus6": true,
-    "broken_cancellation_is_detected": true,
     "all_metrics_unresolved": true,
-    "metric_engines_agree_within_one_percent": true
+    "metric_engines_agree_within_one_percent": true,
+    "broken_cancellation_is_detected": true
   }
 }

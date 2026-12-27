@@ -1,0 +1,309 @@
+{
+ "pulsar": "J1400-1431",
+ "span": "O4ab, uniform times",
+ "times": 8192,
+ "draws": 20000,
+ "seed": 2026122404,
+ "squared_radius_of_region": 17.966987022954473,
+ "nominal_squared_radius_nine_parameters": 16.918977604620448,
+ "period_derivative": {
+  "fitted_by_lofar": -7.604991055558339e-13,
+  "fitted_error": 3.7700762792173143e-11,
+  "proper_motion_mas_per_year": 42.49802495451351,
+  "parallax_mas": 3.6,
+  "parallax_error_mas": 1.1,
+  "expected": 1.005329842869117e-12,
+  "range_for_parallax_within_two_errors": [
+   6.239978335049693e-13,
+   2.5851338816634444e-12
+  ],
+  "fitted_error_over_expected": 37.500888946635364
+ },
+ "cases": [
+  {
+   "case": "all nine parameters free (as fitted)",
+   "standard_deviation_of_each_parameter": {
+    "PB": 4.0478474440898694e-08,
+    "A1": 4.984305784837166e-06,
+    "PBDOT": 3.7700762792173143e-11,
+    "XDOT": 5.852587837447152e-14,
+    "TASC": 2.058956063757942e-06,
+    "EPS1": 1.1510653367396985e-06,
+    "EPS2": 1.1791889164576696e-06,
+    "EPS1DOT": 1.448488611197515e-14,
+    "EPS2DOT": 1.3147406634696024e-14
+   },
+   "eigenvalues": [
+    0.03263702127771445,
+    0.001959122283791421,
+    0.001199898351119162,
+    0.0009890138325623057,
+    6.403759898354514e-06,
+    1.8390476159870082e-07,
+    1.4162198004389905e-07,
+    1.1614323399907047e-07,
+    4.289081603755458e-10
+   ],
+   "eigenvalues_times_squared_radius": [
+    0.5863889377645846,
+    0.0351995246492614,
+    0.021558558103422453,
+    0.017769598695169416,
+    0.00011505627099185182,
+    3.304214465103394e-06,
+    2.5445202776138517e-06,
+    2.086743978065264e-06,
+    7.706187351506707e-09
+   ],
+   "largest_loss_at_region_edge_along_first_direction": 0.46808216464274655,
+   "shift_of_best_fit_loss_against_lofar_best_fit_template": 0.0,
+   "loss_with_constrained_best_fit_template": {
+    "median": 0.018987518978399343,
+    "percentile_95": 0.12414954876919139,
+    "percentile_99": 0.20129093979220591,
+    "largest": 0.4339044671068141,
+    "largest_inside_95_percent_region": 0.3677973211071742,
+    "fraction_above_3_percent": 0.3699
+   },
+   "loss_with_lofar_best_fit_template": {
+    "median": 0.018987518978399343,
+    "percentile_95": 0.12414954876919139,
+    "percentile_99": 0.20129093979220591,
+    "largest": 0.4339044671068141,
+    "largest_inside_95_percent_region": 0.3677973211071742,
+    "fraction_above_3_percent": 0.3699
+   },
+   "templates_sufficient": {
+    "0.03": {
+     "templates": 12,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.029994685303935033
+    },
+    "0.05": {
+     "templates": 5,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.04981978872518742
+    },
+    "0.10": {
+     "templates": 3,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.09984927787397246
+    }
+   }
+  },
+  {
+   "case": "period derivative constrained to the expected value within 1e-12",
+   "standard_deviation_of_each_parameter": {
+    "PB": 7.895703506281485e-09,
+    "A1": 4.983774618174484e-06,
+    "PBDOT": 9.996484066597405e-13,
+    "XDOT": 5.842113022198223e-14,
+    "TASC": 8.376102701150462e-07,
+    "EPS1": 1.1440061974493003e-06,
+    "EPS2": 1.1734678122307805e-06,
+    "EPS1DOT": 1.4351704784601463e-14,
+    "EPS2DOT": 1.3060606078114453e-14
+   },
+   "eigenvalues": [
+    0.002072865561868148,
+    0.0013564738726115494,
+    0.000991359173104488,
+    0.0008426725685360754,
+    2.65582386126851e-07,
+    1.8189125772032879e-07,
+    1.4154040613627844e-07,
+    1.136185375937575e-07,
+    2.4289405227954415e-10
+   ],
+   "eigenvalues_times_squared_radius": [
+    0.03724314865041425,
+    0.024371748466188507,
+    0.017811737398255215,
+    0.01514028710348738,
+    4.7717152850664165e-06,
+    3.268037867050015e-06,
+    2.5430546402742206e-06,
+    2.041382790514106e-06,
+    4.364074285259395e-09
+   ],
+   "largest_loss_at_region_edge_along_first_direction": 0.036636188038000395,
+   "shift_of_best_fit_loss_against_lofar_best_fit_template": 6.91152671326023e-05,
+   "loss_with_constrained_best_fit_template": {
+    "median": 0.004258362188414799,
+    "percentile_95": 0.012875025821471568,
+    "percentile_99": 0.01871865426352469,
+    "largest": 0.03375168192763467,
+    "largest_inside_95_percent_region": 0.028696358837529967,
+    "fraction_above_3_percent": 0.0004
+   },
+   "loss_with_lofar_best_fit_template": {
+    "median": 0.0043403479542130086,
+    "percentile_95": 0.013012318970865253,
+    "percentile_99": 0.018743988637709205,
+    "largest": 0.03308726635416981,
+    "largest_inside_95_percent_region": 0.028113001594768927,
+    "fraction_above_3_percent": 0.00035
+   },
+   "templates_sufficient": {
+    "0.03": {
+     "templates": 2,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.02993723690432552
+    },
+    "0.05": {
+     "templates": 1,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.03728175561850783
+    },
+    "0.10": {
+     "templates": 1,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.03728175561850783
+    }
+   }
+  },
+  {
+   "case": "period derivative constrained to the expected value within 3e-12",
+   "standard_deviation_of_each_parameter": {
+    "PB": 8.435502146830199e-09,
+    "A1": 4.9837775891716965e-06,
+    "PBDOT": 2.990546840519718e-12,
+    "XDOT": 5.842171660553507e-14,
+    "TASC": 8.493394702605497e-07,
+    "EPS1": 1.144045800670279e-06,
+    "EPS2": 1.1734998881959326e-06,
+    "EPS1DOT": 1.4352453110655457e-14,
+    "EPS2DOT": 1.3061093161815269e-14
+   },
+   "eigenvalues": [
+    0.0020955096472361216,
+    0.0014104931236032612,
+    0.0009947355020417685,
+    0.0009380240016447979,
+    1.20674754018741e-06,
+    1.8376374568019136e-07,
+    1.416136197847461e-07,
+    1.1585880202491135e-07,
+    3.953158285464053e-10
+   ],
+   "eigenvalues_times_squared_radius": [
+    0.0376499946383673,
+    0.025342311647746314,
+    0.017872399856456556,
+    0.016853465064771908,
+    2.1681617394529426e-05,
+    3.3016808339255045e-06,
+    2.544370068946142e-06,
+    2.0816335924766335e-06,
+    7.1026343614617596e-09
+   ],
+   "largest_loss_at_region_edge_along_first_direction": 0.03703043458915212,
+   "shift_of_best_fit_loss_against_lofar_best_fit_template": 6.834431978364197e-05,
+   "loss_with_constrained_best_fit_template": {
+    "median": 0.004447214851131642,
+    "percentile_95": 0.013246667523424764,
+    "percentile_99": 0.018936182290408377,
+    "largest": 0.04044322291720881,
+    "largest_inside_95_percent_region": 0.029263336324164446,
+    "fraction_above_3_percent": 0.0004
+   },
+   "loss_with_lofar_best_fit_template": {
+    "median": 0.004515521979454706,
+    "percentile_95": 0.013339213988101985,
+    "percentile_99": 0.019272133956163583,
+    "largest": 0.039758761848897706,
+    "largest_inside_95_percent_region": 0.03102185914302591,
+    "fraction_above_3_percent": 0.0005
+   },
+   "templates_sufficient": {
+    "0.03": {
+     "templates": 2,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.029955082061567717
+    },
+    "0.05": {
+     "templates": 1,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.037688811851427945
+    },
+    "0.10": {
+     "templates": 1,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.037688811851427945
+    }
+   }
+  },
+  {
+   "case": "period derivative within 1e-12 and Gaussian eccentricity rates centred on zero with widths 1e-16/s",
+   "standard_deviation_of_each_parameter": {
+    "PB": 7.75986333444785e-09,
+    "A1": 4.85294288441004e-06,
+    "PBDOT": 9.996382009615825e-13,
+    "XDOT": 5.61181100729604e-14,
+    "TASC": 8.294904904399278e-07,
+    "EPS1": 4.4830328550706184e-07,
+    "EPS2": 4.491882328003535e-07,
+    "EPS1DOT": 9.999754617424498e-17,
+    "EPS2DOT": 9.999703707455397e-17
+   },
+   "eigenvalues": [
+    0.0014794895630367113,
+    0.0008828780819274118,
+    2.9640123661088545e-05,
+    2.897727235404608e-05,
+    2.566540880082257e-07,
+    1.521589337872134e-07,
+    3.4711014188340387e-10,
+    3.4520203169884824e-10,
+    2.4289011763260194e-10
+   ],
+   "eigenvalues_times_squared_radius": [
+    0.026581969779677177,
+    0.015862659040840745,
+    0.0005325437171775437,
+    0.0005206342763457633,
+    4.6113006686320065e-06,
+    2.733837588781452e-06,
+    6.236523414755003e-09,
+    6.202240423830725e-09,
+    4.364003591508844e-09
+   ],
+   "largest_loss_at_region_edge_along_first_direction": 0.026316638002360282,
+   "shift_of_best_fit_loss_against_lofar_best_fit_template": 0.001644134077031012,
+   "loss_with_constrained_best_fit_template": {
+    "median": 0.0016886074655397265,
+    "percentile_95": 0.007339841467358429,
+    "percentile_99": 0.011304670764895806,
+    "largest": 0.026864546047500326,
+    "largest_inside_95_percent_region": 0.020134806459571997,
+    "fraction_above_3_percent": 0.0
+   },
+   "loss_with_lofar_best_fit_template": {
+    "median": 0.003297344799364388,
+    "percentile_95": 0.009273506026678967,
+    "percentile_99": 0.013970245419766656,
+    "largest": 0.03193960277604724,
+    "largest_inside_95_percent_region": 0.02442163185067492,
+    "fraction_above_3_percent": 5e-05
+   },
+   "templates_sufficient": {
+    "0.03": {
+     "templates": 1,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.026614587735626406
+    },
+    "0.05": {
+     "templates": 1,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.026614587735626406
+    },
+    "0.10": {
+     "templates": 1,
+     "method": "intervals along the strongest direction",
+     "loss_bound": 0.026614587735626406
+    }
+   }
+  }
+ ],
+ "scope": "Linear update of the saved covariance and linear phase map; no refit of the arrival times."
+}

@@ -34,10 +34,19 @@ def main():
     from gravid.cwinpy_adapter import _ensure_template_amplitude
     from gravid.j0437_campaign import load_chunk
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('--quick',action='store_true')
+    mode=ap.add_mutually_exclusive_group()
+    mode.add_argument('--quick',action='store_true')
+    mode.add_argument('--node-check',action='store_true',
+                      help='Check joint ascending-node offsets on all 13,056 metric samples')
     ap.add_argument('--work-dir',type=Path,default=ROOT/'results/timing/article1_triple_check')
-    ap.add_argument('--out',type=Path,default=ROOT/'scripts/timing/binary_model/uncertainty_crosscheck.json')
+    ap.add_argument('--out',type=Path)
     args=ap.parse_args();pint.logging.setup(level='ERROR')
+    if args.out is None:
+        if args.quick:
+            args.out = args.work_dir/'quick_crosscheck.json'
+        else:
+            filename = 'node_check.json' if args.node_check else 'uncertainty_crosscheck.json'
+            args.out = ROOT/'scripts/timing/binary_model'/filename
     wd=args.work_dir.resolve();wd.mkdir(exist_ok=True,parents=True)
     par=_ensure_template_amplitude(PulsarParameters(str(SEARCH_PAR)))
     cov,artifact=load_covariance();factor=np.linalg.cholesky(cov);mean=binary_mean(par)
@@ -51,7 +60,9 @@ def main():
     sampled={}
     for path in sorted((ROOT/'results/campaign_het_v2').glob('het_*_g*.hdf5')):
         det,t,d,_=load_chunk(path)
-        ix=np.linspace(0,len(t)-1,min(128,len(t)),dtype=int)[::8]
+        ix=np.linspace(0,len(t)-1,min(128,len(t)),dtype=int)
+        if not args.node_check:
+            ix=ix[::8]
         sampled.setdefault(det,[]).append((t[ix],np.full(len(ix),len(t)/len(ix)/np.var(d))))
     sims=[];weights=[];epochs=[];earths=[];psrvecs=[];barygps=[];base_lal=[]
     for det,blocks in sorted(sampled.items()):
@@ -71,21 +82,30 @@ def main():
     psrvec=np.asarray(np.concatenate(psrvecs));bgps=np.concatenate(barygps);base_lal=np.concatenate(base_lal)
     binary.update_input(barycentric_toa=tb*u.day,obs_pos=earth*u.s*c,psr_pos=psrvec)
     base_pint=binary.binary_delay().to_value(u.s).copy()
-    # Same full-covariance corners as the prior validation, plus independent draws.
+    # Use the saved metric for both the linear prediction and the corner directions.
     prior=json.loads((ROOT/'scripts/timing/binary_model/model_validation.json').read_text())
-    _,rotation=np.linalg.eigh(prior['metric'])
-    rng=np.random.default_rng(20261016)
     cases=[('central',np.zeros(10))]
-    for j,key in enumerate(KEYS):
-        d=np.zeros(10);d[j]=np.sqrt(cov[j,j]);cases.append(('single_'+key,d))
-    for j in range(10):
-        for sign in [-1,1]:cases.append((f'correlated_axis_{j}_{sign}',sign*factor[:,j]))
-    for i,z in enumerate(rng.normal(size=(8 if args.quick else 256,10))):cases.append((f'gaussian_{i}',factor@z))
-    if not args.quick:
-        for i,y in enumerate(itertools.product((-3.,3.),repeat=10)):cases.append((f'corner_{i}',factor@rotation@np.array(y)))
-    # Remove OMDOT from a correlated draw that shifts PB by exactly one sigma.
-    d=factor[:,0].copy();d[6]=0;cases.append(('broken_PB_OMDOT',d))
-    d=np.zeros(10);d[[0,6]]=np.sqrt(np.diag(cov))[[0,6]];cases.append(('PB_OMDOT_pair_only',d))
+    if args.node_check:
+        # Move the other parameters to their conditional means given KOM.
+        # Both displacements have squared whitened radius 16, inside the 95% ball.
+        k = KEYS.index('KOM')
+        for s in (-4, 4):
+            delta = s * cov[:, k] / np.sqrt(cov[k, k])
+            np.testing.assert_allclose(delta @ np.linalg.solve(cov, delta), s**2)
+            cases.append((f'correlated_axis_KOM_{s}', delta))
+    else:
+        _,rotation=np.linalg.eigh(prior['metric'])
+        rng=np.random.default_rng(20261016)
+        for j,key in enumerate(KEYS):
+            d=np.zeros(10);d[j]=np.sqrt(cov[j,j]);cases.append(('single_'+key,d))
+        for j in range(10):
+            for sign in [-1,1]:cases.append((f'correlated_axis_{j}_{sign}',sign*factor[:,j]))
+        for i,z in enumerate(rng.normal(size=(8 if args.quick else 256,10))):cases.append((f'gaussian_{i}',factor@z))
+        if not args.quick:
+            for i,y in enumerate(itertools.product((-3.,3.),repeat=10)):cases.append((f'corner_{i}',factor@rotation@np.array(y)))
+        # Remove OMDOT from a correlated draw that shifts PB by exactly one sigma.
+        d=factor[:,0].copy();d[6]=0;cases.append(('broken_PB_OMDOT',d))
+        d=np.zeros(10);d[[0,6]]=np.sqrt(np.diag(cov))[[0,6]];cases.append(('PB_OMDOT_pair_only',d))
     for eps in [.1,1.]:
         for j in range(10):
             for sign in [-1,1]:cases.append((f'metric_{eps}_{j}_{sign}',sign*eps*factor[:,j]))
@@ -146,10 +166,25 @@ def main():
         'central_delays_agree_within_100ns':max(central_error,result['central_tempo2_lal_difference_seconds'])<1e-7,
         'perturbed_delay_changes_agree_within_0p5ns':max(result['max_pint_lal_delta_difference_seconds'],result['max_tempo2_lal_delta_difference_seconds'])<5e-10,
         'correlated_cases_loss_below_1e_minus6':all(max(group['max_power_loss'].values())<1e-6 for group in summary.values()),
-        'broken_cancellation_is_detected':all(min(r['power_loss'].values())>.1 for r in rows if r['name'] in ['single_PB','single_OMDOT','broken_PB_OMDOT']),
         'all_metrics_unresolved':max(x['eigenvalues'][-1] for x in convergence)<1e-7,
         'metric_engines_agree_within_one_percent':all(max(x['eigenvalues'][-1] for x in convergence if x['eps']==eps)/min(x['eigenvalues'][-1] for x in convergence if x['eps']==eps)<1.01 for eps in [.1,1.]),
     }
+    if args.node_check:
+        from scipy.stats import chi2
+        radius_squared = float(chi2.ppf(.95, len(KEYS)))
+        linear_max = float(np.linalg.eigvalsh(prior['metric'])[-1] * radius_squared)
+        result.update(squared_radius_95=radius_squared, squared_radius_tested=16,
+                      maximum_linear_variance=linear_max)
+        del result['seed']  # These offsets are deterministic.
+        checks['inside_region_exceeds_linear_estimate'] = (
+            16 < radius_squared and len(tb) == 13056 and
+            all(min(row['power_loss'].values()) > linear_max for row in rows[1:3])
+        )
+    else:
+        controls = [r for r in rows if r['name'] in ('single_PB','single_OMDOT','broken_PB_OMDOT')]
+        checks['broken_cancellation_is_detected'] = (
+            len(controls) == 3 and all(min(r['power_loss'].values()) > .1 for r in controls)
+        )
     result['acceptance_checks']=checks
     args.out.parent.mkdir(exist_ok=True,parents=True);args.out.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({k:v for k,v in result.items() if k not in ['cases','metric_convergence','canonical_perturbations']},indent=2))

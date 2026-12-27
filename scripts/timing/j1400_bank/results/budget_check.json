@@ -1,0 +1,140 @@
+{
+  "box_half_width": 3.0,
+  "synthetic_five_directions_exact_steps": {
+    "allowance_per_direction_for_one_full_step": 0.2,
+    "eigenvalues": [
+      0.19999999980000005,
+      0.13888888875000002,
+      0.08888888880000001,
+      0.04999999995000001,
+      0.022222222200000002
+    ],
+    "templates_per_direction": [
+      6,
+      5,
+      4,
+      3,
+      2
+    ],
+    "templates": 720,
+    "directions_with_more_than_one_template": 5,
+    "worst_corner_loss_per_direction": [
+      0.04999999995000001,
+      0.049999999950000006,
+      0.049999999950000006,
+      0.04999999995000001,
+      0.049999999950000006
+    ],
+    "worst_corner_quadratic_loss": 0.24999999975000006,
+    "confirmed_with_nodes_metric": 0.24999999975000006
+  },
+  "synthetic_five_directions_uneven_steps": {
+    "allowance_per_direction_for_one_full_step": 0.2,
+    "eigenvalues": [
+      1.0,
+      0.47,
+      0.21,
+      0.09,
+      0.03
+    ],
+    "templates_per_direction": [
+      14,
+      10,
+      7,
+      5,
+      3
+    ],
+    "templates": 14700,
+    "directions_with_more_than_one_template": 5,
+    "worst_corner_loss_per_direction": [
+      0.04591836734693877,
+      0.0423,
+      0.03857142857142857,
+      0.0324,
+      0.03
+    ],
+    "worst_corner_quadratic_loss": 0.18918979591836735,
+    "confirmed_with_nodes_metric": 0.1891897959183674
+  },
+  "J1400_O4ab_allowance_0.20": {
+    "allowance_per_direction_for_one_full_step": 0.2,
+    "eigenvalues": [
+      0.03263952853223116,
+      0.0019591562227626097,
+      0.0011998616030937863,
+      0.0009889526349583348,
+      6.403304617105378e-06,
+      1.8382486165422677e-07,
+      1.4163049419805983e-07,
+      1.1608697173108102e-07,
+      4.2880661559413355e-10
+    ],
+    "templates_per_direction": [
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "templates": 3,
+    "directions_with_more_than_one_template": 1,
+    "worst_corner_loss_per_direction": [
+      0.03263952853223116,
+      0.017632406004863488,
+      0.010798754427844077,
+      0.008900573714625014,
+      5.76297415539484e-05,
+      1.654423754888041e-06,
+      1.2746744477825386e-06,
+      1.0447827455797292e-06,
+      3.859259540347202e-09
+    ],
+    "worst_corner_quadratic_loss": 0.07003287016132548,
+    "confirmed_with_nodes_metric": 0.07003287016132548
+  },
+  "J1400_O4ab_allowance_0.03": {
+    "allowance_per_direction_for_one_full_step": 0.03,
+    "eigenvalues": [
+      0.03263952853223116,
+      0.0019591562227626097,
+      0.0011998616030937863,
+      0.0009889526349583348,
+      6.403304617105378e-06,
+      1.8382486165422677e-07,
+      1.4163049419805983e-07,
+      1.1608697173108102e-07,
+      4.2880661559413355e-10
+    ],
+    "templates_per_direction": [
+      7,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "templates": 56,
+    "directions_with_more_than_one_template": 4,
+    "worst_corner_loss_per_direction": [
+      0.005995015444695519,
+      0.004408101501215872,
+      0.002699688606961019,
+      0.0022251434286562535,
+      5.76297415539484e-05,
+      1.654423754888041e-06,
+      1.2746744477825386e-06,
+      1.0447827455797292e-06,
+      3.859259540347202e-09
+    ],
+    "worst_corner_quadratic_loss": 0.015389556463290405,
+    "confirmed_with_nodes_metric": 0.01538955646329041
+  },
+  "note": "These are quadratic mismatches. The box of plus or minus 3 per direction and the calibrated 95% ball of radius 4.24 overlap, and neither contains the other."
+}

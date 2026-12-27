@@ -1,0 +1,213 @@
+{
+  "search_par_sha256": "80f0e96b22482e09f38664cdd176cc4f3af9a41bf7a1be4bf09ee5769f8a4421",
+  "reference_par_sha256": "a660f64d0494029f55f5e904a6ef8c2580504ef9160dc347e60da02d3df69d79",
+  "covariance_sha256": "667eeba8c587c4a0248994984082770c398dd13062975859bfa759c3e4d8e55e",
+  "source_sha256": "5311731ee46aaa3bbc49e26d648db5aa56c514b593f01caea6b7926fab4c193b",
+  "legacy_covariance_sha256": "55b5d988e2e6571517961914c4e17ad2bfb801e282a07a279523b7556cad7bf6",
+  "legacy_result_sha256": "a5035169f787757aaab6d0d20c60f7a85a235ce65ee19eb8076a731044315fe7",
+  "omitted_omdot_leading_order": {
+    "reference": "native DE440 refit T0; accumulated to observation midpoint",
+    "longitude_offset_rad": 0.00421810387991249,
+    "roemer_delay_amplitude_seconds": 0.014201151909549025,
+    "gw_phase_amplitude_rad": 30.99581943949681,
+    "equivalent_period_shift_seconds": 0.33702515571390473,
+    "shift_in_native_pb_sigma": 21.24874312967983,
+    "shift_in_legacy_pb_sigma": 20.80358226399108,
+    "legacy_three_sigma_pb_seconds": 0.04860102718423571
+  },
+  "metrics": {
+    "full_binary_largest_eigenvalue": 2.694126284326576e-10,
+    "kom_held_fixed_largest_eigenvalue": 1.3565876439119108e-06,
+    "ablation": "KOM increments suppressed; other nine parameters retain their marginal covariance, not the covariance conditioned on known KOM."
+  },
+  "legacy_bank": {
+    "reconstructed_nodes": [
+      [
+        496026.35173183784,
+        3.366714613076818,
+        1.918054436617293e-05,
+        0.024003042618371263,
+        888725237.9339027
+      ],
+      [
+        496026.35821197485,
+        3.3667146120599925,
+        1.9180548349354326e-05,
+        0.02396391756902708,
+        888725234.845172
+      ],
+      [
+        496026.3646921118,
+        3.366714611043167,
+        1.9180552332535722e-05,
+        0.023924792519682898,
+        888725231.7564414
+      ],
+      [
+        496026.37117224874,
+        3.366714610026342,
+        1.9180556315717118e-05,
+        0.023885667470338712,
+        888725228.6677107
+      ],
+      [
+        496026.3776523857,
+        3.3667146090095166,
+        1.9180560298898514e-05,
+        0.02384654242099453,
+        888725225.57898
+      ],
+      [
+        496026.3841325227,
+        3.366714607992691,
+        1.918056428207991e-05,
+        0.023807417371650347,
+        888725222.4902494
+      ],
+      [
+        496026.3906126596,
+        3.3667146069758656,
+        1.9180568265261306e-05,
+        0.023768292322306164,
+        888725219.4015187
+      ],
+      [
+        496026.3970927966,
+        3.3667146059590403,
+        1.9180572248442703e-05,
+        0.023729167272961982,
+        888725216.312788
+      ],
+      [
+        496026.4035729335,
+        3.366714604942215,
+        1.91805762316241e-05,
+        0.0236900422236178,
+        888725213.2240573
+      ],
+      [
+        496026.41005307046,
+        3.3667146039253897,
+        1.9180580214805495e-05,
+        0.023650917174273617,
+        888725210.1353266
+      ],
+      [
+        496026.41653320746,
+        3.366714602908564,
+        1.918058419798689e-05,
+        0.023611792124929434,
+        888725207.046596
+      ],
+      [
+        496026.4230133444,
+        3.3667146018917387,
+        1.9180588181168287e-05,
+        0.023572667075585252,
+        888725203.9578654
+      ],
+      [
+        496026.42949348135,
+        3.3667146008749134,
+        1.9180592164349683e-05,
+        0.023533542026241066,
+        888725200.8691347
+      ],
+      [
+        496026.4359736183,
+        3.366714599858088,
+        1.918059614753108e-05,
+        0.023494416976896883,
+        888725197.780404
+      ],
+      [
+        496026.4424537553,
+        3.3667145988412623,
+        1.9180600130712475e-05,
+        0.0234552919275527,
+        888725194.6916733
+      ]
+    ],
+    "n_templates": 15,
+    "pb_node_range_seconds": [
+      -0.04536095872754231,
+      0.04536095872754231
+    ],
+    "weighted_power_overlaps": [
+      {
+        "template": "central",
+        "power_overlap": 0.0007605226725994575
+      },
+      {
+        "template": "node_0",
+        "power_overlap": 0.009754700331054564
+      },
+      {
+        "template": "node_1",
+        "power_overlap": 0.0008227978064595853
+      },
+      {
+        "template": "node_2",
+        "power_overlap": 0.0026520358326057834
+      },
+      {
+        "template": "node_3",
+        "power_overlap": 0.012116353068715257
+      },
+      {
+        "template": "node_4",
+        "power_overlap": 0.01686440962479196
+      },
+      {
+        "template": "node_5",
+        "power_overlap": 0.011045995218947774
+      },
+      {
+        "template": "node_6",
+        "power_overlap": 0.002092922325028955
+      },
+      {
+        "template": "node_7",
+        "power_overlap": 0.0007605226725994575
+      },
+      {
+        "template": "node_8",
+        "power_overlap": 0.007702728612377436
+      },
+      {
+        "template": "node_9",
+        "power_overlap": 0.013339016695686752
+      },
+      {
+        "template": "node_10",
+        "power_overlap": 0.010387958648398851
+      },
+      {
+        "template": "node_11",
+        "power_overlap": 0.0028086564462606405
+      },
+      {
+        "template": "node_12",
+        "power_overlap": 0.00023652616537409672
+      },
+      {
+        "template": "node_13",
+        "power_overlap": 0.005599447610605449
+      },
+      {
+        "template": "node_14",
+        "power_overlap": 0.01171250810281376
+      }
+    ],
+    "max_bank_overlap": 0.01686440962479196,
+    "samples_per_file": 128,
+    "scope": "Reconstructed historical placement with legacy covariance and original CWInPy mean/window, evaluated in current LAL at sampled actual detector times."
+  },
+  "withdrawn_legacy_recovery_amplitude": 1.4807467851136727e-25,
+  "background": {
+    "loudest_control": 14.607484784224908,
+    "chi2_2_single_tail": 0.0006730153689428564,
+    "chi2_2_max_of_40_tail": 0.026570307182554327,
+    "scope": "Illustration under independent chi-square(2) draws only; not the empirical calibration of these controls."
+  }
+}

@@ -1,0 +1,1887 @@
+{
+ "what": "A calculation about the method. The J1400-1431 O4ab phase map and region radius are kept and the timing errors are multiplied by a factor; only the factor 1 describes the pulsar.",
+ "uniform_times": 2048,
+ "signal_orbits": 20000,
+ "seed": 2026122403,
+ "region_squared_radius": 17.966987022954473,
+ "unscaled_leading_eigenvalue_rad2": 0.03263952853223116,
+ "statistic": "largest 2|x_k|^2 over templates; 2 degrees of freedom each",
+ "top_of_rho_range": 40.0,
+ "scales": [
+  {
+   "error_scale_factor": 1.0,
+   "leading_eigenvalue_rad2": 0.03263952853223116,
+   "leading_eigenvalue_times_squared_radius": 0.5864339855739495,
+   "banks": {
+    "3% bank": {
+     "templates": 12,
+     "method": "intervals along the strongest direction",
+     "phase_variance_bound": 0.02996021118644971,
+     "largest_loss_at_tested_points": 0.029540911819270654,
+     "tested_losses_below_bound": true,
+     "points_tested": 4178,
+     "has_template_at_best_fit": false
+    },
+    "10% bank": {
+     "templates": 3,
+     "method": "intervals along the strongest direction",
+     "phase_variance_bound": 0.09979267587709459,
+     "largest_loss_at_tested_points": 0.09599468860793425,
+     "tested_losses_below_bound": true,
+     "points_tested": 4143,
+     "has_template_at_best_fit": false
+    }
+   },
+   "basis_functions": 10,
+   "smallest_template_noise_power": 0.9999998807907104,
+   "noise_trials": 4000000,
+   "thresholds": {
+    "1e-2": {
+     "3% bank": {
+      "templates": 12,
+      "threshold": 11.170940399169922,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 2.6652557349536523
+     },
+     "3% bank plus best-fit template": {
+      "templates": 13,
+      "threshold": 11.171021461486816,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 2.6653637630453852
+     },
+     "10% bank": {
+      "templates": 3,
+      "threshold": 10.718605995178223,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 2.1257672830921637
+     },
+     "one template": {
+      "threshold": 9.210340371976182,
+      "threshold_from_the_same_noise_trials": 9.192680358886719
+     }
+    },
+    "1e-4": {
+     "3% bank": {
+      "templates": 12,
+      "threshold": 20.875818252563477,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 3.412921789888424
+     },
+     "3% bank plus best-fit template": {
+      "templates": 13,
+      "threshold": 20.875818252563477,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 3.412921789888424
+     },
+     "10% bank": {
+      "templates": 3,
+      "threshold": 20.24684715270996,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 2.4919940278135053
+     },
+     "one template": {
+      "threshold": 18.420680743952364,
+      "threshold_from_the_same_noise_trials": 18.39313507080078
+     }
+    }
+   },
+   "central_template_loss": {
+    "median": 0.01924333166901443,
+    "mean": 0.03534751725528818,
+    "percentile_95": 0.1227841670262993,
+    "largest_inside_95_percent_region": 0.34726855556045544,
+    "largest": 0.47569879983840035
+   },
+   "detection_draws": 160000,
+   "check_central_template_simulated_minus_exact_rho_95": {
+    "1e-2": 0.006896489578578802,
+    "1e-4": 0.006935495262627711
+   },
+   "rho_for_detection": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 4.174528604218476,
+      "0.95": 4.544218179196433,
+      "0.99": 5.235887301507543
+     },
+     "central template alone": {
+      "0.90": 4.2573934506825655,
+      "0.95": 4.637577194631946,
+      "0.99": 5.35296962735058
+     },
+     "3% bank": {
+      "0.90": 4.345444444444444,
+      "0.95": 4.720406976744186,
+      "0.99": 5.418703703703704
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 4.345407407407407,
+      "0.95": 4.720357142857142,
+      "0.99": 5.418703703703704
+     },
+     "10% bank": {
+      "0.90": 4.327410071942446,
+      "0.95": 4.7059375,
+      "0.99": 5.4
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 5.469771311207161,
+      "0.95": 5.836577387485059,
+      "0.99": 6.523879796637874
+     },
+     "central template alone": {
+      "0.90": 5.580920512118817,
+      "0.95": 5.960471912144779,
+      "0.99": 6.677984785880351
+     },
+     "3% bank": {
+      "0.90": 5.645611510791367,
+      "0.95": 6.016604938271605,
+      "0.99": 6.707105263157894
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 5.64536231884058,
+      "0.95": 6.0161875,
+      "0.99": 6.706944444444444
+     },
+     "10% bank": {
+      "0.90": 5.638288590604027,
+      "0.95": 6.01098901098901,
+      "0.99": 6.703749999999999
+     }
+    }
+   },
+   "ratio_to_known_orbit": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.019850108675828,
+      "0.95": 1.0205445715311192,
+      "0.99": 1.0223615061021893
+     },
+     "3% bank": {
+      "0.90": 1.0409425485917747,
+      "0.95": 1.0387720814890338,
+      "0.99": 1.0349160307830771
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.040933676443432,
+      "0.95": 1.0387611150510068,
+      "0.99": 1.0349160307830771
+     },
+     "10% bank": {
+      "0.90": 1.036622450632984,
+      "0.95": 1.0355879305144113,
+      "0.99": 1.0313438179704908
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.0203206303495576,
+      "0.95": 1.0212272563926554,
+      "0.99": 1.023621678210855
+     },
+     "3% bank": {
+      "0.90": 1.0321476327947976,
+      "0.95": 1.0308447123775941,
+      "0.99": 1.0280853529236462
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.0321020747747984,
+      "0.95": 1.0307731913055869,
+      "0.99": 1.0280607021455106
+     },
+     "10% bank": {
+      "0.90": 1.0308088345579616,
+      "0.95": 1.0298825170857717,
+      "0.99": 1.0275710480525442
+     }
+    }
+   },
+   "monte_carlo_error_of_ratio_at_95_percent": {
+    "1e-2": {
+     "3% bank": 0.001241155411554403,
+     "3% bank plus best-fit template": 0.0012415154983585457,
+     "10% bank": 0.0012390348172941917
+    },
+    "1e-4": {
+     "3% bank": 0.0020880521860712755,
+     "3% bank plus best-fit template": 0.0020879277408598724,
+     "10% bank": 0.002116269268141929
+    }
+   },
+   "central_template_detection_probability_at_rho_40": {
+    "1e-2": 1.0,
+    "1e-4": 1.0
+   },
+   "seconds": 32.4
+  },
+  {
+   "error_scale_factor": 1.25,
+   "leading_eigenvalue_rad2": 0.0509992633316112,
+   "leading_eigenvalue_times_squared_radius": 0.9163031024592964,
+   "banks": {
+    "3% bank": {
+     "templates": 98,
+     "method": "nested intervals (count is an upper limit)",
+     "phase_variance_bound": 0.029225523837039233,
+     "largest_loss_at_tested_points": 0.02372116010859815,
+     "tested_losses_below_bound": true,
+     "points_tested": 4115,
+     "has_template_at_best_fit": false
+    },
+    "10% bank": {
+     "templates": 4,
+     "method": "intervals along the strongest direction",
+     "phase_variance_bound": 0.09869721006811155,
+     "largest_loss_at_tested_points": 0.09490773539380248,
+     "tested_losses_below_bound": true,
+     "points_tested": 4150,
+     "has_template_at_best_fit": false
+    }
+   },
+   "basis_functions": 33,
+   "smallest_template_noise_power": 0.9999998807907104,
+   "noise_trials": 4000000,
+   "thresholds": {
+    "1e-2": {
+     "3% bank": {
+      "templates": 98,
+      "threshold": 12.674249649047852,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 5.651690130323583
+     },
+     "3% bank plus best-fit template": {
+      "templates": 99,
+      "threshold": 12.674249649047852,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 5.651690130323583
+     },
+     "10% bank": {
+      "templates": 4,
+      "threshold": 11.125048637390137,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 2.604795404826603
+     },
+     "one template": {
+      "threshold": 9.210340371976182,
+      "threshold_from_the_same_noise_trials": 9.184101104736328
+     }
+    },
+    "1e-4": {
+     "3% bank": {
+      "templates": 98,
+      "threshold": 22.6838321685791,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 8.428136672686538
+     },
+     "3% bank plus best-fit template": {
+      "templates": 99,
+      "threshold": 22.6838321685791,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 8.428136672686538
+     },
+     "10% bank": {
+      "templates": 4,
+      "threshold": 20.72740364074707,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 3.168826874934229
+     },
+     "one template": {
+      "threshold": 18.420680743952364,
+      "threshold_from_the_same_noise_trials": 18.321231842041016
+     }
+    }
+   },
+   "central_template_loss": {
+    "median": 0.02993293820502063,
+    "mean": 0.0541260898546836,
+    "percentile_95": 0.1865136525849002,
+    "largest_inside_95_percent_region": 0.4971863643475495,
+    "largest": 0.6538971396062764
+   },
+   "detection_draws": 160000,
+   "check_central_template_simulated_minus_exact_rho_95": {
+    "1e-2": -0.000494000627468516,
+    "1e-4": 0.0012784173147393219
+   },
+   "rho_for_detection": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 4.174528604218476,
+      "0.95": 4.544218179196433,
+      "0.99": 5.235887301507543
+     },
+     "central template alone": {
+      "0.90": 4.3095947866737685,
+      "0.95": 4.699704526943257,
+      "0.99": 5.442997626426718
+     },
+     "3% bank": {
+      "0.90": 4.39445652173913,
+      "0.95": 4.767792207792207,
+      "0.99": 5.471249999999997
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 4.39445652173913,
+      "0.95": 4.767792207792207,
+      "0.99": 5.471249999999997
+     },
+     "10% bank": {
+      "0.90": 4.385322580645161,
+      "0.95": 4.758571428571428,
+      "0.99": 5.4544000000000015
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 5.469771311207161,
+      "0.95": 5.836577387485059,
+      "0.99": 6.523879796637874
+     },
+     "central template alone": {
+      "0.90": 5.652851917627351,
+      "0.95": 6.046379810533361,
+      "0.99": 6.805937301430797
+     },
+     "3% bank": {
+      "0.90": 5.688037037037038,
+      "0.95": 6.058441558441557,
+      "0.99": 6.753225806451613
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 5.688014705882353,
+      "0.95": 6.058397435897435,
+      "0.99": 6.753064516129031
+     },
+     "10% bank": {
+      "0.90": 5.690034013605443,
+      "0.95": 6.058920454545454,
+      "0.99": 6.7440384615384605
+     }
+    }
+   },
+   "ratio_to_known_orbit": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.0323548345839109,
+      "0.95": 1.0342163033585503,
+      "0.99": 1.0395559172672686
+     },
+     "3% bank": {
+      "0.90": 1.0526832939408801,
+      "0.95": 1.049199668629315,
+      "0.99": 1.044951826679823
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.0526832939408801,
+      "0.95": 1.049199668629315,
+      "0.99": 1.044951826679823
+     },
+     "10% bank": {
+      "0.90": 1.050495276571748,
+      "0.95": 1.0471705452780218,
+      "0.99": 1.0417336519885643
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.033471345693205,
+      "0.95": 1.035946139170221,
+      "0.99": 1.043234626263084
+     },
+     "3% bank": {
+      "0.90": 1.0399039947762836,
+      "0.95": 1.0380127181097991,
+      "0.99": 1.035154849102513
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.0398999121275925,
+      "0.95": 1.038005158449198,
+      "0.99": 1.0351301260347054
+     },
+     "10% bank": {
+      "0.90": 1.0402690880232925,
+      "0.95": 1.0380947689543445,
+      "0.99": 1.0337465851247056
+     }
+    }
+   },
+   "monte_carlo_error_of_ratio_at_95_percent": {
+    "1e-2": {
+     "3% bank": 0.001245135932854967,
+     "3% bank plus best-fit template": 0.001245135932854967,
+     "10% bank": 0.001244947687228806
+    },
+    "1e-4": {
+     "3% bank": 0.0020252206699960464,
+     "3% bank plus best-fit template": 0.0020252206699960464,
+     "10% bank": 0.0021073130466706972
+    }
+   },
+   "central_template_detection_probability_at_rho_40": {
+    "1e-2": 1.0,
+    "1e-4": 1.0
+   },
+   "seconds": 53.6
+  },
+  {
+   "error_scale_factor": 1.5,
+   "leading_eigenvalue_rad2": 0.07343893919752012,
+   "leading_eigenvalue_times_squared_radius": 1.3194764675413866,
+   "banks": {
+    "3% bank": {
+     "templates": 208,
+     "method": "nested intervals (count is an upper limit)",
+     "phase_variance_bound": 0.028400685411048985,
+     "largest_loss_at_tested_points": 0.02312830119724718,
+     "tested_losses_below_bound": true,
+     "points_tested": 4115,
+     "has_template_at_best_fit": false
+    },
+    "10% bank": {
+     "templates": 6,
+     "method": "intervals along the strongest direction",
+     "phase_variance_bound": 0.09987985655019556,
+     "largest_loss_at_tested_points": 0.09486388694401815,
+     "tested_losses_below_bound": true,
+     "points_tested": 4164,
+     "has_template_at_best_fit": false
+    }
+   },
+   "basis_functions": 39,
+   "smallest_template_noise_power": 0.9999998807907104,
+   "noise_trials": 4000000,
+   "thresholds": {
+    "1e-2": {
+     "3% bank": {
+      "templates": 208,
+      "threshold": 13.448587417602539,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 8.323838634845716
+     },
+     "3% bank plus best-fit template": {
+      "templates": 209,
+      "threshold": 13.448587417602539,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 8.323838634845716
+     },
+     "10% bank": {
+      "templates": 6,
+      "threshold": 11.543375015258789,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 3.210790991683049
+     },
+     "one template": {
+      "threshold": 9.210340371976182,
+      "threshold_from_the_same_noise_trials": 9.21336841583252
+     }
+    },
+    "1e-4": {
+     "3% bank": {
+      "templates": 208,
+      "threshold": 23.434110641479492,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 12.264574056862724
+     },
+     "3% bank plus best-fit template": {
+      "templates": 209,
+      "threshold": 23.434110641479492,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 12.264574056862724
+     },
+     "10% bank": {
+      "templates": 6,
+      "threshold": 21.012205123901367,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 3.653779787432229
+     },
+     "one template": {
+      "threshold": 18.420680743952364,
+      "threshold_from_the_same_noise_trials": 18.43500518798828
+     }
+    }
+   },
+   "central_template_loss": {
+    "median": 0.042867323054544826,
+    "mean": 0.0760727534831319,
+    "percentile_95": 0.2595868893075703,
+    "largest_inside_95_percent_region": 0.6438319581525761,
+    "largest": 0.806635621825475
+   },
+   "detection_draws": 160000,
+   "check_central_template_simulated_minus_exact_rho_95": {
+    "1e-2": -0.0028508334557519888,
+    "1e-4": -0.00453265583858542
+   },
+   "rho_for_detection": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 4.174528604218476,
+      "0.95": 4.544218179196433,
+      "0.99": 5.235887301507543
+     },
+     "central template alone": {
+      "0.90": 4.378657815016047,
+      "0.95": 4.785659052633834,
+      "0.99": 5.58455420630722
+     },
+     "3% bank": {
+      "0.90": 4.458235294117648,
+      "0.95": 4.838086419753086,
+      "0.99": 5.56
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 4.458235294117648,
+      "0.95": 4.838086419753086,
+      "0.99": 5.56
+     },
+     "10% bank": {
+      "0.90": 4.43888888888889,
+      "0.95": 4.815872093023256,
+      "0.99": 5.525
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 5.469771311207161,
+      "0.95": 5.836577387485059,
+      "0.99": 6.523879796637874
+     },
+     "central template alone": {
+      "0.90": 5.749229265921816,
+      "0.95": 6.167953708470164,
+      "0.99": 7.01725115364531
+     },
+     "3% bank": {
+      "0.90": 5.732272727272728,
+      "0.95": 6.109746835443038,
+      "0.99": 6.817399999999999
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 5.732272727272728,
+      "0.95": 6.109746835443038,
+      "0.99": 6.817399999999999
+     },
+     "10% bank": {
+      "0.90": 5.708237410071943,
+      "0.95": 6.080285714285714,
+      "0.99": 6.7819642857142854
+     }
+    }
+   },
+   "ratio_to_known_orbit": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.0488987452598344,
+      "0.95": 1.0531314439396253,
+      "0.99": 1.0665917512585281
+     },
+     "3% bank": {
+      "0.90": 1.067961371641454,
+      "0.95": 1.0646686028197305,
+      "0.99": 1.0619021533177646
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.067961371641454,
+      "0.95": 1.0646686028197305,
+      "0.99": 1.0619021533177646
+     },
+     "10% bank": {
+      "0.90": 1.0633269788601452,
+      "0.95": 1.0597801212693667,
+      "0.99": 1.0552175174605485
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.051091341632888,
+      "0.95": 1.056775794954017,
+      "0.99": 1.075625451784335
+     },
+     "3% bank": {
+      "0.90": 1.0479912963687752,
+      "0.95": 1.0468030199588745,
+      "0.99": 1.0449916633217848
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.0479912963687752,
+      "0.95": 1.0468030199588745,
+      "0.99": 1.0449916633217848
+     },
+     "10% bank": {
+      "0.90": 1.0435970875740603,
+      "0.95": 1.0417553491748812,
+      "0.99": 1.0395599700057958
+     }
+    }
+   },
+   "monte_carlo_error_of_ratio_at_95_percent": {
+    "1e-2": {
+     "3% bank": 0.0012241121214038493,
+     "3% bank plus best-fit template": 0.0012241121214038493,
+     "10% bank": 0.0012580900419643173
+    },
+    "1e-4": {
+     "3% bank": 0.002004565481482584,
+     "3% bank plus best-fit template": 0.002004705030761709,
+     "10% bank": 0.00208766213739232
+    }
+   },
+   "central_template_detection_probability_at_rho_40": {
+    "1e-2": 1.0,
+    "1e-4": 1.0
+   },
+   "seconds": 68.7
+  },
+  {
+   "error_scale_factor": 1.75,
+   "leading_eigenvalue_rad2": 0.09995855612995794,
+   "leading_eigenvalue_times_squared_radius": 1.7959540808202206,
+   "banks": {
+    "3% bank": {
+     "templates": 362,
+     "method": "nested intervals (count is an upper limit)",
+     "phase_variance_bound": 0.028694352537517356,
+     "largest_loss_at_tested_points": 0.023126680198785166,
+     "tested_losses_below_bound": true,
+     "points_tested": 4115,
+     "has_template_at_best_fit": false
+    },
+    "10% bank": {
+     "templates": 11,
+     "method": "intervals along the strongest direction",
+     "phase_variance_bound": 0.09983943085735987,
+     "largest_loss_at_tested_points": 0.09436884329797135,
+     "tested_losses_below_bound": true,
+     "points_tested": 4171,
+     "has_template_at_best_fit": false
+    }
+   },
+   "basis_functions": 45,
+   "smallest_template_noise_power": 0.9999998211860657,
+   "noise_trials": 4000000,
+   "thresholds": {
+    "1e-2": {
+     "3% bank": {
+      "templates": 362,
+      "threshold": 14.136600494384766,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 11.741505714032405
+     },
+     "3% bank plus best-fit template": {
+      "templates": 363,
+      "threshold": 14.136602401733398,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 11.741516911610182
+     },
+     "10% bank": {
+      "templates": 11,
+      "threshold": 12.0184326171875,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 4.071641041973983
+     },
+     "one template": {
+      "threshold": 9.210340371976182,
+      "threshold_from_the_same_noise_trials": 9.197124481201172
+     }
+    },
+    "1e-4": {
+     "3% bank": {
+      "templates": 362,
+      "threshold": 24.57693099975586,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 21.717646392727364
+     },
+     "3% bank plus best-fit template": {
+      "templates": 363,
+      "threshold": 24.57693099975586,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 21.717646392727364
+     },
+     "10% bank": {
+      "templates": 11,
+      "threshold": 21.848852157592773,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 5.551597403631963
+     },
+     "one template": {
+      "threshold": 18.420680743952364,
+      "threshold_from_the_same_noise_trials": 18.722801208496094
+     }
+    }
+   },
+   "central_template_loss": {
+    "median": 0.05796759558468789,
+    "mean": 0.10067401992234182,
+    "percentile_95": 0.33919155958291786,
+    "largest_inside_95_percent_region": 0.77392235801384,
+    "largest": 0.9176797056899756
+   },
+   "detection_draws": 160000,
+   "check_central_template_simulated_minus_exact_rho_95": {
+    "1e-2": -0.003976535783498214,
+    "1e-4": -0.0041107533196163
+   },
+   "rho_for_detection": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 4.174528604218476,
+      "0.95": 4.544218179196433,
+      "0.99": 5.235887301507543
+     },
+     "central template alone": {
+      "0.90": 4.467390257381349,
+      "0.95": 4.9019573050142675,
+      "0.99": 5.807987496844267
+     },
+     "3% bank": {
+      "0.90": 4.5175,
+      "0.95": 4.897985074626866,
+      "0.99": 5.6072727272727265
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 4.5175,
+      "0.95": 4.897985074626866,
+      "0.99": 5.6072727272727265
+     },
+     "10% bank": {
+      "0.90": 4.4780434782608705,
+      "0.95": 4.8532394366197185,
+      "0.99": 5.549821428571429
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 5.469771311207161,
+      "0.95": 5.836577387485059,
+      "0.99": 6.523879796637874
+     },
+     "central template alone": {
+      "0.90": 5.874204577845999,
+      "0.95": 6.335800894164686,
+      "0.99": 7.367400245986001
+     },
+     "3% bank": {
+      "0.90": 5.829122807017544,
+      "0.95": 6.2013333333333325,
+      "0.99": 6.8988
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 5.8290434782608695,
+      "0.95": 6.2013333333333325,
+      "0.99": 6.8988
+     },
+     "10% bank": {
+      "0.90": 5.769326923076923,
+      "0.95": 6.14051724137931,
+      "0.99": 6.831538461538459
+     }
+    }
+   },
+   "ratio_to_known_orbit": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.0701544248294115,
+      "0.95": 1.0787240206589497,
+      "0.99": 1.1092651851333777
+     },
+     "3% bank": {
+      "0.90": 1.082158113717305,
+      "0.95": 1.077849892210279,
+      "0.99": 1.0709307523976408
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.082158113717305,
+      "0.95": 1.077849892210279,
+      "0.99": 1.0709307523976408
+     },
+     "10% bank": {
+      "0.90": 1.0727063826405896,
+      "0.95": 1.0680031735355477,
+      "0.99": 1.0599581520735741
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.073939703075005,
+      "0.95": 1.0855336053198017,
+      "0.99": 1.1292973622510398
+     },
+     "3% bank": {
+      "0.90": 1.0656977184903687,
+      "0.95": 1.0624948358656894,
+      "0.99": 1.057468901182904
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.0656832153690934,
+      "0.95": 1.0624948358656894,
+      "0.99": 1.057468901182904
+     },
+     "10% bank": {
+      "0.90": 1.0547656556053804,
+      "0.95": 1.0520750148102151,
+      "0.99": 1.0471588494103063
+     }
+    }
+   },
+   "monte_carlo_error_of_ratio_at_95_percent": {
+    "1e-2": {
+     "3% bank": 0.0012565266826724188,
+     "3% bank plus best-fit template": 0.001256526678120493,
+     "10% bank": 0.001223137140023529
+    },
+    "1e-4": {
+     "3% bank": 0.001971939150370513,
+     "3% bank plus best-fit template": 0.001971793596140561,
+     "10% bank": 0.0020400645252849968
+    }
+   },
+   "central_template_detection_probability_at_rho_40": {
+    "1e-2": 1.0,
+    "1e-4": 1.0
+   },
+   "seconds": 86.1
+  },
+  {
+   "error_scale_factor": 2.0,
+   "leading_eigenvalue_rad2": 0.13055811412892465,
+   "leading_eigenvalue_times_squared_radius": 2.345735942295798,
+   "banks": {
+    "3% bank": {
+     "templates": 562,
+     "method": "nested intervals (count is an upper limit)",
+     "phase_variance_bound": 0.029674268323299918,
+     "largest_loss_at_tested_points": 0.0243439254303216,
+     "tested_losses_below_bound": true,
+     "points_tested": 4115,
+     "has_template_at_best_fit": false
+    },
+    "10% bank": {
+     "templates": 19,
+     "method": "intervals along the strongest direction",
+     "phase_variance_bound": 0.09943828747766306,
+     "largest_loss_at_tested_points": 0.09500950132047092,
+     "tested_losses_below_bound": true,
+     "points_tested": 4199,
+     "has_template_at_best_fit": false
+    }
+   },
+   "basis_functions": 49,
+   "smallest_template_noise_power": 0.9999998211860657,
+   "noise_trials": 4000000,
+   "thresholds": {
+    "1e-2": {
+     "3% bank": {
+      "templates": 562,
+      "threshold": 14.759511947631836,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 16.031984976826607
+     },
+     "3% bank plus best-fit template": {
+      "templates": 563,
+      "threshold": 14.759511947631836,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 16.031984976826607
+     },
+     "10% bank": {
+      "templates": 19,
+      "threshold": 12.458586692810059,
+      "monte_carlo_error": 0.0099498743710662,
+      "effective_independent_templates": 5.073968030043706
+     },
+     "one template": {
+      "threshold": 9.210340371976182,
+      "threshold_from_the_same_noise_trials": 9.224191665649414
+     }
+    },
+    "1e-4": {
+     "3% bank": {
+      "templates": 562,
+      "threshold": 24.831438064575195,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 24.66483784359126
+     },
+     "3% bank plus best-fit template": {
+      "templates": 563,
+      "threshold": 24.831438064575195,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 24.66483784359126
+     },
+     "10% bank": {
+      "templates": 19,
+      "threshold": 22.053489685058594,
+      "monte_carlo_error": 0.09999499987499376,
+      "effective_independent_templates": 6.149707197688729
+     },
+     "one template": {
+      "threshold": 18.420680743952364,
+      "threshold_from_the_same_noise_trials": 18.48314666748047
+     }
+    }
+   },
+   "central_template_loss": {
+    "median": 0.07516512643654438,
+    "mean": 0.12739313705901414,
+    "percentile_95": 0.4224529729672879,
+    "largest_inside_95_percent_region": 0.8776074913452482,
+    "largest": 0.98071100904427
+   },
+   "detection_draws": 160000,
+   "check_central_template_simulated_minus_exact_rho_95": {
+    "1e-2": -0.004780476695811942,
+    "1e-4": -0.0163877289757961
+   },
+   "rho_for_detection": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 4.174528604218476,
+      "0.95": 4.544218179196433,
+      "0.99": 5.235887301507543
+     },
+     "central template alone": {
+      "0.90": 4.579000096044795,
+      "0.95": 5.057191190981525,
+      "0.99": 6.167351561470389
+     },
+     "3% bank": {
+      "0.90": 4.5828925619834715,
+      "0.95": 4.961642857142857,
+      "0.99": 5.6758333333333315
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 4.5828925619834715,
+      "0.95": 4.961642857142857,
+      "0.99": 5.6758333333333315
+     },
+     "10% bank": {
+      "0.90": 4.53812030075188,
+      "0.95": 4.916881720430107,
+      "0.99": 5.6329166666666675
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 5.469771311207161,
+      "0.95": 5.836577387485059,
+      "0.99": 6.523879796637874
+     },
+     "central template alone": {
+      "0.90": 6.032763601273307,
+      "0.95": 6.564896500905619,
+      "0.99": 7.954662129077831
+     },
+     "3% bank": {
+      "0.90": 5.840827338129496,
+      "0.95": 6.213666666666667,
+      "0.99": 6.918620689655173
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 5.840791366906474,
+      "0.95": 6.213666666666667,
+      "0.99": 6.918620689655173
+     },
+     "10% bank": {
+      "0.90": 5.7843333333333335,
+      "0.95": 6.160252525252525,
+      "0.99": 6.861470588235295
+     }
+    }
+   },
+   "ratio_to_known_orbit": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.0968903390475249,
+      "0.95": 1.1128847673145401,
+      "0.99": 1.1778999826246555
+     },
+     "3% bank": {
+      "0.90": 1.0978227714986388,
+      "0.95": 1.0918584146899915,
+      "0.99": 1.0840251148452176
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.0978227714986388,
+      "0.95": 1.0918584146899915,
+      "0.99": 1.0840251148452176
+     },
+     "10% bank": {
+      "0.90": 1.087097665630075,
+      "0.95": 1.0820082853723307,
+      "0.99": 1.0758284780202985
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.1029279394026248,
+      "0.95": 1.1247853091063678,
+      "0.99": 1.2193146374611807
+     },
+     "3% bank": {
+      "0.90": 1.0678375759809315,
+      "0.95": 1.0646079464293872,
+      "0.99": 1.0605070763597961
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.0678309996140278,
+      "0.95": 1.0646079464293872,
+      "0.99": 1.0605070763597961
+     },
+     "10% bank": {
+      "0.90": 1.0575091725465118,
+      "0.95": 1.0554563259045444,
+      "0.99": 1.0517469361975984
+     }
+    }
+   },
+   "monte_carlo_error_of_ratio_at_95_percent": {
+    "1e-2": {
+     "3% bank": 0.0012509454410056,
+     "3% bank plus best-fit template": 0.0012509454410056,
+     "10% bank": 0.0012561766467615429
+    },
+    "1e-4": {
+     "3% bank": 0.001961985911774548,
+     "3% bank plus best-fit template": 0.001961985911774548,
+     "10% bank": 0.002051119225798841
+    }
+   },
+   "central_template_detection_probability_at_rho_40": {
+    "1e-2": 0.9999997894776472,
+    "1e-4": 0.9999953769670438
+   },
+   "seconds": 116.5
+  },
+  {
+   "error_scale_factor": 2.5,
+   "leading_eigenvalue_rad2": 0.2039970533264448,
+   "leading_eigenvalue_times_squared_radius": 3.6652124098371854,
+   "banks": {
+    "3% bank": {
+     "templates": 1246,
+     "method": "nested intervals (count is an upper limit)",
+     "phase_variance_bound": 0.02986824646607568,
+     "largest_loss_at_tested_points": 0.022339379046453,
+     "tested_losses_below_bound": true,
+     "points_tested": 4115,
+     "has_template_at_best_fit": false
+    },
+    "10% bank": {
+     "templates": 142,
+     "method": "nested intervals (count is an upper limit)",
+     "phase_variance_bound": 0.09630058814206297,
+     "largest_loss_at_tested_points": 0.07716091919416446,
+     "tested_losses_below_bound": true,
+     "points_tested": 4115,
+     "has_template_at_best_fit": false
+    }
+   },
+   "basis_functions": 57,
+   "smallest_template_noise_power": 0.9999998211860657,
+   "noise_trials": 2159827,
+   "thresholds": {
+    "1e-2": {
+     "3% bank": {
+      "templates": 1246,
+      "threshold": 15.801199913024902,
+      "monte_carlo_error": 0.013540606269715318,
+      "effective_independent_templates": 26.989010659048112
+     },
+     "3% bank plus best-fit template": {
+      "templates": 1247,
+      "threshold": 15.801199913024902,
+      "monte_carlo_error": 0.013540606269715318,
+      "effective_independent_templates": 26.989010659048112
+     },
+     "10% bank": {
+      "templates": 142,
+      "threshold": 15.140334129333496,
+      "monte_carlo_error": 0.013540606269715318,
+      "effective_independent_templates": 19.39464270446465
+     },
+     "one template": {
+      "threshold": 9.210340371976182,
+      "threshold_from_the_same_noise_trials": 9.24421501159668
+     }
+    },
+    "1e-4": {
+     "3% bank": {
+      "templates": 1246,
+      "threshold": 26.093772888183594,
+      "monte_carlo_error": 0.13608140884520864,
+      "effective_independent_templates": 46.365056002621515
+     },
+     "3% bank plus best-fit template": {
+      "templates": 1247,
+      "threshold": 26.093772888183594,
+      "monte_carlo_error": 0.13608140884520864,
+      "effective_independent_templates": 46.365056002621515
+     },
+     "10% bank": {
+      "templates": 142,
+      "threshold": 25.25758934020996,
+      "monte_carlo_error": 0.13608140884520864,
+      "effective_independent_templates": 30.52220031837817
+     },
+     "one template": {
+      "threshold": 18.420680743952364,
+      "threshold_from_the_same_noise_trials": 18.51263999938965
+     }
+    }
+   },
+   "central_template_loss": {
+    "median": 0.11537998871022637,
+    "mean": 0.18506142476154422,
+    "percentile_95": 0.5897547165591785,
+    "largest_inside_95_percent_region": 0.9889591173587671,
+    "largest": 0.9999972838799293
+   },
+   "detection_draws": 160000,
+   "check_central_template_simulated_minus_exact_rho_95": {
+    "1e-2": 0.009816595686965357,
+    "1e-4": 0.012567351116547165
+   },
+   "rho_for_detection": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 4.174528604218476,
+      "0.95": 4.544218179196433,
+      "0.99": 5.235887301507543
+     },
+     "central template alone": {
+      "0.90": 4.888458512643079,
+      "0.95": 5.54203123039999,
+      "0.99": 7.749801234740815
+     },
+     "3% bank": {
+      "0.90": 4.690161290322582,
+      "0.95": 5.067797619047619,
+      "0.99": 5.7814000000000005
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 4.690120967741937,
+      "0.95": 5.067797619047619,
+      "0.99": 5.7814000000000005
+     },
+     "10% bank": {
+      "0.90": 4.656324503311258,
+      "0.95": 5.033888888888889,
+      "0.99": 5.744750000000001
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 5.469771311207161,
+      "0.95": 5.836577387485059,
+      "0.99": 6.523879796637874
+     },
+     "central template alone": {
+      "0.90": 6.4820722229336845,
+      "0.95": 7.316289791740596,
+      "0.99": 10.442251809416394
+     },
+     "3% bank": {
+      "0.90": 5.95354609929078,
+      "0.95": 6.326024096385542,
+      "0.99": 7.025217391304348
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 5.953510638297873,
+      "0.95": 6.326024096385542,
+      "0.99": 7.025217391304348
+     },
+     "10% bank": {
+      "0.90": 5.927951388888888,
+      "0.95": 6.301666666666666,
+      "0.99": 7.002037037037036
+     }
+    }
+   },
+   "ratio_to_known_orbit": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.171020485451497,
+      "0.95": 1.2195785967697537,
+      "0.99": 1.4801314062870399
+     },
+     "3% bank": {
+      "0.90": 1.123518781397987,
+      "0.95": 1.1152188163517651,
+      "0.99": 1.1041872498545549
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.123509122204227,
+      "0.95": 1.1152188163517651,
+      "0.99": 1.1041872498545549
+     },
+     "10% bank": {
+      "0.90": 1.1154132465653521,
+      "0.95": 1.1077568660620618,
+      "0.99": 1.0971874811640698
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.1850718895052144,
+      "0.95": 1.253523992918928,
+      "0.99": 1.600619897196432
+     },
+     "3% bank": {
+      "0.90": 1.0884451580438839,
+      "0.95": 1.083858514400917,
+      "0.99": 1.0768465407539913
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.0884386749587802,
+      "0.95": 1.083858514400917,
+      "0.99": 1.0768465407539913
+     },
+     "10% bank": {
+      "0.90": 1.0837658563060855,
+      "0.95": 1.0796852758568511,
+      "0.99": 1.0732933860377967
+     }
+    }
+   },
+   "monte_carlo_error_of_ratio_at_95_percent": {
+    "1e-2": {
+     "3% bank": 0.0012459643944550292,
+     "3% bank plus best-fit template": 0.0012459643944550292,
+     "10% bank": 0.001248422620306917
+    },
+    "1e-4": {
+     "3% bank": 0.002458507691022099,
+     "3% bank plus best-fit template": 0.0024586118336063748,
+     "10% bank": 0.0024965533329515018
+    }
+   },
+   "central_template_detection_probability_at_rho_40": {
+    "1e-2": 0.9998293246198058,
+    "1e-4": 0.9996455164741881
+   },
+   "seconds": 118.4
+  },
+  {
+   "error_scale_factor": 3.0,
+   "leading_eigenvalue_rad2": 0.2937557567900805,
+   "leading_eigenvalue_times_squared_radius": 5.277905870165546,
+   "banks": {
+    "3% bank": {
+     "templates": 2336,
+     "method": "nested intervals (count is an upper limit)",
+     "phase_variance_bound": 0.02988944818828826,
+     "largest_loss_at_tested_points": 0.023616788803614397,
+     "tested_losses_below_bound": true,
+     "points_tested": 4115,
+     "has_template_at_best_fit": false
+    },
+    "10% bank": {
+     "templates": 284,
+     "method": "nested intervals (count is an upper limit)",
+     "phase_variance_bound": 0.09941539690463357,
+     "largest_loss_at_tested_points": 0.07615606987844137,
+     "tested_losses_below_bound": true,
+     "points_tested": 4115,
+     "has_template_at_best_fit": false
+    }
+   },
+   "basis_functions": 65,
+   "smallest_template_noise_power": 0.9999997615814209,
+   "noise_trials": 1144601,
+   "thresholds": {
+    "1e-2": {
+     "3% bank": {
+      "templates": 2336,
+      "threshold": 16.77315902709961,
+      "monte_carlo_error": 0.018600324992790296,
+      "effective_independent_templates": 43.877836425088574
+     },
+     "3% bank plus best-fit template": {
+      "templates": 2337,
+      "threshold": 16.77315902709961,
+      "monte_carlo_error": 0.018600324992790296,
+      "effective_independent_templates": 43.877836425088574
+     },
+     "10% bank": {
+      "templates": 284,
+      "threshold": 16.231679916381836,
+      "monte_carlo_error": 0.018600324992790296,
+      "effective_independent_templates": 33.4706780079741
+     },
+     "one template": {
+      "threshold": 9.210340371976182,
+      "threshold_from_the_same_noise_trials": 9.242372512817383
+     }
+    },
+    "1e-4": {
+     "3% bank": {
+      "templates": 2336,
+      "threshold": 27.265108108520508,
+      "monte_carlo_error": 0.1869309526899688,
+      "effective_independent_templates": 83.28043788550555
+     },
+     "3% bank plus best-fit template": {
+      "templates": 2337,
+      "threshold": 27.265108108520508,
+      "monte_carlo_error": 0.1869309526899688,
+      "effective_independent_templates": 83.28043788550555
+     },
+     "10% bank": {
+      "templates": 284,
+      "threshold": 26.40447235107422,
+      "monte_carlo_error": 0.1869309526899688,
+      "effective_independent_templates": 54.157464015040354
+     },
+     "one template": {
+      "threshold": 18.420680743952364,
+      "threshold_from_the_same_noise_trials": 18.214242935180664
+     }
+    }
+   },
+   "central_template_loss": {
+    "median": 0.16248865759995168,
+    "mean": 0.24514262621266003,
+    "percentile_95": 0.7415616145869307,
+    "largest_inside_95_percent_region": 0.9998602275653915,
+    "largest": 0.9998602275653915
+   },
+   "detection_draws": 80000,
+   "check_central_template_simulated_minus_exact_rho_95": {
+    "1e-2": -0.01831898501559781,
+    "1e-4": -0.05814079089719826
+   },
+   "rho_for_detection": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 4.174528604218476,
+      "0.95": 4.544218179196433,
+      "0.99": 5.235887301507543
+     },
+     "central template alone": {
+      "0.90": 5.365206035958284,
+      "0.95": 6.4637356516822635,
+      "0.99": 11.965288145992458
+     },
+     "3% bank": {
+      "0.90": 4.776944444444445,
+      "0.95": 5.163586956521739,
+      "0.99": 5.880624999999998
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 4.776944444444445,
+      "0.95": 5.163586956521739,
+      "0.99": 5.880624999999998
+     },
+     "10% bank": {
+      "0.90": 4.757592592592593,
+      "0.95": 5.1458571428571425,
+      "0.99": 5.858888888888887
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 5.469771311207161,
+      "0.95": 5.836577387485059,
+      "0.99": 6.523879796637874
+     },
+     "central template alone": {
+      "0.90": 7.211189583299873,
+      "0.95": 8.795918568674974,
+      "0.99": 16.734799053591704
+     },
+     "3% bank": {
+      "0.90": 6.046666666666667,
+      "0.95": 6.42235294117647,
+      "0.99": 7.128214285714286
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 6.046666666666667,
+      "0.95": 6.42235294117647,
+      "0.99": 7.128214285714286
+     },
+     "10% bank": {
+      "0.90": 6.019864864864866,
+      "0.95": 6.398095238095237,
+      "0.99": 7.103
+     }
+    }
+   },
+   "ratio_to_known_orbit": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.2852244036695775,
+      "0.95": 1.4224087393676297,
+      "0.99": 2.2852455480749847
+     },
+     "3% bank": {
+      "0.90": 1.1443075128571911,
+      "0.95": 1.136298204201725,
+      "0.99": 1.123138192509762
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.1443075128571911,
+      "0.95": 1.136298204201725,
+      "0.99": 1.123138192509762
+     },
+     "10% bank": {
+      "0.90": 1.1396718153481844,
+      "0.95": 1.1323965839525556,
+      "0.99": 1.1189868214317689
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.3183713126222798,
+      "0.95": 1.5070336576938757,
+      "0.99": 2.56516054483654
+     },
+     "3% bank": {
+      "0.90": 1.105469739525945,
+      "0.95": 1.100362852199552,
+      "0.99": 1.092634215821674
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.105469739525945,
+      "0.95": 1.100362852199552,
+      "0.99": 1.092634215821674
+     },
+     "10% bank": {
+      "0.90": 1.1005697537172356,
+      "0.95": 1.0962067001483093,
+      "0.99": 1.0887692939499864
+     }
+    }
+   },
+   "monte_carlo_error_of_ratio_at_95_percent": {
+    "1e-2": {
+     "3% bank": 0.001754670996548426,
+     "3% bank plus best-fit template": 0.001754670996548426,
+     "10% bank": 0.0017782945362057126
+    },
+    "1e-4": {
+     "3% bank": 0.003323903939314735,
+     "3% bank plus best-fit template": 0.003323903939314735,
+     "10% bank": 0.0033664798637492535
+    }
+   },
+   "central_template_detection_probability_at_rho_40": {
+    "1e-2": 0.9986368046770069,
+    "1e-4": 0.9976248815648004
+   },
+   "seconds": 161.0
+  },
+  {
+   "error_scale_factor": 4.0,
+   "leading_eigenvalue_rad2": 0.5222324565156986,
+   "leading_eigenvalue_times_squared_radius": 9.382943769183193,
+   "banks": {
+    "3% bank": {
+     "templates": 7114,
+     "method": "nested intervals (count is an upper limit)",
+     "phase_variance_bound": 0.029827223257636017,
+     "largest_loss_at_tested_points": 0.022413498572372625,
+     "tested_losses_below_bound": true,
+     "points_tested": 4115,
+     "has_template_at_best_fit": false
+    },
+    "10% bank": {
+     "templates": 770,
+     "method": "nested intervals (count is an upper limit)",
+     "phase_variance_bound": 0.0981567287854814,
+     "largest_loss_at_tested_points": 0.07771713887545284,
+     "tested_losses_below_bound": true,
+     "points_tested": 4115,
+     "has_template_at_best_fit": false
+    }
+   },
+   "basis_functions": 78,
+   "smallest_template_noise_power": 0.9999998211860657,
+   "noise_trials": 380469,
+   "thresholds": {
+    "1e-2": {
+     "3% bank": {
+      "templates": 7114,
+      "threshold": 18.431764602661133,
+      "monte_carlo_error": 0.032261752452855584,
+      "effective_independent_templates": 100.55573142524105
+     },
+     "3% bank plus best-fit template": {
+      "templates": 7115,
+      "threshold": 18.431764602661133,
+      "monte_carlo_error": 0.032261752452855584,
+      "effective_independent_templates": 100.55573142524105
+     },
+     "10% bank": {
+      "templates": 770,
+      "threshold": 17.983110427856445,
+      "monte_carlo_error": 0.032261752452855584,
+      "effective_independent_templates": 80.34943239004848
+     },
+     "one template": {
+      "threshold": 9.210340371976182,
+      "threshold_from_the_same_noise_trials": 9.242456436157227
+     }
+    },
+    "1e-4": {
+     "3% bank": {
+      "templates": 7114,
+      "threshold": 28.76265525817871,
+      "monte_carlo_error": 0.32422659947059035,
+      "effective_independent_templates": 176.0885964169421
+     },
+     "3% bank plus best-fit template": {
+      "templates": 7115,
+      "threshold": 28.76265525817871,
+      "monte_carlo_error": 0.32422659947059035,
+      "effective_independent_templates": 176.0885964169421
+     },
+     "10% bank": {
+      "templates": 770,
+      "threshold": 28.43685531616211,
+      "monte_carlo_error": 0.32422659947059035,
+      "effective_independent_templates": 149.6182853138464
+     },
+     "one template": {
+      "threshold": 18.420680743952364,
+      "threshold_from_the_same_noise_trials": 18.600215911865234
+     }
+    }
+   },
+   "central_template_loss": {
+    "median": 0.27308951482188715,
+    "mean": 0.36088172909618754,
+    "percentile_95": 0.9340934818297711,
+    "largest_inside_95_percent_region": 0.999984545295233,
+    "largest": 0.999984545295233
+   },
+   "detection_draws": 20000,
+   "check_central_template_simulated_minus_exact_rho_95": {
+    "1e-2": -0.1884217351609241,
+    "1e-4": -0.0579836614684659
+   },
+   "rho_for_detection": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 4.174528604218476,
+      "0.95": 4.544218179196433,
+      "0.99": 5.235887301507543
+     },
+     "central template alone": {
+      "0.90": 7.451731970292268,
+      "0.95": 11.483421735160926,
+      "0.99": 30.720237900746845
+     },
+     "3% bank": {
+      "0.90": 4.979772727272728,
+      "0.95": 5.375,
+      "0.99": 6.041666666666667
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 4.979772727272728,
+      "0.95": 5.375,
+      "0.99": 6.041666666666667
+     },
+     "10% bank": {
+      "0.90": 4.972631578947368,
+      "0.95": 5.3687499999999995,
+      "0.99": 6.038333333333333
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 5.469771311207161,
+      "0.95": 5.836577387485059,
+      "0.99": 6.523879796637874
+     },
+     "central template alone": {
+      "0.90": 10.528201158809539,
+      "0.95": 16.517983661468467,
+      "0.99": null
+     },
+     "3% bank": {
+      "0.90": 6.209411764705883,
+      "0.95": 6.582307692307692,
+      "0.99": 7.22625
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 6.209411764705883,
+      "0.95": 6.582307692307692,
+      "0.99": 7.22625
+     },
+     "10% bank": {
+      "0.90": 6.228809523809525,
+      "0.95": 6.606333333333334,
+      "0.99": 7.2700000000000005
+     }
+    }
+   },
+   "ratio_to_known_orbit": {
+    "1e-2": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.7850475291418746,
+      "0.95": 2.5270401381105283,
+      "0.99": 5.867245823244079
+     },
+     "3% bank": {
+      "0.90": 1.1928946234170084,
+      "0.95": 1.182821728192302,
+      "0.99": 1.1538954753527868
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.1928946234170084,
+      "0.95": 1.182821728192302,
+      "0.99": 1.1538954753527868
+     },
+     "10% bank": {
+      "0.90": 1.1911839755804734,
+      "0.95": 1.1814463540897526,
+      "0.99": 1.1532588433663853
+     }
+    },
+    "1e-4": {
+     "orbit known exactly": {
+      "0.90": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0
+     },
+     "central template alone": {
+      "0.90": 1.9247973196316317,
+      "0.95": 2.830080467516246,
+      "0.99": null
+     },
+     "3% bank": {
+      "0.90": 1.1352232865720093,
+      "0.95": 1.127768425793796,
+      "0.99": 1.1076614262151332
+     },
+     "3% bank plus best-fit template": {
+      "0.90": 1.1352232865720093,
+      "0.95": 1.127768425793796,
+      "0.99": 1.1076614262151332
+     },
+     "10% bank": {
+      "0.90": 1.1387696430830938,
+      "0.95": 1.1318848178898142,
+      "0.99": 1.1143675583579338
+     }
+    }
+   },
+   "monte_carlo_error_of_ratio_at_95_percent": {
+    "1e-2": {
+     "3% bank": 0.0035752301318801704,
+     "3% bank plus best-fit template": 0.0035752301318801704,
+     "10% bank": 0.0033973133122671417
+    },
+    "1e-4": {
+     "3% bank": 0.005773242039414917,
+     "3% bank plus best-fit template": 0.005773242039414917,
+     "10% bank": 0.005802514798376207
+    }
+   },
+   "central_template_detection_probability_at_rho_40": {
+    "1e-2": 0.9937382545090683,
+    "1e-4": 0.9882937605391257
+   },
+   "seconds": 263.4
+  }
+ ],
+ "smallest_scale_where_bank_beats_central_template_at_95_percent_detection": {
+  "3% bank": {
+   "1e-2": {
+    "error_scale_factor": 1.732392470146027,
+    "between_grid_values": [
+     1.5,
+     1.75
+    ],
+    "leading_eigenvalue_rad2": 0.09795722004762378,
+    "leading_eigenvalue_times_squared_radius": 1.7599961014003522,
+    "bank_minus_central_ratio_by_scale": [
+     0.018227509957914556,
+     0.014983365270764715,
+     0.011537158880105203,
+     -0.0008741284486706302,
+     -0.02102635262454866,
+     -0.10435978041798855,
+     -0.2861105351659048,
+     -1.3442184099182264
+    ]
+   },
+   "1e-4": {
+    "error_scale_factor": 1.2929129949743043,
+    "between_grid_values": [
+     1.25,
+     1.5
+    ],
+    "leading_eigenvalue_rad2": 0.05456101965355306,
+    "leading_eigenvalue_times_squared_radius": 0.9802971320745518,
+    "bank_minus_central_ratio_by_scale": [
+     0.009617455984938683,
+     0.0020665789395781786,
+     -0.009972774995142597,
+     -0.023038769454112318,
+     -0.060177362676980595,
+     -0.16966547851801095,
+     -0.40667080549432355,
+     -1.7023120417224498
+    ]
+   }
+  },
+  "3% bank plus best-fit template": {
+   "1e-2": {
+    "error_scale_factor": 1.732392470146027,
+    "between_grid_values": [
+     1.5,
+     1.75
+    ],
+    "leading_eigenvalue_rad2": 0.09795722004762378,
+    "leading_eigenvalue_times_squared_radius": 1.7599961014003522,
+    "bank_minus_central_ratio_by_scale": [
+     0.01821654351988755,
+     0.014983365270764715,
+     0.011537158880105203,
+     -0.0008741284486706302,
+     -0.02102635262454866,
+     -0.10435978041798855,
+     -0.2861105351659048,
+     -1.3442184099182264
+    ]
+   },
+   "1e-4": {
+    "error_scale_factor": 1.2927828807588169,
+    "between_grid_values": [
+     1.25,
+     1.5
+    ],
+    "leading_eigenvalue_rad2": 0.05455003854797434,
+    "leading_eigenvalue_times_squared_radius": 0.9800998346931212,
+    "bank_minus_central_ratio_by_scale": [
+     0.00954593491293143,
+     0.0020590192789771145,
+     -0.009972774995142597,
+     -0.023038769454112318,
+     -0.060177362676980595,
+     -0.16966547851801095,
+     -0.40667080549432355,
+     -1.7023120417224498
+    ]
+   }
+  },
+  "10% bank": {
+   "1e-2": {
+    "error_scale_factor": 1.595694579141719,
+    "between_grid_values": [
+     1.5,
+     1.75
+    ],
+    "leading_eigenvalue_rad2": 0.08310811196775729,
+    "leading_eigenvalue_times_squared_radius": 1.4932023692269425,
+    "bank_minus_central_ratio_by_scale": [
+     0.015043358983292121,
+     0.012954241919471476,
+     0.006648677329741393,
+     -0.010720847123401933,
+     -0.030876481942209377,
+     -0.11182173070769186,
+     -0.2900121554150741,
+     -1.3455937840207757
+    ]
+   },
+   "1e-4": {
+    "error_scale_factor": 1.2812863347855703,
+    "between_grid_values": [
+     1.25,
+     1.5
+    ],
+    "leading_eigenvalue_rad2": 0.053584140078432985,
+    "leading_eigenvalue_times_squared_radius": 0.9627455494253802,
+    "bank_minus_central_ratio_by_scale": [
+     0.008655260693116285,
+     0.002148629784123557,
+     -0.01502044577913586,
+     -0.03345859050958655,
+     -0.06932898320182335,
+     -0.17383871706207676,
+     -0.4108269575455663,
+     -1.6981956496264317
+    ]
+   }
+  }
+ },
+ "seconds": 900.3
+}

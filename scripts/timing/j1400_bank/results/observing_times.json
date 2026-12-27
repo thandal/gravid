@@ -1,0 +1,460 @@
+{
+  "seed": 2026122401,
+  "draws": 8192,
+  "times_per_orbit": 8192,
+  "time_span_mjd": [
+    60088.625,
+    60703.708333333336
+  ],
+  "weights": "seconds of public H1 data plus seconds of public L1 data nearest to each grid time, within the official limits of O4a and O4b",
+  "official_run_limits_gps": {
+    "O4a": [
+      1368975618,
+      1389456018
+    ],
+    "O4b": [
+      1396796418,
+      1422118818
+    ]
+  },
+  "segment_files": {
+    "O4a H1": {
+      "file": "O4a_4KHZ_R1_H1_DATA.json",
+      "sha256": "4da012ae11c5b7fcdc80ba68ffb3ec1e7c46ddc6fbb9a5d0ff5069e7d5ebe9ef",
+      "source": "https://gwosc.org/timeline/segments/json/O4a_4KHZ_R1/H1_DATA/1368921600/20534418/",
+      "query_gps": [
+        1368921600,
+        1389456018
+      ],
+      "seconds_outside_official_run_limits": 0
+    },
+    "O4a L1": {
+      "file": "O4a_4KHZ_R1_L1_DATA.json",
+      "sha256": "804ef2b2e3fd50cd4984355fb32d488e952c8a4e66b4f6bb5525c09c4048d344",
+      "source": "https://gwosc.org/timeline/segments/json/O4a_4KHZ_R1/L1_DATA/1368921600/20534418/",
+      "query_gps": [
+        1368921600,
+        1389456018
+      ],
+      "seconds_outside_official_run_limits": 0
+    },
+    "O4b H1": {
+      "file": "O4b_4KHZ_R1_H1_DATA.json",
+      "sha256": "d3cc4881997ee122382a35877163ceaed4bc823c2c5868abc453842e3d752c5e",
+      "source": "https://gwosc.org/timeline/segments/json/O4b_4KHZ_R1/H1_DATA/1396417050/25708550/",
+      "query_gps": [
+        1396417050,
+        1422125600
+      ],
+      "seconds_outside_official_run_limits": 255074
+    },
+    "O4b L1": {
+      "file": "O4b_4KHZ_R1_L1_DATA.json",
+      "sha256": "4852568ad7e0a32e7bf7ee11ad6fda11e0160feaf7e0c54565b3ed2120aacc6a",
+      "source": "https://gwosc.org/timeline/segments/json/O4b_4KHZ_R1/L1_DATA/1396417050/25708550/",
+      "query_gps": [
+        1396417050,
+        1422125600
+      ],
+      "seconds_outside_official_run_limits": 271287
+    }
+  },
+  "duty_cycles": {
+    "O4a": {
+      "run_length_days": 237.04166666666666,
+      "H1_fraction_of_run_with_data": 0.6742153473564969,
+      "L1_fraction_of_run_with_data": 0.6896211011503681,
+      "both_detectors_fraction": 0.5335352336868421,
+      "at_least_one_detector_fraction": 0.8303012148200231
+    },
+    "O4b": {
+      "run_length_days": 293.0833333333333,
+      "H1_fraction_of_run_with_data": 0.482545295864531,
+      "L1_fraction_of_run_with_data": 0.6757901304773639,
+      "both_detectors_fraction": 0.3804569077180678,
+      "at_least_one_detector_fraction": 0.7778785186238272
+    },
+    "O4ab grid including the break": {
+      "grid_length_days": 615.0833333333361,
+      "H1_fraction_of_grid_with_data": 0.4897598375709382,
+      "L1_fraction_of_grid_with_data": 0.5877768745577959
+    }
+  },
+  "fraction_of_grid_times_with_no_data": 0.2293701171875,
+  "phase_metric": {
+    "8192 times": {
+      "H1": {
+        "eigenvalues": [
+          0.031696299574604375,
+          0.0019348902074687226,
+          0.0012003322566308226,
+          0.000945162337689302,
+          7.732746887079788e-06,
+          2.1920226175400914e-07,
+          1.6890389433210185e-07,
+          1.4154530780570834e-07,
+          4.161040246065038e-10
+        ],
+        "largest_eigenvalue_relative_to_uniform": 0.9711016365724965,
+        "metric_along_the_nine_bank_axes": [
+          0.03169602372606591,
+          0.001934548337192508,
+          0.0011994120969414212,
+          0.0009466390125787353,
+          7.787507195651879e-06,
+          2.2162632358004468e-07,
+          1.7051142519983685e-07,
+          1.4393478250917377e-07,
+          4.3834269438059156e-10
+        ],
+        "alignment_of_leading_direction_with_first_bank_axis": 0.9999954691032961
+      },
+      "L1": {
+        "eigenvalues": [
+          0.03237521226150626,
+          0.0019393054327366986,
+          0.0012282075674707744,
+          0.0009691084896918653,
+          7.379176745228261e-06,
+          2.2219847194603763e-07,
+          1.6767011176709286e-07,
+          1.380711160732027e-07,
+          4.1781351577964794e-10
+        ],
+        "largest_eigenvalue_relative_to_uniform": 0.9919019580670753,
+        "metric_along_the_nine_bank_axes": [
+          0.03237413783442183,
+          0.0019388925178502822,
+          0.0012277205821794963,
+          0.0009710814297443453,
+          7.3801613859506734e-06,
+          2.2215652537545494e-07,
+          1.6784869980619177e-07,
+          1.3831323273921505e-07,
+          4.4162429546872725e-10
+        ],
+        "alignment_of_leading_direction_with_first_bank_axis": 0.9999827665152158
+      },
+      "H1 plus L1": {
+        "eigenvalues": [
+          0.032067250784593694,
+          0.0019374236739971528,
+          0.0012159645348080394,
+          0.0009582566781386041,
+          7.555008768075215e-06,
+          2.2148034890811788e-07,
+          1.685648520089785e-07,
+          1.4000917182502558e-07,
+          4.188808944591664e-10
+        ],
+        "largest_eigenvalue_relative_to_uniform": 0.9824667275119384,
+        "metric_along_the_nine_bank_axes": [
+          0.032066808274413584,
+          0.0019369998387436247,
+          0.0012150985524111584,
+          0.0009599768650477986,
+          7.565338075185588e-06,
+          2.2191554869222596e-07,
+          1.690590688443543e-07,
+          1.408698981626978e-07,
+          4.4035215133854516e-10
+        ],
+        "alignment_of_leading_direction_with_first_bank_axis": 0.999992842800387
+      },
+      "uniform": {
+        "eigenvalues": [
+          0.03263702127771442,
+          0.0019591222837914177,
+          0.0011998983511191585,
+          0.0009890138325623114,
+          6.4037598983541525e-06,
+          1.8390476159852614e-07,
+          1.4162198004386922e-07,
+          1.161432339995433e-07,
+          4.28908160481948e-10
+        ],
+        "largest_eigenvalue_relative_to_uniform": 0.9999231834946922,
+        "metric_along_the_nine_bank_axes": [
+          0.03263702126351158,
+          0.0019591222766447945,
+          0.0011998982953229582,
+          0.0009890139088616899,
+          6.403760128386322e-06,
+          1.8390480013152182e-07,
+          1.4162199791697432e-07,
+          1.161437537846573e-07,
+          4.28948225953492e-10
+        ],
+        "alignment_of_leading_direction_with_first_bank_axis": 0.999999999772785
+      }
+    },
+    "32768 times": {
+      "H1": {
+        "eigenvalues": [
+          0.03169510787785161,
+          0.0019348384008007675,
+          0.0012003172658570592,
+          0.0009452296780767398,
+          7.732430049642847e-06,
+          2.1919474920548573e-07,
+          1.6889988623505812e-07,
+          1.415592751877322e-07,
+          4.1611952051489536e-10
+        ],
+        "largest_eigenvalue_relative_to_uniform": 0.9710651257279361,
+        "metric_along_the_nine_bank_axes": [
+          0.031694832462059064,
+          0.001934494563631086,
+          0.0011993849863306913,
+          0.0009467199835860997,
+          7.787216396135091e-06,
+          2.2161582092990702e-07,
+          1.7051058058968583e-07,
+          1.4394591079475638e-07,
+          4.3835057488398044e-10
+        ],
+        "alignment_of_leading_direction_with_first_bank_axis": 0.9999954758596957
+      },
+      "L1": {
+        "eigenvalues": [
+          0.03237573562640923,
+          0.001939272843077675,
+          0.001228181191116485,
+          0.0009691310809657083,
+          7.379186665953158e-06,
+          2.2218642876721075e-07,
+          1.6767727957664453e-07,
+          1.3807170816650266e-07,
+          4.1782428358487784e-10
+        ],
+        "largest_eigenvalue_relative_to_uniform": 0.9919179927626272,
+        "metric_along_the_nine_bank_axes": [
+          0.032374659919291816,
+          0.0019388628844185362,
+          0.0012276949831078428,
+          0.000971101562366428,
+          7.380176100227669e-06,
+          2.2214464031282435e-07,
+          1.6785548108766014e-07,
+          1.3831444494438273e-07,
+          4.4162464304872124e-10
+        ],
+        "alignment_of_leading_direction_with_first_bank_axis": 0.9999827461995268
+      },
+      "H1 plus L1": {
+        "eigenvalues": [
+          0.032066993233177576,
+          0.0019373835829938786,
+          0.0012159446814052626,
+          0.0009582990980836032,
+          7.554873558838868e-06,
+          2.214693599197543e-07,
+          1.685681098557139e-07,
+          1.4001487457671474e-07,
+          4.1889204600334614e-10
+        ],
+        "largest_eigenvalue_relative_to_uniform": 0.9824588367295742,
+        "metric_along_the_nine_bank_axes": [
+          0.03206655177914785,
+          0.0019369599989768904,
+          0.0012150719127118309,
+          0.0009600247530076119,
+          7.565213955038964e-06,
+          2.2190429220700842e-07,
+          1.6906239070689221e-07,
+          1.4087561766710238e-07,
+          4.403557456949871e-10
+        ],
+        "alignment_of_leading_direction_with_first_bank_axis": 0.999992859939641
+      },
+      "uniform": {
+        "eigenvalues": [
+          0.03263898852028833,
+          0.001959149164185113,
+          0.0011998700128470333,
+          0.000988963703098172,
+          6.403508695840831e-06,
+          1.838412143442194e-07,
+          1.416290175190853e-07,
+          1.1609821947292392e-07,
+          4.288514208115324e-10
+        ],
+        "largest_eigenvalue_relative_to_uniform": 0.9999834552774773,
+        "metric_along_the_nine_bank_axes": [
+          0.03263898851833047,
+          0.0019591491644233147,
+          0.0011998700105124475,
+          0.0009889637065629677,
+          6.40350873224551e-06,
+          1.8384126063450608e-07,
+          1.4162901839692286e-07,
+          1.1609868632503007e-07,
+          4.2889044641430196e-10
+        ],
+        "alignment_of_leading_direction_with_first_bank_axis": 0.9999999999689781
+      }
+    }
+  },
+  "observed_time_weights": {
+    "central_template_alone": {
+      "all_draws": {
+        "draws": 8192,
+        "median": 0.018290608954769083,
+        "mean": 0.034005475190781696,
+        "percentile_90": 0.0850855185204819,
+        "percentile_95": 0.11849233627230808,
+        "percentile_99": 0.1898298892359023,
+        "maximum": 0.36568687897807794,
+        "fraction_losing_more_than_3_percent": 0.358154296875,
+        "fraction_losing_more_than_10_percent": 0.0753173828125,
+        "fraction_losing_more_than_20_percent": 0.0081787109375
+      },
+      "inside_95_percent_region": {
+        "draws": 7900,
+        "median": 0.017696199670500845,
+        "mean": 0.03255514629629583,
+        "percentile_90": 0.08177231486536117,
+        "percentile_95": 0.11325580237372303,
+        "percentile_99": 0.18302682001003578,
+        "maximum": 0.31309902591958116,
+        "fraction_losing_more_than_3_percent": 0.34835443037974684,
+        "fraction_losing_more_than_10_percent": 0.0681012658227848,
+        "fraction_losing_more_than_20_percent": 0.0060759493670886075
+      },
+      "outside_95_percent_region": {
+        "draws": 292,
+        "median": 0.048225048943707494,
+        "mean": 0.07324382541831036,
+        "percentile_90": 0.15811250602326798,
+        "percentile_95": 0.22672479069129237,
+        "percentile_99": 0.33314346892805147,
+        "maximum": 0.36568687897807794,
+        "fraction_losing_more_than_3_percent": 0.6232876712328768,
+        "fraction_losing_more_than_10_percent": 0.2705479452054795,
+        "fraction_losing_more_than_20_percent": 0.06506849315068493
+      }
+    },
+    "bank_of_12_templates": {
+      "all_draws": {
+        "draws": 8192,
+        "median": 0.004855992959230115,
+        "mean": 0.005402266807580292,
+        "percentile_90": 0.00985766688929886,
+        "percentile_95": 0.011485723055617103,
+        "percentile_99": 0.015405529401206805,
+        "maximum": 0.028887187891856625,
+        "fraction_losing_more_than_3_percent": 0.0,
+        "fraction_losing_more_than_10_percent": 0.0,
+        "fraction_losing_more_than_20_percent": 0.0
+      },
+      "inside_95_percent_region": {
+        "draws": 7900,
+        "median": 0.004760381565848071,
+        "mean": 0.0052316220977593995,
+        "percentile_90": 0.009535937286786679,
+        "percentile_95": 0.010967821391468159,
+        "percentile_99": 0.014157153058487094,
+        "maximum": 0.02151660897773855,
+        "fraction_losing_more_than_3_percent": 0.0,
+        "fraction_losing_more_than_10_percent": 0.0,
+        "fraction_losing_more_than_20_percent": 0.0
+      },
+      "outside_95_percent_region": {
+        "draws": 292,
+        "median": 0.009648234894818142,
+        "mean": 0.010019024367803024,
+        "percentile_90": 0.01758914277558375,
+        "percentile_95": 0.01942400897627436,
+        "percentile_99": 0.025523227775377254,
+        "maximum": 0.028887187891856625,
+        "fraction_losing_more_than_3_percent": 0.0,
+        "fraction_losing_more_than_10_percent": 0.0,
+        "fraction_losing_more_than_20_percent": 0.0
+      }
+    },
+    "draws_where_best_template_differs_from_uniform_weights": 0.005126953125
+  },
+  "uniform_time_weights_same_draws": {
+    "central_template_alone": {
+      "all_draws": {
+        "draws": 8192,
+        "median": 0.01850313422514277,
+        "mean": 0.03455449695135855,
+        "percentile_90": 0.08670849963648487,
+        "percentile_95": 0.12039916370780838,
+        "percentile_99": 0.19345042477787094,
+        "maximum": 0.3709077603405194,
+        "fraction_losing_more_than_3_percent": 0.365234375,
+        "fraction_losing_more_than_10_percent": 0.078369140625,
+        "fraction_losing_more_than_20_percent": 0.008544921875
+      },
+      "inside_95_percent_region": {
+        "draws": 7900,
+        "median": 0.01798472389307998,
+        "mean": 0.033081864692710926,
+        "percentile_90": 0.08301138970328913,
+        "percentile_95": 0.11503640921636268,
+        "percentile_99": 0.18545037132861358,
+        "maximum": 0.3177565011706288,
+        "fraction_losing_more_than_3_percent": 0.3551898734177215,
+        "fraction_losing_more_than_10_percent": 0.07113924050632911,
+        "fraction_losing_more_than_20_percent": 0.0064556962025316455
+      },
+      "outside_95_percent_region": {
+        "draws": 292,
+        "median": 0.04893933192159844,
+        "mean": 0.0743962601134002,
+        "percentile_90": 0.1608729510310735,
+        "percentile_95": 0.22979819525635148,
+        "percentile_99": 0.33935724940315565,
+        "maximum": 0.3709077603405194,
+        "fraction_losing_more_than_3_percent": 0.636986301369863,
+        "fraction_losing_more_than_10_percent": 0.273972602739726,
+        "fraction_losing_more_than_20_percent": 0.06506849315068493
+      }
+    },
+    "bank_of_12_templates": {
+      "all_draws": {
+        "draws": 8192,
+        "median": 0.004913335725565682,
+        "mean": 0.0054676689276724755,
+        "percentile_90": 0.009976990962409506,
+        "percentile_95": 0.011624352476169218,
+        "percentile_99": 0.01552582164098124,
+        "maximum": 0.029138139606179836,
+        "fraction_losing_more_than_3_percent": 0.0,
+        "fraction_losing_more_than_10_percent": 0.0,
+        "fraction_losing_more_than_20_percent": 0.0
+      },
+      "inside_95_percent_region": {
+        "draws": 7900,
+        "median": 0.00482949249107778,
+        "mean": 0.005295876886211729,
+        "percentile_90": 0.009646869984786024,
+        "percentile_95": 0.011094354608867157,
+        "percentile_99": 0.014263797168780484,
+        "maximum": 0.021267411584650397,
+        "fraction_losing_more_than_3_percent": 0.0,
+        "fraction_losing_more_than_10_percent": 0.0,
+        "fraction_losing_more_than_20_percent": 0.0
+      },
+      "outside_95_percent_region": {
+        "draws": 292,
+        "median": 0.009836166888110842,
+        "mean": 0.010115467309658408,
+        "percentile_90": 0.017713583488016355,
+        "percentile_95": 0.019683221770673335,
+        "percentile_99": 0.026040984660226172,
+        "maximum": 0.029138139606179836,
+        "fraction_losing_more_than_3_percent": 0.0,
+        "fraction_losing_more_than_10_percent": 0.0,
+        "fraction_losing_more_than_20_percent": 0.0
+      }
+    }
+  },
+  "largest_change_in_loss_from_uniform_weights": {
+    "central_template_alone": 0.006333462760906072,
+    "bank_of_12_templates": 0.0007565886411169398
+  },
+  "scope": "Weights count observing time only. They ignore the detectors' changing noise level and the antenna response to this sky position. Full TEMPO2 delays; the bank is the one placed for uniform weights."
+}

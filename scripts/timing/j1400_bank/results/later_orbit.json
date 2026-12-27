@@ -1,0 +1,185 @@
+{
+  "later_orbit": "Nançay timing solution in the LVK O4ab release (LIGO-T2600052), data from MJD 56192.6 to 60675.3",
+  "times_per_orbit": 8192,
+  "time_span_mjd": [
+    60088.625,
+    60703.708333333336
+  ],
+  "tcb_to_tdb_conversion": {
+    "rule": "PB and A1 divide by K; TASC becomes (TASC - MJD0)/K + MJD0; EPS1 and EPS2 unchanged",
+    "K_minus_1": "1.55051979176e-8",
+    "MJD0": "43144.0003725",
+    "parameters": {
+      "PB": {
+        "released_tcb": "9.5474678269802940771",
+        "converted_tdb": "9.547467678944918103169950461626742143490",
+        "value_in_lofar_fit_nancay_orbit_par": "9.5474676789449181031",
+        "difference": 6.995046162674215e-20,
+        "difference_in_quoted_errors": 7.407718494709798e-11
+      },
+      "A1": {
+        "released_tcb": "8.4212556389609517183",
+        "converted_tdb": "8.421255508387718346069220167112211319436",
+        "value_in_lofar_fit_nancay_orbit_par": "8.4212555083877179999",
+        "difference": 3.461692201671122e-16,
+        "difference_in_quoted_errors": 9.974278554606075e-10
+      },
+      "TASC": {
+        "released_tcb": "56958.384190500314471",
+        "converted_tdb": "56958.38397630556258434640758189560680415",
+        "value_in_lofar_fit_nancay_orbit_par": "56958.383976305562584",
+        "difference": 3.464075818956068e-16,
+        "difference_in_quoted_errors": 1.4741103384462207e-09
+      },
+      "EPS1": {
+        "released_tcb": "4.3271143140041120774E-7",
+        "converted_tdb": "4.3271143140041120774E-7",
+        "value_in_lofar_fit_nancay_orbit_par": "4.3271143140041120774E-7",
+        "difference": 0.0,
+        "difference_in_quoted_errors": 0.0
+      },
+      "EPS2": {
+        "released_tcb": "5.128261136911816733E-7",
+        "converted_tdb": "5.128261136911816733E-7",
+        "value_in_lofar_fit_nancay_orbit_par": "5.128261136911816733E-7",
+        "difference": 0.0,
+        "difference_in_quoted_errors": 0.0
+      }
+    },
+    "tasc_shift_under_iau_2006_convention_seconds": -6.55033552943854e-05,
+    "note": "The IAU 2006 definition adds a constant -65.5 microseconds that TEMPO2 and PINT omit; it moves the orbital delay by a few nanoseconds."
+  },
+  "offsets_from_lofar_fit": {
+    "PB": 1.7062326682699504e-09,
+    "A1": -3.0188929184383306e-06,
+    "PBDOT": 7.598819967394313e-13,
+    "XDOT": 7.633388915710959e-14,
+    "TASC": -2.3410969865359242e-07,
+    "EPS1": 6.669507241773655e-07,
+    "EPS2": -1.803234336551258e-07,
+    "EPS1DOT": -1.4104841025652168e-14,
+    "EPS2DOT": 1.2359225677658437e-15
+  },
+  "offsets_in_lofar_one_parameter_errors": {
+    "PB": 0.0421358001426589,
+    "A1": -0.6056426531226402,
+    "PBDOT": 0.020171981923764078,
+    "XDOT": 1.304257042993015,
+    "TASC": -0.11369311105329445,
+    "EPS1": 0.5794419779142613,
+    "EPS2": -0.15292474713151982,
+    "EPS1DOT": -0.973777574190413,
+    "EPS2DOT": 0.0940081806539613
+  },
+  "nancay_orbit": {
+    "coordinates_v": [
+      -0.07506674493138338,
+      1.4723362843257959,
+      0.10146960325518123,
+      0.8928737274097358,
+      -0.0682048958922267,
+      -0.900064922947807,
+      -0.8126537540864058,
+      0.5678054946377046,
+      0.18369413356139713
+    ],
+    "squared_distance_q": 4.812250235641284,
+    "probability_of_larger_q_for_nine_coordinates": 0.8503580779002181,
+    "inside_95_percent_region": true,
+    "loss_central_template": 0.005219925771794087,
+    "loss_each_bank_template": [
+      0.3340962890779333,
+      0.18745336397701207,
+      0.07186360123531943,
+      0.08039947177844353,
+      0.009215986521498576,
+      0.01857272610443461,
+      0.00797974317267669,
+      0.01734936984388491,
+      0.06669457178791083,
+      0.07540793161808534,
+      0.16396931368194834,
+      0.3233096152153794
+    ],
+    "best_bank_template": 6,
+    "loss_best_bank_template": 0.00797974317267669,
+    "largest_difference_from_linear_map_loss": 2.701280291339536e-06
+  },
+  "same_orbit_from_converted_model_file": {
+    "largest_delay_difference_ns": 0.0,
+    "largest_delay_difference_ell1_versus_t2_ns": 0.0390965315677505
+  },
+  "nancay_parameters_moved_by_three_quoted_errors": {
+    "PB +3 errors": {
+      "squared_distance_q": 5.420863004694796,
+      "loss_central_template": 0.005921959296980139,
+      "best_bank_template": 4,
+      "loss_best_bank_template": 0.006648161879599268
+    },
+    "PB -3 errors": {
+      "squared_distance_q": 6.370302519535371,
+      "loss_central_template": 0.005048489201313067,
+      "best_bank_template": 6,
+      "loss_best_bank_template": 0.005682543884926949
+    },
+    "A1 +3 errors": {
+      "squared_distance_q": 6.546095103991903,
+      "loss_central_template": 0.0055667227728540825,
+      "best_bank_template": 6,
+      "loss_best_bank_template": 0.008204379866545541
+    },
+    "A1 -3 errors": {
+      "squared_distance_q": 3.6519317899519406,
+      "loss_central_template": 0.004890984101756035,
+      "best_bank_template": 6,
+      "loss_best_bank_template": 0.007772982207020274
+    },
+    "TASC +3 errors": {
+      "squared_distance_q": 9.419747525013245,
+      "loss_central_template": 0.00564695168392948,
+      "best_bank_template": 4,
+      "loss_best_bank_template": 0.007399934331191238
+    },
+    "TASC -3 errors": {
+      "squared_distance_q": 11.437272122431366,
+      "loss_central_template": 0.0050457703147556154,
+      "best_bank_template": 6,
+      "loss_best_bank_template": 0.006348531182615802
+    },
+    "EPS1 +3 errors": {
+      "squared_distance_q": 4.532050528759752,
+      "loss_central_template": 0.004968865604428552,
+      "best_bank_template": 6,
+      "loss_best_bank_template": 0.007896138938780273
+    },
+    "EPS1 -3 errors": {
+      "squared_distance_q": 5.762997869085321,
+      "loss_central_template": 0.005489767360474795,
+      "best_bank_template": 6,
+      "loss_best_bank_template": 0.008082114562963594
+    },
+    "EPS2 +3 errors": {
+      "squared_distance_q": 4.63274595077377,
+      "loss_central_template": 0.0052454818624845245,
+      "best_bank_template": 6,
+      "loss_best_bank_template": 0.007910262406091717
+    },
+    "EPS2 -3 errors": {
+      "squared_distance_q": 5.7117856766748405,
+      "loss_central_template": 0.0052142453988064386,
+      "best_bank_template": 6,
+      "loss_best_bank_template": 0.008069032720088964
+    }
+  },
+  "range_over_moved_parameters": {
+    "loss_central_template": [
+      0.004890984101756035,
+      0.005921959296980139
+    ],
+    "loss_best_bank_template": [
+      0.005682543884926949,
+      0.008204379866545541
+    ]
+  },
+  "scope": "Orbital delays only, uniform time weights across O4ab, constant phase free, frequency fixed, at 1.001 times twice the spin frequency. The Nançay model holds the orbital period derivative and the other secular terms at zero."
+}
